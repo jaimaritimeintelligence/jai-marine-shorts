@@ -1,0 +1,193 @@
+{
+ "day": "2026-11-29",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (29 Nov 2026) 🚢\n\n1. OPEC+ set to freeze quotas as Brent holds $95\n2. Tanker Med Emre capsizes off Ibiza - chief engineer dies\n3. Armed men board Marsa Virgo - crew safe in citadel\n4. Russia hits two grain ships leaving Odesa\n5. US jets disable Pacific Archer leaving Iran\n6. Dutch court sells BAM bulkers to pay crew wages\n7. Hudong-Zhonghua delivers record 12th LNG carrier\n8. MISC LNG profit dips as spot rates stay weak\n9. Maersk confirms 12 megamax 24,000 TEU ships\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #marineengineer #tanker #LNG #crudeoil #oilprice #OPEC #StraitOfHormuz #maritimesecurity #BlackSea #crewwelfare #shipbuilding #LNGcarrier #containership #Maersk #shippingnews #jaimarineshorts",
+ "stories": [
+  {
+   "slot": 2,
+   "headline": "OPEC+ set to [freeze quotas] as Brent holds $95",
+   "summary": "Brent crude ended Friday at $95.44 a barrel, down 1.2% on the day but up about 3% for the week. WTI traded near $83.33. OPEC+ meets today, Sunday 29 November, on 2027 output. Delegates told Bloomberg the group has agreed in principle to keep quotas unchanged in the first quarter of 2027 - not yet official.",
+   "sources": "Bloomberg, CNBC, FinanceFeeds",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker underway open ocean",
+     "VLCC tanker sailing"
+    ]
+   },
+   "photo_credit": "Representative · Ank Kumar / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/white-trader-crude-oil-tanker-bosphorus-strait-ist-b24172.jpg"
+  },
+  {
+   "slot": 3,
+   "headline": "Tanker Med Emre capsizes off Ibiza - [chief engineer dies]",
+   "summary": "The Malta-flagged product tanker Med Emre capsized early on 26 November about 19 nm northwest of Ibiza, carrying about 7,000 t of diesel and 17 crew. The captain reportedly said water entered the ballast tanks and she lost stability in under an hour. The 46-year-old Turkish chief engineer died in hospital. SMIT Salvage will tow the hull to Cartagena.",
+   "sources": "Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Med Emre",
+     "Ibiza"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at sea",
+     "chemical tanker Mediterranean",
+     "small oil tanker underway"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/arrival-and-mooring-of-the-oil-chemical-tanker-gol-e0bf57.jpg"
+  },
+  {
+   "slot": 4,
+   "headline": "Armed men board Marsa Virgo - [crew safe] in citadel",
+   "summary": "Six armed men boarded the Panama-flagged cargo ship Marsa Virgo in the Gulf of Aden on Saturday, about 222 km northwest of Bosaso, Somalia, a Puntland police officer told AP. UKMTO said the crew sheltered in a secure compartment and nobody was hurt. Later reports say the attackers left and the ship continued to its next port.",
+   "sources": "UKMTO, AP",
+   "photo": {
+    "exact_subjects": [
+     "Marsa Virgo",
+     "Gulf of Aden"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "general cargo ship at sea",
+     "cargo ship Gulf of Aden",
+     "small cargo vessel underway"
+    ]
+   },
+   "photo_credit": "Representative · Alexxx1979 / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/general-cargo/volga-river-general-cargo-vladimir-basmanov-p-c0a5c2.jpg"
+  },
+  {
+   "slot": 5,
+   "headline": "Russia hits [two grain ships] leaving Odesa",
+   "summary": "Ukraine's PM Sergii Koretskyi said Russia attacked two grain ships near Odesa on the night of 25-26 November. Reports name the Supramaxes Gladiator, carrying 50,000 t of corn, and Virtuous Striker, carrying 54,000 t of wheat, both leaving Pivdennyi port. Gladiator's superstructure and hull were damaged. Local media say no seafarers were hurt and the fire was put out.",
+   "sources": "Marine Insight, Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Gladiator",
+     "Virtuous Striker",
+     "Odesa"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "supramax bulk carrier at sea",
+     "bulk carrier Black Sea",
+     "grain bulk carrier loading port"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/bulk-carrier-sea-etiquette-at-the-kwinana-bulk-ter-ea652d.jpg"
+  },
+  {
+   "slot": 6,
+   "headline": "US jets disable [Pacific Archer] leaving Iran",
+   "summary": "US Central Command says its aircraft struck the stern of the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman on 26 November, after she left Bandar Abbas, and disabled her propulsion. CENTCOM says the civilian crew was unharmed - not independently verified. Iranian officials vowed to break the US blockade and said Hormuz will not reopen.",
+   "sources": "Reuters, gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Pacific Archer",
+     "Gulf of Oman",
+     "Bandar Abbas"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "bulk carrier Gulf of Oman",
+     "bulk carrier at sea",
+     "cargo ship Persian Gulf"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/bulk-carrier-sea-etiquette-at-the-kwinana-bulk-ter-9f7d50.jpg"
+  },
+  {
+   "slot": 7,
+   "headline": "Dutch court sells BAM bulkers to [pay crew wages]",
+   "summary": "A Rotterdam court sold the bulker BAM Despina on 25 November for about $8.6m after her 16 crew claimed EUR 118,000 in unpaid wages. Crew claims rank ahead of other creditors. Sister ships BAM Arion and BAM Proteus were sold earlier, and the 16 crew of BAM Triton went to court on 18 November. ITF counted 410 ships abandoned in 2025.",
+   "sources": "Maritime Executive, ITF",
+   "photo": {
+    "exact_subjects": [
+     "BAM Despina",
+     "Rotterdam"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "bulk carrier Port of Rotterdam",
+     "bulk carrier moored in port",
+     "bulk carrier at anchor"
+    ]
+   },
+   "photo_credit": "Representative · dave souza / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/bulk-carrier/140303-cape-elise-03-jpg-e4ea38.jpg"
+  },
+  {
+   "slot": 8,
+   "headline": "Hudong-Zhonghua delivers [record 12th LNG carrier]",
+   "summary": "China's Hudong-Zhonghua delivered its 12th LNG carrier of 2026 on 26 November, a record for a Chinese shipbuilder. The 174,000 cbm Puteri Negeri Sembilan, last of four ordered by Petronas in 2022, was handed over seven months early. The yard expects 14 deliveries by year-end and has 57 LNG carriers on its order book.",
+   "sources": "China Daily, LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "Puteri Negeri Sembilan",
+     "Hudong-Zhonghua Shipbuilding",
+     "Shanghai"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG carrier shipyard Shanghai",
+     "membrane LNG carrier underway"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-02-lng-tanker-gulf-energy-imo-7390-c775c9.jpg"
+  },
+  {
+   "slot": 9,
+   "headline": "MISC LNG profit dips as [spot rates] stay weak",
+   "summary": "Malaysia's MISC, the shipping unit of Petronas, said its LNG business posted lower operating profit and revenue in the third quarter of 2026. The company expects spot LNG carrier rates to stay under pressure in the near term. It pointed to ongoing Middle East LNG supply disruptions as a key factor for the gas shipping market.",
+   "sources": "LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "MISC"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG tanker underway",
+     "LNG carrier at terminal"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-02-lng-tanker-gulf-energy-imo-7390143-j-e4d09e.jpg"
+  },
+  {
+   "slot": 10,
+   "headline": "Maersk confirms [12 megamax] 24,000 TEU ships",
+   "summary": "Maersk has confirmed an order for twelve 24,000 TEU dual-fuel containerships, able to burn LNG or conventional fuel, for delivery in 2030 and 2031. They will be the largest ships in its fleet. Maersk did not name the yard or the price; unconfirmed reports link the order to China's Hengli. It follows 26 ships of 18,600 TEU ordered in September.",
+   "sources": "Maritime Executive, New-Ships.com",
+   "photo": {
+    "exact_subjects": [
+     "Maersk"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Maersk container ship at sea",
+     "ultra large container ship",
+     "large container ship underway"
+    ]
+   },
+   "photo_credit": "Representative · Niels Johannes / Wikimedia Commons (CC BY-SA 4.0)"
+  }
+ ],
+ "song": {
+  "title": "Last Christmas",
+  "artist": "Wham!",
+  "language": "English",
+  "start": "0:20",
+  "why": "No. 1 on InMagic's Instagram Reels trending list this week as December nears, used for festive and year-end montages; start near the first chorus (approx.)."
+ },
+ "created": "2026-11-29T16:21:49.915269+05:30",
+ "preview_unix": 1795950280,
+ "posted": null
+}
