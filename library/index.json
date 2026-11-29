@@ -7250,7 +7250,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_02.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 41,
     "bright": 154,
@@ -7270,7 +7270,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_04.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_04.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 42,
     "bright": 152,
@@ -7290,7 +7290,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_05.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_05.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 39,
     "bright": 154,
@@ -7310,7 +7310,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_06.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_06.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 42,
     "bright": 151,
@@ -7330,7 +7330,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_11.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_11.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 41,
     "bright": 159,
@@ -7350,7 +7350,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_12.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_12.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 54,
     "bright": 142,
@@ -7370,7 +7370,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_13.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_13.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 52,
     "bright": 153,
@@ -7378,26 +7378,6 @@
     "sharp": 1923
    },
    "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111001111111111111000100111111111000000000000011000000000000000000000000000000000000000000000001000000111111111100000000000011110000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/lpg-carrier/mooring-of-the-lpg-tanker-bw-cedar-at-the-kwi-7784e4.jpg",
-   "category": "lpg-carrier",
-   "title": "Mooring of the LPG Tanker BW Cedar at the Kwinana Bulk Terminal, September 2020 18.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal,_September_2020_18.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_18.jpg/1920px-Mooring_of_the_LPG_Tanker_BW_Cedar_at_the_Kwinana_Bulk_Terminal%2C_September_2020_18.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 64,
-    "bright": 136,
-    "contrast": 44,
-    "sharp": 1029
-   },
-   "hash": "1111110001000000111000000000000011101111111100001111111111111000111111001111100011111111111110001111111111110000111111111111000000111111111100000000111111100000000011111100000001101000000000001111111100000000111111111000000011111111111100111111111111111111",
    "w": 1280,
    "h": 960
   },
@@ -7410,7 +7390,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/LPG_Tanker_Quebec_moving_towards_the_Kwinana_Bulk_Jetty%2C_February_2023_03.jpg/1920px-LPG_Tanker_Quebec_moving_towards_the_Kwinana_Bulk_Jetty%2C_February_2023_03.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 100,
     "bright": 156,
@@ -7430,7 +7410,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/2022-09-04_01_ACADIAN_-_IMO_9298715_tanker_%E2%80%93_St._John%E2%80%99s_NL_Canada.jpg/1920px-2022-09-04_01_ACADIAN_-_IMO_9298715_tanker_%E2%80%93_St._John%E2%80%99s_NL_Canada.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 113,
     "bright": 101,
@@ -7450,7 +7430,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2022-09-04_02_ACADIAN_-_IMO_9298715_tanker_%E2%80%93_St._John%E2%80%99s_NL_Canada.jpg/1920px-2022-09-04_02_ACADIAN_-_IMO_9298715_tanker_%E2%80%93_St._John%E2%80%99s_NL_Canada.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 89,
     "bright": 100,
@@ -7470,7 +7450,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Sandakan_Sabah_Tanker-GLAFKOS-anchoring-in-Sandakan-Bay-01.jpg/1920px-Sandakan_Sabah_Tanker-GLAFKOS-anchoring-in-Sandakan-Bay-01.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 28,
     "bright": 166,
@@ -7482,26 +7462,6 @@
    "h": 853
   },
   {
-   "file": "photos/vlcc/anna-chemical-oil-tanker-imo-7384986-on-de-le-ebc06e.jpg",
-   "category": "vlcc",
-   "title": "Anna Chemical Oil tanker - IMO 7384986 on Deûle (3).jpg",
-   "credit": "Pierre André Leclercq / Wikimedia Commons (CC BY 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Anna_Chemical_Oil_tanker_-_IMO_7384986_on_De%C3%BBle_(3).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Anna_Chemical_Oil_tanker_-_IMO_7384986_on_De%C3%BBle_%283%29.jpg/1920px-Anna_Chemical_Oil_tanker_-_IMO_7384986_on_De%C3%BBle_%283%29.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 41,
-    "bright": 141,
-    "contrast": 84,
-    "sharp": 6230
-   },
-   "hash": "1111111111111011111111111111101111111111110000001111111111000000111110001100000011111000010000001111100000000000010110000000000000000000000000000000000000011110100000000011000011000000000000001111110000000011111111101010111111111110111011111111111010001011",
-   "w": 1280,
-   "h": 470
-  },
-  {
    "file": "photos/vlcc/crude-oil-tanker-in-port-arthur-texas-jpg-a63ea3.jpg",
    "category": "vlcc",
    "title": "Crude Oil Tanker in Port Arthur, Texas.jpg",
@@ -7510,7 +7470,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Crude_Oil_Tanker_in_Port_Arthur%2C_Texas.jpg/1920px-Crude_Oil_Tanker_in_Port_Arthur%2C_Texas.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 58,
     "bright": 139,
@@ -7522,46 +7482,6 @@
    "h": 930
   },
   {
-   "file": "photos/vlcc/elevation-of-steam-oil-tanker-1901-jpg-d6b543.jpg",
-   "category": "vlcc",
-   "title": "Elevation of steam oil tanker 1901.jpg",
-   "credit": "Walton, Thomas (1868?-1913). / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Elevation_of_steam_oil_tanker_1901.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Elevation_of_steam_oil_tanker_1901.jpg/1920px-Elevation_of_steam_oil_tanker_1901.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 127,
-    "bright": 199,
-    "contrast": 22,
-    "sharp": 3741
-   },
-   "hash": "0111111111110000011111111111000001110000000000001111110000000000111111111101000011111111110000001111111111011000111111100100000000000000000000000000000000000000001011010100000000111000000000001111111111111100111111111111110011111111111110001111111111111000",
-   "w": 1280,
-   "h": 596
-  },
-  {
-   "file": "photos/vlcc/indian-railways-oil-tanker-jpg-4b2b2c.jpg",
-   "category": "vlcc",
-   "title": "Indian Railways Oil Tanker.jpg",
-   "credit": "2006nishan178713 / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Indian_Railways_Oil_Tanker.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Indian_Railways_Oil_Tanker.jpg/1920px-Indian_Railways_Oil_Tanker.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 17,
-    "bright": 112,
-    "contrast": 67,
-    "sharp": 1871
-   },
-   "hash": "1111111111111111111111111111111111111111111111110110011111111111000000011111111100000001111111110000000001100111000000000000000100000000000000000000000000001100000000000110001100000001000001110000000000001111000000000001111100000000001111110000000001110110",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/vlcc/jmsdf-oil-tanker-yot-02-aft-jpg-d2d61b.jpg",
    "category": "vlcc",
    "title": "JMSDF oil tanker YOT-02 AFT.jpg",
@@ -7570,7 +7490,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/JMSDF_oil_tanker_YOT-02_AFT.jpg/1920px-JMSDF_oil_tanker_YOT-02_AFT.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 69,
     "bright": 135,
@@ -7590,7 +7510,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/JMSDF_oil_tanker_YOT-02_FWD.jpg/1920px-JMSDF_oil_tanker_YOT-02_FWD.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 59,
     "bright": 149,
@@ -7610,7 +7530,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/JMSDF_oil_tanker_YOT-02_MIDSHIP.jpg/1920px-JMSDF_oil_tanker_YOT-02_MIDSHIP.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 54,
     "bright": 136,
@@ -7630,7 +7550,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/JMSDF_oil_tanker_YOT-02_View_from_right_rear.jpg/1920px-JMSDF_oil_tanker_YOT-02_View_from_right_rear.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 86,
     "bright": 155,
@@ -7638,46 +7558,6 @@
     "sharp": 3408
    },
    "hash": "1111111111111111111111111111111111111011111111111111101111111111111111111111111111110111111111111111000011111111111000000111111111000000001100011100000000000001100000000000000110000000000000011000000000000011000000000111111100000000111111111110001111111111",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/vlcc/oil-tanker-3-44292376492-jpg-7ee85a.jpg",
-   "category": "vlcc",
-   "title": "Oil Tanker 3 (44292376492).jpg",
-   "credit": "Hugh Llewelyn from Keynsham, UK / Wikimedia Commons (CC BY-SA 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Oil_Tanker_3_(44292376492).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Oil_Tanker_3_%2844292376492%29.jpg/1920px-Oil_Tanker_3_%2844292376492%29.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 36,
-    "bright": 152,
-    "contrast": 46,
-    "sharp": 785
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000001111000000000000000000000000000000000000000000010000000000000011111111110000000111111110000000000111110000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/vlcc/oil-tanker-409-43435415265-jpg-08c836.jpg",
-   "category": "vlcc",
-   "title": "Oil Tanker 409 (43435415265).jpg",
-   "credit": "Hugh Llewelyn from Keynsham, UK / Wikimedia Commons (CC BY-SA 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Oil_Tanker_409_(43435415265).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Oil_Tanker_409_%2843435415265%29.jpg/1920px-Oil_Tanker_409_%2843435415265%29.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 35,
-    "bright": 144,
-    "contrast": 47,
-    "sharp": 1363
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111110011011110000000000000011000000000000001100000000000000000000000001111111111100000111111111111000001111111111000000110111111000000000011110000000000000000000000",
    "w": 1280,
    "h": 960
   },
@@ -7690,7 +7570,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Oil_Tanker_Stride_in_Colon_Panama_2016_0698.jpg/1920px-Oil_Tanker_Stride_in_Colon_Panama_2016_0698.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 70,
     "bright": 140,
@@ -7710,7 +7590,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Oil_Tanker_Sunlight_Express_Approaching_Panama_Canal_Gatun_Locks_2016_0677.jpg/1920px-Oil_Tanker_Sunlight_Express_Approaching_Panama_Canal_Gatun_Locks_2016_0677.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 56,
     "bright": 147,
@@ -7730,7 +7610,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Oil_Tanker_in_New_York_Harbour.jpg/1920px-Oil_Tanker_in_New_York_Harbour.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 60,
     "bright": 156,
@@ -7750,7 +7630,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/VIew_of_Oil_Tanker_in_1972%2C_facing_Stern.png/1920px-VIew_of_Oil_Tanker_in_1972%2C_facing_Stern.png",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 56,
     "bright": 146,
@@ -7770,7 +7650,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Petroleum_tanker_leaving_Dar_es_Salaam.jpg/1920px-Petroleum_tanker_leaving_Dar_es_Salaam.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 50,
     "bright": 130,
@@ -7790,7 +7670,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/2023-05-26_BULK_DESTINY_-_IMO_9781994.jpg/1920px-2023-05-26_BULK_DESTINY_-_IMO_9781994.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 162,
     "bright": 106,
@@ -7810,7 +7690,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bulk_carrier_%22Labrador%22_%282010%29_passing_Amherstburg%2C_Ontario%2C_2025-06-15_01.jpg/1920px-Bulk_carrier_%22Labrador%22_%282010%29_passing_Amherstburg%2C_Ontario%2C_2025-06-15_01.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 40,
     "bright": 169,
@@ -7830,7 +7710,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Bulk_carrier_Darya_Ganga_at_Alcoa_Jetty%2C_November_2022_16.jpg/1920px-Bulk_carrier_Darya_Ganga_at_Alcoa_Jetty%2C_November_2022_16.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 98,
     "bright": 129,
@@ -7842,86 +7722,6 @@
    "h": 960
   },
   {
-   "file": "photos/bulk-carrier/feodosiya-port-bulk-carrier-era-img-3090-1725-93b07b.jpg",
-   "category": "bulk-carrier",
-   "title": "Feodosiya port Bulk carrier Era IMG 3090 1725.jpg",
-   "credit": "Alexxx1979 / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Feodosiya_port_Bulk_carrier_Era_IMG_3090_1725.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Feodosiya_port_Bulk_carrier_Era_IMG_3090_1725.jpg/1920px-Feodosiya_port_Bulk_carrier_Era_IMG_3090_1725.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 92,
-    "bright": 122,
-    "contrast": 54,
-    "sharp": 2871
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111011111011111101101110011100000111100001100000011000000000000000000000000000000000000000000000100000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/bulk-carrier/measures-of-the-volume-of-bulk-solids-uglich-907406.jpg",
-   "category": "bulk-carrier",
-   "title": "Measures of the volume of bulk solids Uglich Palace of Tsarevich Dmitry 2023-07-22 7325.jpg",
-   "credit": "Mike1979 Russia / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Measures_of_the_volume_of_bulk_solids_Uglich_Palace_of_Tsarevich_Dmitry_2023-07-22_7325.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Measures_of_the_volume_of_bulk_solids_Uglich_Palace_of_Tsarevich_Dmitry_2023-07-22_7325.jpg/1920px-Measures_of_the_volume_of_bulk_solids_Uglich_Palace_of_Tsarevich_Dmitry_2023-07-22_7325.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 103,
-    "bright": 146,
-    "contrast": 76,
-    "sharp": 2914
-   },
-   "hash": "1111111111111111111111111111111111111111111111110001011111111111000000111111111100000000011111110000000001111111000000000001111100000000000000110000000100000011000000010000001100000001000000010000000000000001000000000000000100000000000000011100000000000000",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/bulk-carrier/wesseling-germany-katoen-natie-bulk-silo-01-j-d60232.jpg",
-   "category": "bulk-carrier",
-   "title": "Wesseling Germany Katoen-Natie-Bulk-Silo-01.jpg",
-   "credit": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Wesseling_Germany_Katoen-Natie-Bulk-Silo-01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Wesseling_Germany_Katoen-Natie-Bulk-Silo-01.jpg/1920px-Wesseling_Germany_Katoen-Natie-Bulk-Silo-01.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 55,
-    "bright": 148,
-    "contrast": 52,
-    "sharp": 1835
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111100000000111100000000000011110000000000001111000000000000110100011000111000000001111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/bulk-carrier/wesseling-germany-katoen-natie-bulk-silo-04-j-c597b2.jpg",
-   "category": "bulk-carrier",
-   "title": "Wesseling Germany Katoen-Natie-Bulk-Silo-04.jpg",
-   "credit": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Wesseling_Germany_Katoen-Natie-Bulk-Silo-04.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Wesseling_Germany_Katoen-Natie-Bulk-Silo-04.jpg/1920px-Wesseling_Germany_Katoen-Natie-Bulk-Silo-04.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 40,
-    "bright": 163,
-    "contrast": 46,
-    "sharp": 2175
-   },
-   "hash": "1111111111111111111111111111111111110001111111111111000000111111111100000000011111110000000001111111000000000111111100000000001111000000000000111100000000000011110110000000001101111110001111000000111111111100000001101011100000000000000000000000000000000000",
-   "w": 1280,
-   "h": 793
-  },
-  {
    "file": "photos/bulk-carrier/aquadonna-bulk-carrier-formerly-called-bulk-s-a6d85e.jpg",
    "category": "bulk-carrier",
    "title": "AQUADONNA Bulk Carrier (formerly called Bulk Singapore), Bosphorus Strait, Istanbul, Turkiye (Ank Kumar, Infosys Limited) 02.jpg",
@@ -7930,7 +7730,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/AQUADONNA_Bulk_Carrier_%28formerly_called_Bulk_Singapore%29%2C_Bosphorus_Strait%2C_Istanbul%2C_Turkiye_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg/1920px-AQUADONNA_Bulk_Carrier_%28formerly_called_Bulk_Singapore%29%2C_Bosphorus_Strait%2C_Istanbul%2C_Turkiye_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 19,
     "bright": 173,
@@ -7942,26 +7742,6 @@
    "h": 853
   },
   {
-   "file": "photos/bulk-carrier/a-bulk-carrier-anchored-in-the-columbia-river-359c8c.jpg",
-   "category": "bulk-carrier",
-   "title": "A bulk carrier anchored in the Columbia River.jpg",
-   "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:A_bulk_carrier_anchored_in_the_Columbia_River.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/A_bulk_carrier_anchored_in_the_Columbia_River.jpg/1920px-A_bulk_carrier_anchored_in_the_Columbia_River.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 66,
-    "bright": 130,
-    "contrast": 67,
-    "sharp": 4482
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111100000000000001000000000000000000000000000000001111001111111110111100000000000000000000000000000000000000000000000000000000000000000000011111111100000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/bulk-carrier/barco-granelero-liberiano-bulk-colombia-imo-9-fd5b94.jpg",
    "category": "bulk-carrier",
    "title": "Barco granelero liberiano \"BULK COLOMBIA\" IMO 9426245.jpg",
@@ -7970,7 +7750,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Barco_granelero_liberiano_%22BULK_COLOMBIA%22_IMO_9426245.jpg/1920px-Barco_granelero_liberiano_%22BULK_COLOMBIA%22_IMO_9426245.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 69,
     "bright": 146,
@@ -7990,7 +7770,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Bulk_Carrier_Spar_Virgo%2C_IMO_9299276.jpg/1920px-Bulk_Carrier_Spar_Virgo%2C_IMO_9299276.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 22,
     "bright": 168,
@@ -8010,7 +7790,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bulk_carrier_at_Halifax_Grain_Elevator.jpg/1920px-Bulk_carrier_at_Halifax_Grain_Elevator.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 91,
     "bright": 80,
@@ -8030,7 +7810,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bulk_carrier_undergoing_ship_recycling_in_Chattogram_%28Chittagong%29%2C_Bangladesh.jpg/1920px-Bulk_carrier_undergoing_ship_recycling_in_Chattogram_%28Chittagong%29%2C_Bangladesh.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 62,
     "bright": 159,
@@ -8038,66 +7818,6 @@
     "sharp": 5412
    },
    "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111110110100000111111000000000001111000000000001111100110000000111100011000000011000001111111101100000001111010110000000110000000000001111000000011000000000000001000000111111000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/bulk-carrier/freefall-lifeboat-of-the-bulk-carrier-queen-s-551732.jpg",
-   "category": "bulk-carrier",
-   "title": "Freefall lifeboat of the Bulk carrier Queen Sapphire at the Kwinana Bulk Terminal, June 2024 01.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Freefall_lifeboat_of_the_Bulk_carrier_Queen_Sapphire_at_the_Kwinana_Bulk_Terminal,_June_2024_01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Freefall_lifeboat_of_the_Bulk_carrier_Queen_Sapphire_at_the_Kwinana_Bulk_Terminal%2C_June_2024_01.jpg/1920px-Freefall_lifeboat_of_the_Bulk_carrier_Queen_Sapphire_at_the_Kwinana_Bulk_Terminal%2C_June_2024_01.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 53,
-    "bright": 141,
-    "contrast": 54,
-    "sharp": 2244
-   },
-   "hash": "1111111111000111001111111100011111111111110001111111111111000111011111111101011111111111110101111111111111111111001111111111111101111111111111111111111010011111111100000000000011110000000000001111000000000000111000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/bulk-carrier/freefall-lifeboat-of-the-bulk-carrier-queen-s-5b8ccb.jpg",
-   "category": "bulk-carrier",
-   "title": "Freefall lifeboat of the Bulk carrier Queen Sapphire at the Kwinana Bulk Terminal, June 2024 02.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Freefall_lifeboat_of_the_Bulk_carrier_Queen_Sapphire_at_the_Kwinana_Bulk_Terminal,_June_2024_02.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Freefall_lifeboat_of_the_Bulk_carrier_Queen_Sapphire_at_the_Kwinana_Bulk_Terminal%2C_June_2024_02.jpg/1920px-Freefall_lifeboat_of_the_Bulk_carrier_Queen_Sapphire_at_the_Kwinana_Bulk_Terminal%2C_June_2024_02.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 50,
-    "bright": 139,
-    "contrast": 52,
-    "sharp": 2405
-   },
-   "hash": "1111111111111000111111111111100011111111111110001111111111111000111111111111100111111111101110011111111111111001111111111011111111111011111101111111101111110111111111111111111111111111111110111111110001000001110000000000000010000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/bulk-carrier/mooring-of-the-bulk-carrier-hsl-mexico-at-the-75fc68.jpg",
-   "category": "bulk-carrier",
-   "title": "Mooring of the bulk carrier HSL Mexico at the Kwinana Bulk Jetty, November 2021 22.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Mooring_of_the_bulk_carrier_HSL_Mexico_at_the_Kwinana_Bulk_Jetty,_November_2021_22.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mooring_of_the_bulk_carrier_HSL_Mexico_at_the_Kwinana_Bulk_Jetty%2C_November_2021_22.jpg/1920px-Mooring_of_the_bulk_carrier_HSL_Mexico_at_the_Kwinana_Bulk_Jetty%2C_November_2021_22.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 83,
-    "bright": 124,
-    "contrast": 66,
-    "sharp": 1405
-   },
-   "hash": "1111111111111111111011111111111100000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000111111000001111111111111111111111111111111111111111111111111111111111111111",
    "w": 1280,
    "h": 960
   },
@@ -8110,7 +7830,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/View_from_the_bridge_of_a_dry_bulk_carrier_vessel.jpg/1920px-View_from_the_bridge_of_a_dry_bulk_carrier_vessel.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 50,
     "bright": 129,
@@ -8130,7 +7850,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Achilles_Bulker_in_Elliott_Bay_01.jpg/1920px-Achilles_Bulker_in_Elliott_Bay_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 55,
     "bright": 186,
@@ -8150,7 +7870,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Achilles_Bulker_in_Elliott_Bay_01_%28cropped%29.jpg/1920px-Achilles_Bulker_in_Elliott_Bay_01_%28cropped%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 78,
     "bright": 154,
@@ -8170,7 +7890,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Achilles_Bulker_in_Elliott_Bay_02.jpg/1920px-Achilles_Bulker_in_Elliott_Bay_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 43,
     "bright": 197,
@@ -8182,46 +7902,6 @@
    "h": 853
   },
   {
-   "file": "photos/bulk-carrier/bulk-carrier-crimson-princess-and-ship-loader-7be57b.jpg",
-   "category": "bulk-carrier",
-   "title": "Bulk carrier Crimson Princess and ship loader at Kwinana Bulk Jetty, July 2021 01.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Bulk_carrier_Crimson_Princess_and_ship_loader_at_Kwinana_Bulk_Jetty,_July_2021_01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Bulk_carrier_Crimson_Princess_and_ship_loader_at_Kwinana_Bulk_Jetty%2C_July_2021_01.jpg/1920px-Bulk_carrier_Crimson_Princess_and_ship_loader_at_Kwinana_Bulk_Jetty%2C_July_2021_01.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 62,
-    "bright": 131,
-    "contrast": 57,
-    "sharp": 3408
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110100001101111000000001110000000000111111000100010011111011100011001111000000000100000000000000000000000000000000000111000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/bulk-carrier/bulk-carrier-crimson-princess-and-ship-loader-3fd806.jpg",
-   "category": "bulk-carrier",
-   "title": "Bulk carrier Crimson Princess and ship loader at Kwinana Bulk Jetty, July 2021 02.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Bulk_carrier_Crimson_Princess_and_ship_loader_at_Kwinana_Bulk_Jetty,_July_2021_02.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Bulk_carrier_Crimson_Princess_and_ship_loader_at_Kwinana_Bulk_Jetty%2C_July_2021_02.jpg/1920px-Bulk_carrier_Crimson_Princess_and_ship_loader_at_Kwinana_Bulk_Jetty%2C_July_2021_02.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 63,
-    "bright": 133,
-    "contrast": 56,
-    "sharp": 3409
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111011111100000001101110000000101110000000000111110101100110011111001000001001100000000000100000000000000000000100000000000000100100000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/product-tanker/tanker-sten-suomi-at-a-fuel-depot-in-stockhol-f2f40d.jpg",
    "category": "product-tanker",
    "title": "Tanker Sten Suomi at a fuel depot in Stockholm.jpg",
@@ -8230,7 +7910,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Tanker_Sten_Suomi_at_a_fuel_depot_in_Stockholm.jpg/1920px-Tanker_Sten_Suomi_at_a_fuel_depot_in_Stockholm.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 63,
     "bright": 129,
@@ -8250,7 +7930,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Chemical_tanker_Ramira_-_IMO_9890599_-_North_Sea_Canal_at_IJmuiden-8144.jpg/1920px-Chemical_tanker_Ramira_-_IMO_9890599_-_North_Sea_Canal_at_IJmuiden-8144.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 77,
     "bright": 159,
@@ -8262,46 +7942,6 @@
    "h": 720
   },
   {
-   "file": "photos/product-tanker/chemical-tanker-undergoing-ship-recycling-at-eeec99.jpg",
-   "category": "product-tanker",
-   "title": "Chemical tanker undergoing ship recycling at Alang, Gujarat, India.jpg",
-   "credit": "Nayeemgms / Wikimedia Commons (CC BY 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Chemical_tanker_undergoing_ship_recycling_at_Alang,_Gujarat,_India.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Chemical_tanker_undergoing_ship_recycling_at_Alang%2C_Gujarat%2C_India.jpg/1920px-Chemical_tanker_undergoing_ship_recycling_at_Alang%2C_Gujarat%2C_India.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 77,
-    "bright": 141,
-    "contrast": 74,
-    "sharp": 3365
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111100111111101111100001111111111110000001111111111000000111100000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 719
-  },
-  {
-   "file": "photos/product-tanker/panagia-lady-chemical-tanker-digital-transpor-335871.jpg",
-   "category": "product-tanker",
-   "title": "Panagia Lady, chemical tanker, Digital Transport Limited, IMO 9241085, exiting port of Mombasa.jpg",
-   "credit": "Ian Kiptoo / Wikimedia Commons (CC BY 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Panagia_Lady,_chemical_tanker,_Digital_Transport_Limited,_IMO_9241085,_exiting_port_of_Mombasa.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Panagia_Lady%2C_chemical_tanker%2C_Digital_Transport_Limited%2C_IMO_9241085%2C_exiting_port_of_Mombasa.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 79,
-    "bright": 149,
-    "contrast": 61,
-    "sharp": 2736
-   },
-   "hash": "1111111001000000111111111100000011111111111011111111111111111111111111111111111111111111111111111111111111111111111110001111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/product-tanker/unmooring-and-departure-of-the-oil-chemical-t-cc7fd6.jpg",
    "category": "product-tanker",
    "title": "Unmooring and departure of the Oil & Chemical Tanker Gulf Muttrah from BP Oil Refinery Jetty, Kwinana, October 2021 02.jpg",
@@ -8310,7 +7950,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_02.jpg/1920px-Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 82,
     "bright": 171,
@@ -8318,26 +7958,6 @@
     "sharp": 820
    },
    "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111100111111111111100000000011111110000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111111111111111110111111111111111",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/product-tanker/unmooring-and-departure-of-the-oil-chemical-t-9ed138.jpg",
-   "category": "product-tanker",
-   "title": "Unmooring and departure of the Oil & Chemical Tanker Gulf Muttrah from BP Oil Refinery Jetty, Kwinana, October 2021 07.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty,_Kwinana,_October_2021_07.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_07.jpg/1920px-Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_07.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 88,
-    "bright": 160,
-    "contrast": 33,
-    "sharp": 445
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111001111111111111000001111111000000000000000000000000000000000000000000000000000111111111111100011111111111110001111111111111",
    "w": 1280,
    "h": 960
   },
@@ -8350,7 +7970,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_19.jpg/1920px-Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_19.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 85,
     "bright": 168,
@@ -8370,7 +7990,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_25.jpg/1920px-Unmooring_and_departure_of_the_Oil_%26_Chemical_Tanker_Gulf_Muttrah_from_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2021_25.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 105,
     "bright": 162,
@@ -8390,7 +8010,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Oil_Products_Tanker_Absolute_1_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_April_2022_03.jpg/1920px-Oil_Products_Tanker_Absolute_1_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_April_2022_03.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 68,
     "bright": 135,
@@ -8410,7 +8030,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Oil_Products_Tanker_Absolute_arriving_in_Fremantle_Outer_Harbour%2C_August_2021_05.jpg/1920px-Oil_Products_Tanker_Absolute_arriving_in_Fremantle_Outer_Harbour%2C_August_2021_05.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 122,
     "bright": 130,
@@ -8430,7 +8050,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Paddle_Steamer_Constitution_near_Stanley_Park%2C_Vancouver_20240831_1.jpg/1920px-Paddle_Steamer_Constitution_near_Stanley_Park%2C_Vancouver_20240831_1.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 84,
     "bright": 102,
@@ -8438,26 +8058,6 @@
     "sharp": 4235
    },
    "hash": "1111111111111111111111111111111111111111111111111111000000000001111000000000000010000000000000000000000000000000000000000110000000001111111000000000111111111000001011111111110011101111111100000000111111110000000011111111000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/riverboat/d-cor-molly-brown-riverboat-20150802-11h21-10-1b9198.jpg",
-   "category": "riverboat",
-   "title": "Décor Molly Brown Riverboat - 20150802 11h21 (10665).jpg",
-   "credit": "Another one of my pictures: This photogr / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9cor_Molly_Brown_Riverboat_-_20150802_11h21_(10665).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/D%C3%A9cor_Molly_Brown_Riverboat_-_20150802_11h21_%2810665%29.jpg/1920px-D%C3%A9cor_Molly_Brown_Riverboat_-_20150802_11h21_%2810665%29.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 67,
-    "bright": 91,
-    "contrast": 56,
-    "sharp": 7178
-   },
-   "hash": "0110000000111111101110000011111111110000001111111111000001111111111000001111111111111100001111110000000000110001000000000011000110000000001001110000000001110011000000001110011100000001111000110000000001111111111110001111111111111111111101111111111111111111",
    "w": 1280,
    "h": 853
   },
@@ -8470,7 +8070,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/L%C3%BCbeck%2C_Elbe-L%C3%BCbeck-Kanal%2C_Betonschiff_-Seaside_%26_Riverboat-_--_2017_--_0275.jpg/1920px-L%C3%BCbeck%2C_Elbe-L%C3%BCbeck-Kanal%2C_Betonschiff_-Seaside_%26_Riverboat-_--_2017_--_0275.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 54,
     "bright": 151,
@@ -8490,7 +8090,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/May_2011_Moskva_River_ship_02.jpg/1920px-May_2011_Moskva_River_ship_02.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 55,
     "bright": 93,
@@ -8502,26 +8102,6 @@
    "h": 805
   },
   {
-   "file": "photos/riverboat/perm-kama-river-passenger-river-ship-moskva-2-8ba0e5.jpg",
-   "category": "riverboat",
-   "title": "Perm. Kama River. Passenger river ship Moskva-210 P6242370 2575.jpg",
-   "credit": "Alexxx1979 / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Perm._Kama_River._Passenger_river_ship_Moskva-210_P6242370_2575.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Perm._Kama_River._Passenger_river_ship_Moskva-210_P6242370_2575.jpg/1920px-Perm._Kama_River._Passenger_river_ship_Moskva-210_P6242370_2575.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 48,
-    "bright": 135,
-    "contrast": 51,
-    "sharp": 2993
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110000111111000000000000000000000000000000000000000000000000000001100011111011111000001000000110000000100000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 853
-  },
-  {
    "file": "photos/riverboat/paddle-steamer-gem-swan-hill-victoria-jpg-857327.jpg",
    "category": "riverboat",
    "title": "Paddle Steamer GEM (Swan Hill Victoria).jpg",
@@ -8530,7 +8110,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Paddle_Steamer_GEM_%28Swan_Hill_Victoria%29.jpg/1920px-Paddle_Steamer_GEM_%28Swan_Hill_Victoria%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 48,
     "bright": 100,
@@ -8542,86 +8122,6 @@
    "h": 859
   },
   {
-   "file": "photos/riverboat/side-lever-tug-paddle-steamer-engine-king-s-i-bb7c02.jpg",
-   "category": "riverboat",
-   "title": "Side-lever tug paddle steamer engine. King's Inch, Renfrew.jpg",
-   "credit": "Rosser1954 / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Side-lever_tug_paddle_steamer_engine._King%27s_Inch,_Renfrew.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Side-lever_tug_paddle_steamer_engine._King%27s_Inch%2C_Renfrew.jpg/1920px-Side-lever_tug_paddle_steamer_engine._King%27s_Inch%2C_Renfrew.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 49,
-    "bright": 147,
-    "contrast": 68,
-    "sharp": 5067
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111011011111111111100001101011111111111110000000000111111000000000001100100000000000110000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 686
-  },
-  {
-   "file": "photos/riverboat/southern-bell-paddle-steamer-glasgow-garden-f-aa0773.jpg",
-   "category": "riverboat",
-   "title": "Southern Bell paddle steamer, Glasgow Garden Festival.jpg",
-   "credit": "LornaMCampbell / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Southern_Bell_paddle_steamer,_Glasgow_Garden_Festival.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Southern_Bell_paddle_steamer%2C_Glasgow_Garden_Festival.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 118,
-    "bright": 108,
-    "contrast": 63,
-    "sharp": 1277
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111101100000000011110110000000001111111111111111001111111110111100000100000000110000000000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 967
-  },
-  {
-   "file": "photos/riverboat/2008-11-27-riverboat-talkshow-jpg-de52f0.jpg",
-   "category": "riverboat",
-   "title": "2008-11-27 Riverboat-Talkshow.jpg",
-   "credit": "Je-str / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:2008-11-27_Riverboat-Talkshow.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/2008-11-27_Riverboat-Talkshow.jpg/1920px-2008-11-27_Riverboat-Talkshow.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 118,
-    "bright": 84,
-    "contrast": 55,
-    "sharp": 5567
-   },
-   "hash": "0000000000000000001111100110011011111001001100001001100000110000100101001010000010010100111000001001011110111000001100011011110001111001110111100011110111011110001101111111111000101111111111000000111111111000000001111111100000000111101100001100001100110000",
-   "w": 1280,
-   "h": 338
-  },
-  {
-   "file": "photos/riverboat/89-william-england-riverboat-salaberry-on-the-4dba00.jpg",
-   "category": "riverboat",
-   "title": "89 William England - Riverboat Salaberry on the Lachine Canal, Montreal.jpg",
-   "credit": "William England / Wikimedia Commons (Public domain)",
-   "page": "https://commons.wikimedia.org/wiki/File:89_William_England_-_Riverboat_Salaberry_on_the_Lachine_Canal,_Montreal.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/89_William_England_-_Riverboat_Salaberry_on_the_Lachine_Canal%2C_Montreal.jpg/1920px-89_William_England_-_Riverboat_Salaberry_on_the_Lachine_Canal%2C_Montreal.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 46,
-    "bright": 148,
-    "contrast": 77,
-    "sharp": 2213
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111010011111111111100000000000000000000000000000000000100000000000000000000000011000111100000000111011111000000111111111110000000111111111100001110110000000010000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 1118
-  },
-  {
    "file": "photos/riverboat/city-of-new-orleans-riverboat-at-woldenberg-p-6cc0c0.jpg",
    "category": "riverboat",
    "title": "City of New Orleans Riverboat at Woldenberg Park, New Orleans, January 2020 - 01.jpg",
@@ -8630,7 +8130,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_01.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 46,
     "bright": 143,
@@ -8650,7 +8150,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_02.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 46,
     "bright": 141,
@@ -8670,7 +8170,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_05.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_05.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 54,
     "bright": 127,
@@ -8690,7 +8190,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_06.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_06.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 54,
     "bright": 151,
@@ -8710,7 +8210,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_07.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_07.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 47,
     "bright": 127,
@@ -8730,7 +8230,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_08.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_08.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 39,
     "bright": 139,
@@ -8750,7 +8250,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_09.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_09.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 40,
     "bright": 146,
@@ -8770,7 +8270,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_11.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_11.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 33,
     "bright": 155,
@@ -8790,7 +8290,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_12.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_12.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 45,
     "bright": 133,
@@ -8810,7 +8310,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_13.jpg/1920px-City_of_New_Orleans_Riverboat_at_Woldenberg_Park%2C_New_Orleans%2C_January_2020_-_13.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 41,
     "bright": 140,
@@ -8818,26 +8318,6 @@
     "sharp": 5320
    },
    "hash": "1111111111111111110111111111110011111111111100001111111111000000111111100000011011111111000000001110110000000001111000000000111011100000000010001110000000000000100000000000000011000000000000001000000000000000100000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/riverboat/j27-800-riverboat-br-cke-jpg-563f8a.jpg",
-   "category": "riverboat",
-   "title": "J27 800 »Riverboat«-Brücke.jpg",
-   "credit": "Falk2 / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:J27_800_%C2%BBRiverboat%C2%AB-Br%C3%BCcke.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/J27_800_%C2%BBRiverboat%C2%AB-Br%C3%BCcke.jpg/1920px-J27_800_%C2%BBRiverboat%C2%AB-Br%C3%BCcke.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 58,
-    "bright": 109,
-    "contrast": 61,
-    "sharp": 5170
-   },
-   "hash": "1111111111111111111111111111111100011111111111000000001000000000000000110011111000000000000000000000000000000000000000000000000000000000010000000000000001000000000001111100000000111111111110000011111111111100111111111110000000111111111000000111111111100000",
    "w": 1280,
    "h": 853
   },
@@ -8850,7 +8330,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/2023-11-27_01_Tug%2C_COOPER_MORAN_-_IMO_9812547_-_Savannah_GA_USA.jpg/1920px-2023-11-27_01_Tug%2C_COOPER_MORAN_-_IMO_9812547_-_Savannah_GA_USA.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 94,
     "bright": 148,
@@ -8870,7 +8350,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tug_Mark_Moran_Pier_13_Baltimore_MD1.jpg/1920px-Tug_Mark_Moran_Pier_13_Baltimore_MD1.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 20,
     "bright": 165,
@@ -8882,66 +8362,6 @@
    "h": 839
   },
   {
-   "file": "photos/tug/tug-ship-boka-striker-imo-9737230-12-06-2025-7f0d44.jpg",
-   "category": "tug",
-   "title": "Tug ship BOKA STRIKER. IMO 9737230. 12-06-2025 (d.j.b.). 01.jpg",
-   "credit": "Dominicus Johannes Bergsma. / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_(d.j.b.)._01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_%28d.j.b.%29._01.jpg/1920px-Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_%28d.j.b.%29._01.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 35,
-    "bright": 115,
-    "contrast": 68,
-    "sharp": 3940
-   },
-   "hash": "0000111111111110111111111100011111111110010001111110000000000011111000000000001111100000000000111100000000000011000000000100011110000000010011111000000001001111100001000100011101100101011101111110000101110111111001000011111111111110000000111111110001000001",
-   "w": 1280,
-   "h": 1280
-  },
-  {
-   "file": "photos/tug/tug-ship-boka-striker-imo-9737230-12-06-2025-e09955.jpg",
-   "category": "tug",
-   "title": "Tug ship BOKA STRIKER. IMO 9737230. 12-06-2025 (d.j.b.). 03.jpg",
-   "credit": "Dominicus Johannes Bergsma. / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_(d.j.b.)._03.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_%28d.j.b.%29._03.jpg/1920px-Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_%28d.j.b.%29._03.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 68,
-    "bright": 113,
-    "contrast": 58,
-    "sharp": 4139
-   },
-   "hash": "1111100110111111111110010010111011111000000010001111110001000000001111011100000000001101110011100000000110011111000000010000000100000000000000010000000100000000000100111000001110001111110011110000111111000111011111111110010001111111111110001111111111111000",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/tug/tug-ship-boka-striker-imo-9737230-12-06-2025-98c8bc.jpg",
-   "category": "tug",
-   "title": "Tug ship BOKA STRIKER. IMO 9737230. 12-06-2025 (d.j.b.). 04.jpg",
-   "credit": "Dominicus Johannes Bergsma. / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_(d.j.b.)._04.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_%28d.j.b.%29._04.jpg/1920px-Tug_ship_BOKA_STRIKER._IMO_9737230._12-06-2025_%28d.j.b.%29._04.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 84,
-    "bright": 109,
-    "contrast": 59,
-    "sharp": 5041
-   },
-   "hash": "1111011111111000111100111101110001110011110111000011011111111100000101110111100100000011111100010001001111100000000000111100001000000001110001000001000100000100001100000100000000110001010011000101001111001100100000110000010010010011110001001001001111000100",
-   "w": 1280,
-   "h": 575
-  },
-  {
    "file": "photos/tug/tugboat-tug-july-2012-jpg-120367.jpg",
    "category": "tug",
    "title": "Tugboat Tug July 2012.jpg",
@@ -8950,7 +8370,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Tugboat_Tug_July_2012.jpg/1920px-Tugboat_Tug_July_2012.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 49,
     "bright": 152,
@@ -8970,7 +8390,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Lahad_Datu_Sabah_Tug-boats-01.jpg/1920px-Lahad_Datu_Sabah_Tug-boats-01.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 18,
     "bright": 189,
@@ -8990,7 +8410,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Tug_RB-250_in_SPB.jpg/1920px-Tug_RB-250_in_SPB.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 82,
     "bright": 117,
@@ -9002,26 +8422,6 @@
    "h": 848
   },
   {
-   "file": "photos/tug/tug-boat-going-towards-the-und-adriyatik-jpg-db93f0.jpg",
-   "category": "tug",
-   "title": "Tug boat going towards the UND Adriyatik.JPG",
-   "credit": "Orlovic / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Tug_boat_going_towards_the_UND_Adriyatik.JPG",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Tug_boat_going_towards_the_UND_Adriyatik.JPG/1920px-Tug_boat_going_towards_the_UND_Adriyatik.JPG",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 21,
-    "bright": 123,
-    "contrast": 35,
-    "sharp": 3971
-   },
-   "hash": "1111111111000000111111111110000011111111111000001111111111000000111111000000000000111000000000000000000000000000000000000000000011110001000000001111000111111110111111111111111111111111111110001111111100000000110000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/tug/2018-09-23-01-tug-charles-h-cates-i-imo-87032-6caa8f.jpg",
    "category": "tug",
    "title": "2018-09-23 01 Tug, CHARLES H. CATES I - IMO 8703218 - Vancouver BC CAN.jpg",
@@ -9030,7 +8430,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/2018-09-23_01_Tug%2C_CHARLES_H._CATES_I_-_IMO_8703218_-_Vancouver_BC_CAN.jpg/1920px-2018-09-23_01_Tug%2C_CHARLES_H._CATES_I_-_IMO_8703218_-_Vancouver_BC_CAN.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 49,
     "bright": 123,
@@ -9050,7 +8450,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Sand_Man_tug_01A.jpg/1920px-Sand_Man_tug_01A.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 112,
     "bright": 101,
@@ -9070,7 +8470,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Tug_%27Lulu%27_at_rear_of_ship_%27Seafreeze_America%27_in_the_Fremont_Cut_01_%28cropped%29.jpg/1920px-Tug_%27Lulu%27_at_rear_of_ship_%27Seafreeze_America%27_in_the_Fremont_Cut_01_%28cropped%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 45,
     "bright": 136,
@@ -9090,7 +8490,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/SAAM_tug_Point_Valiant_at_Port_Edward_Harbour_in_Winter.jpg/1920px-SAAM_tug_Point_Valiant_at_Port_Edward_Harbour_in_Winter.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 73,
     "bright": 109,
@@ -9110,7 +8510,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/EMS_TUG_5744.jpg/1920px-EMS_TUG_5744.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 29,
     "bright": 147,
@@ -9122,66 +8522,6 @@
    "h": 853
   },
   {
-   "file": "photos/tug/low-water-on-mississippi-new-orleans-tug-alli-759164.jpg",
-   "category": "tug",
-   "title": "Low Water on Mississippi, New Orleans - Tug Allison S, 10 December 2022 - 01.jpg",
-   "credit": "Infrogmation of New Orleans / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Low_Water_on_Mississippi,_New_Orleans_-_Tug_Allison_S,_10_December_2022_-_01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Low_Water_on_Mississippi%2C_New_Orleans_-_Tug_Allison_S%2C_10_December_2022_-_01.jpg/1920px-Low_Water_on_Mississippi%2C_New_Orleans_-_Tug_Allison_S%2C_10_December_2022_-_01.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 47,
-    "bright": 137,
-    "contrast": 71,
-    "sharp": 5376
-   },
-   "hash": "0111111111111111001111111111111101111111111111111101111111111111000001111111111100000111000111110000000000001111000000100011111111000000011111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/tug/low-water-on-mississippi-new-orleans-tug-alli-12160d.jpg",
-   "category": "tug",
-   "title": "Low Water on Mississippi, New Orleans - Tug Allison S, 10 December 2022 - 02.jpg",
-   "credit": "Infrogmation of New Orleans / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Low_Water_on_Mississippi,_New_Orleans_-_Tug_Allison_S,_10_December_2022_-_02.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Low_Water_on_Mississippi%2C_New_Orleans_-_Tug_Allison_S%2C_10_December_2022_-_02.jpg/1920px-Low_Water_on_Mississippi%2C_New_Orleans_-_Tug_Allison_S%2C_10_December_2022_-_02.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 45,
-    "bright": 150,
-    "contrast": 70,
-    "sharp": 2592
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110011111011111111101100000000000000110000000011110000000000000111000000000000001100000000000000111000000000000000100000000000000010000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/tug/low-water-on-mississippi-new-orleans-tug-alli-83ac5a.jpg",
-   "category": "tug",
-   "title": "Low Water on Mississippi, New Orleans - Tug Allison S, 10 December 2022 - 03.jpg",
-   "credit": "Infrogmation of New Orleans / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Low_Water_on_Mississippi,_New_Orleans_-_Tug_Allison_S,_10_December_2022_-_03.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Low_Water_on_Mississippi%2C_New_Orleans_-_Tug_Allison_S%2C_10_December_2022_-_03.jpg/1920px-Low_Water_on_Mississippi%2C_New_Orleans_-_Tug_Allison_S%2C_10_December_2022_-_03.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 53,
-    "bright": 147,
-    "contrast": 70,
-    "sharp": 5108
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111110001111111000011111111111000000111111111110000011110000110010011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/tug/rt-tug-pusher4-jpg-3c62a8.jpg",
    "category": "tug",
    "title": "RT tug pusher4.jpg",
@@ -9190,7 +8530,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/RT_tug_pusher4.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 70,
     "bright": 132,
@@ -9210,7 +8550,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Tug_Boat_NY_1.jpg/1920px-Tug_Boat_NY_1.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 63,
     "bright": 102,
@@ -9230,7 +8570,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Tug_Boats_For_Sale_at_Overstockboats.jpg/1920px-Tug_Boats_For_Sale_at_Overstockboats.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 50,
     "bright": 136,
@@ -9238,26 +8578,6 @@
     "sharp": 4572
    },
    "hash": "1111111111111111111111111111111111111111111111111111111111111111100111011111111110011111111111111011111111111111100111111010111100010001100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 720
-  },
-  {
-   "file": "photos/tug/tug-in-auckland-inlet-gladstone-2014-01-jpg-bef8f6.jpg",
-   "category": "tug",
-   "title": "Tug in Auckland Inlet, Gladstone, 2014 01.jpg",
-   "credit": "Kerry Raymond / Wikimedia Commons (CC BY 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Tug_in_Auckland_Inlet,_Gladstone,_2014_01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tug_in_Auckland_Inlet%2C_Gladstone%2C_2014_01.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 44,
-    "bright": 158,
-    "contrast": 43,
-    "sharp": 1042
-   },
-   "hash": "0111111111111111011111111111111101111111111111111111111111111111011110101111111100000000000001110000000000000001000000000000000000100011100000001000000001110110110000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000",
    "w": 1280,
    "h": 720
   },
@@ -9270,7 +8590,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Crude_Oil_Tanker_Emerald_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_September_2021_01.jpg/1920px-Crude_Oil_Tanker_Emerald_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_September_2021_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 24,
     "bright": 174,
@@ -9290,7 +8610,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Crude_Oil_Tanker_Emerald_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_September_2021_03.jpg/1920px-Crude_Oil_Tanker_Emerald_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_September_2021_03.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 30,
     "bright": 160,
@@ -9310,7 +8630,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Crude_Oil_Tanker_Golden_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_December_2022_01.jpg/1920px-Crude_Oil_Tanker_Golden_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_December_2022_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 43,
     "bright": 155,
@@ -9330,7 +8650,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Crude_Oil_Tanker_Golden_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_December_2022_02.jpg/1920px-Crude_Oil_Tanker_Golden_Shiner_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_December_2022_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 38,
     "bright": 165,
@@ -9350,7 +8670,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Crude_Oil_Tanker_Nave_Rigel_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_July_2021_05.jpg/1920px-Crude_Oil_Tanker_Nave_Rigel_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_July_2021_05.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 31,
     "bright": 144,
@@ -9370,7 +8690,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Crude_Oil_Tanker_Nave_Rigel_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_July_2021_10.jpg/1920px-Crude_Oil_Tanker_Nave_Rigel_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_July_2021_10.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 29,
     "bright": 153,
@@ -9390,7 +8710,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Crude_Oil_Tanker_Njord_DF_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2023_05.jpg/1920px-Crude_Oil_Tanker_Njord_DF_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2023_05.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 52,
     "bright": 158,
@@ -9410,7 +8730,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Crude_Oil_Tanker_SFL_Lion_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2022_01.jpg/1920px-Crude_Oil_Tanker_SFL_Lion_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2022_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 92,
     "bright": 170,
@@ -9430,7 +8750,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Crude_Oil_Tanker_STI_Guard_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_November_2023_01.jpg/1920px-Crude_Oil_Tanker_STI_Guard_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_November_2023_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 83,
     "bright": 165,
@@ -9450,7 +8770,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Crude_Oil_Tanker_STI_Guard_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_November_2023_02.jpg/1920px-Crude_Oil_Tanker_STI_Guard_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_November_2023_02.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 81,
     "bright": 157,
@@ -9470,7 +8790,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Crude_oil_tanker_Eagle_San_Diego.jpg/1920px-Crude_oil_tanker_Eagle_San_Diego.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 53,
     "bright": 156,
@@ -9482,66 +8802,6 @@
    "h": 486
   },
   {
-   "file": "photos/crude-tanker/oil-chemical-tanker-jo-kari-and-crude-oil-tan-71bebc.jpg",
-   "category": "crude-tanker",
-   "title": "Oil & Chemical Tanker Jo Kari and Crude Oil Tanker SFL Lion at BP Oil Refinery Jetty, Kwinana, October 2022.jpg",
-   "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Oil_%26_Chemical_Tanker_Jo_Kari_and_Crude_Oil_Tanker_SFL_Lion_at_BP_Oil_Refinery_Jetty,_Kwinana,_October_2022.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Oil_%26_Chemical_Tanker_Jo_Kari_and_Crude_Oil_Tanker_SFL_Lion_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2022.jpg/1920px-Oil_%26_Chemical_Tanker_Jo_Kari_and_Crude_Oil_Tanker_SFL_Lion_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2022.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 98,
-    "bright": 160,
-    "contrast": 35,
-    "sharp": 972
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110001111000001100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000111111111",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/crude-tanker/vlcc-aktaia-oil-tanker-jpg-5a4142.jpg",
-   "category": "crude-tanker",
-   "title": "VLCC Aktaia, Oil tanker.jpg",
-   "credit": "Martian-2008 / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:VLCC_Aktaia,_Oil_tanker.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/VLCC_Aktaia%2C_Oil_tanker.jpg/1920px-VLCC_Aktaia%2C_Oil_tanker.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 87,
-    "bright": 99,
-    "contrast": 55,
-    "sharp": 2206
-   },
-   "hash": "1111111111111111111111111111111111001111111111111001111111111111110111111101111101011111111111101111111111111111111111111110000011111111000000000000000000000000000000000000000000000000000000000000111110000000001111111000000000000001100100000000000111100000",
-   "w": 1280,
-   "h": 720
-  },
-  {
-   "file": "photos/cruise-ship/03613-isl-akureyri-cruise-vessel-vapors-v-p-j-f6f04e.jpg",
-   "category": "cruise-ship",
-   "title": "03613 ISL Akureyri cruise vessel vapors V P.jpg",
-   "credit": "Virtual-Pano / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:03613_ISL_Akureyri_cruise_vessel_vapors_V_P.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/03613_ISL_Akureyri_cruise_vessel_vapors_V_P.jpg/1920px-03613_ISL_Akureyri_cruise_vessel_vapors_V_P.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 45,
-    "bright": 148,
-    "contrast": 61,
-    "sharp": 3202
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111110111000000000000111100000000000000000000001000000000111000000000001111101000001011111110011001100000000000001110000000100000001111111110000000000111100000000000010110000000",
-   "w": 1280,
-   "h": 640
-  },
-  {
    "file": "photos/cruise-ship/bolgar-cruise-ship-solnechnyy-gorod-p5182061-804540.jpg",
    "category": "cruise-ship",
    "title": "Bolgar. Cruise ship Solnechnyy Gorod P5182061 2200.jpg",
@@ -9550,7 +8810,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Bolgar._Cruise_ship_Solnechnyy_Gorod_P5182061_2200.jpg/1920px-Bolgar._Cruise_ship_Solnechnyy_Gorod_P5182061_2200.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 58,
     "bright": 119,
@@ -9570,7 +8830,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Borealis_%28ship%2C_1997%29_at_Liverpool_Cruise_Terminal_2.jpg/1920px-Borealis_%28ship%2C_1997%29_at_Liverpool_Cruise_Terminal_2.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 48,
     "bright": 136,
@@ -9590,7 +8850,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cruise_ship_Le_Lyrial_off_Anvers_Island%2C_Antarctica_V-P.jpg/1920px-Cruise_ship_Le_Lyrial_off_Anvers_Island%2C_Antarctica_V-P.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 105,
     "bright": 111,
@@ -9610,7 +8870,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Cruise_ship_Modigliani_Bamberg-20220610-RM-170943.jpg/1920px-Cruise_ship_Modigliani_Bamberg-20220610-RM-170943.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 81,
     "bright": 131,
@@ -9630,7 +8890,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Cruise_ship_Modigliani_Bamberg-20220610-RM-171024.jpg/1920px-Cruise_ship_Modigliani_Bamberg-20220610-RM-171024.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 43,
     "bright": 163,
@@ -9650,7 +8910,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Cruise_ship_Modigliani_Bamberg-20220610-RM-175403.jpg/1920px-Cruise_ship_Modigliani_Bamberg-20220610-RM-175403.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 106,
     "bright": 100,
@@ -9670,7 +8930,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Cruise_ship_Modigliani_Bamberg_8285963.jpg/1920px-Cruise_ship_Modigliani_Bamberg_8285963.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 74,
     "bright": 118,
@@ -9690,7 +8950,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Cruise_ship_in_the_Port_of_Nagasaki%2C_20240814_0829_3199.jpg/1920px-Cruise_ship_in_the_Port_of_Nagasaki%2C_20240814_0829_3199.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 51,
     "bright": 133,
@@ -9710,7 +8970,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cruise_vessel_Expedition_off_Cuverville_Island.jpg/1920px-Cruise_vessel_Expedition_off_Cuverville_Island.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 59,
     "bright": 161,
@@ -9730,7 +8990,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Vasco_da_Gama_%28ship%2C_1993%29_at_Liverpool_Cruise_Terminal_1.jpg/1920px-Vasco_da_Gama_%28ship%2C_1993%29_at_Liverpool_Cruise_Terminal_1.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 43,
     "bright": 109,
@@ -9750,7 +9010,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Vasco_da_Gama_%28ship%2C_1993%29_at_Liverpool_Cruise_Terminal_2.jpg/1920px-Vasco_da_Gama_%28ship%2C_1993%29_at_Liverpool_Cruise_Terminal_2.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 54,
     "bright": 125,
@@ -9770,7 +9030,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Volga_River._Cruise_ship_President_P5212945_2200.jpg/1920px-Volga_River._Cruise_ship_President_P5212945_2200.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 94,
     "bright": 126,
@@ -9790,7 +9050,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Volga_River._River_cruise_ship_Valeriy_Chkalov_P5171824_2200.jpg/1920px-Volga_River._River_cruise_ship_Valeriy_Chkalov_P5171824_2200.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 44,
     "bright": 132,
@@ -9810,7 +9070,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/ZAANDAM_Cruise_in_Quebec_City.jpg/1920px-ZAANDAM_Cruise_in_Quebec_City.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 60,
     "bright": 126,
@@ -9830,7 +9090,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_01.jpg/1920px-2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_01.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 73,
     "bright": 112,
@@ -9850,7 +9110,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_03.jpg/1920px-2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_03.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 60,
     "bright": 137,
@@ -9870,7 +9130,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_04.jpg/1920px-2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_04.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 103,
     "bright": 119,
@@ -9882,26 +9142,6 @@
    "h": 853
   },
   {
-   "file": "photos/cruise-ship/2014-mv-arcadia-cruise-ship-port-of-barcelona-8677ad.jpg",
-   "category": "cruise-ship",
-   "title": "2014- MV Arcadia Cruise Ship, Port of Barcelona, Spain ( Ank Kumar ) 05.jpg",
-   "credit": "Ank Kumar / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:2014-_MV_Arcadia_Cruise_Ship,_Port_of_Barcelona,_Spain_(_Ank_Kumar_)_05.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_05.jpg/1920px-2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_05.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 58,
-    "bright": 148,
-    "contrast": 58,
-    "sharp": 1512
-   },
-   "hash": "0111111111111100011111111111110001111111111111100111111111111110011111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000110000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 854
-  },
-  {
    "file": "photos/shipyard/tank-barge-gm-11105-in-dry-dock-jpg-14f442.jpg",
    "category": "shipyard",
    "title": "Tank Barge GM 11105 in Dry Dock.jpg",
@@ -9910,7 +9150,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Tank_Barge_GM_11105_in_Dry_Dock.jpg/1920px-Tank_Barge_GM_11105_in_Dry_Dock.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 89,
     "bright": 111,
@@ -9922,26 +9162,6 @@
    "h": 960
   },
   {
-   "file": "photos/shipyard/covered-shipyard-webp-bb5485.jpg",
-   "category": "shipyard",
-   "title": "Covered shipyard.webp",
-   "credit": "Wikideas1 / Wikimedia Commons (CC0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Covered_shipyard.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Covered_shipyard.webp/1920px-Covered_shipyard.webp",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 87,
-    "bright": 52,
-    "contrast": 36,
-    "sharp": 783
-   },
-   "hash": "0111111111111111011111111111111111111011111111110100111111111111011011111110000011111101100000001111011110000110011001111100000001000011011000000101001100100000000100010000000001000000100000000100000000000000010000000000000001000000000000000000000000000000",
-   "w": 1280,
-   "h": 760
-  },
-  {
    "file": "photos/shipyard/edam-kwakelsteeg-view-ese-on-shipyard-jpg-daf1b8.jpg",
    "category": "shipyard",
    "title": "Edam - Kwakelsteeg - View ESE on Shipyard.jpg",
@@ -9950,7 +9170,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Edam_-_Kwakelsteeg_-_View_ESE_on_Shipyard.jpg/1920px-Edam_-_Kwakelsteeg_-_View_ESE_on_Shipyard.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 89,
     "bright": 120,
@@ -9962,66 +9182,6 @@
    "h": 847
   },
   {
-   "file": "photos/shipyard/newark-castle-and-ferguson-marine-shipyard-ge-aafb3a.jpg",
-   "category": "shipyard",
-   "title": "Newark castle and Ferguson Marine shipyard - geograph.org.uk - 7722858.jpg",
-   "credit": "Thomas Nugent / Wikimedia Commons (CC BY-SA 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Newark_castle_and_Ferguson_Marine_shipyard_-_geograph.org.uk_-_7722858.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Newark_castle_and_Ferguson_Marine_shipyard_-_geograph.org.uk_-_7722858.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 62,
-    "bright": 135,
-    "contrast": 63,
-    "sharp": 2589
-   },
-   "hash": "0111111111111111111111111111111101111111111111111111111111111111011111111111111101111111111111110111111111111111011111000111111100000000011111110000000000001000000000000000001100000000000000110011000000001101000100000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 720
-  },
-  {
-   "file": "photos/shipyard/ploughing-at-shipyard-belize-jpg-6ae35c.jpg",
-   "category": "shipyard",
-   "title": "Ploughing at Shipyard Belize.jpg",
-   "credit": "Sipyardbelize / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Ploughing_at_Shipyard_Belize.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Ploughing_at_Shipyard_Belize.jpg/1920px-Ploughing_at_Shipyard_Belize.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 67,
-    "bright": 142,
-    "contrast": 66,
-    "sharp": 4352
-   },
-   "hash": "1111100000000000100111000000000010000000000000001111100000000001111111101001111111111111111111111111100000011111111100000000111111110000000011110000000000000111000001000010000000000000100000000100000000000000110010000000000011111111111111111111111111111111",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/shipyard/waverton-n-s-w-remnants-of-woodley-s-shipyard-6b8474.jpg",
-   "category": "shipyard",
-   "title": "Waverton, N.S.W. - Remnants of Woodley's Shipyard (February 2023).jpg",
-   "credit": "TrimmerinWiki / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Waverton,_N.S.W._-_Remnants_of_Woodley%27s_Shipyard_(February_2023).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Waverton%2C_N.S.W._-_Remnants_of_Woodley%27s_Shipyard_%28February_2023%29.jpg/1920px-Waverton%2C_N.S.W._-_Remnants_of_Woodley%27s_Shipyard_%28February_2023%29.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 94,
-    "bright": 118,
-    "contrast": 54,
-    "sharp": 7555
-   },
-   "hash": "0000100000011011000000000000000000000000000000000000000000000000000000011110000100111111111100011111111100000000111111111111111100011111111111000000011110111000000000000010011100100000000010110000000000011001000000000111001000000000111111110001001111111111",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/shipyard/lady-nelson-under-construction-tasmania-1987-9d91e4.jpg",
    "category": "shipyard",
    "title": "\"Lady Nelson\" under construction, Tasmania 1987 (1).jpg",
@@ -10030,7 +9190,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/%22Lady_Nelson%22_under_construction%2C_Tasmania_1987_%281%29.jpg/1920px-%22Lady_Nelson%22_under_construction%2C_Tasmania_1987_%281%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 72,
     "bright": 109,
@@ -10050,7 +9210,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/%22Lady_Nelson%22_under_construction%2C_Tasmania_1987_%282%29.jpg/1920px-%22Lady_Nelson%22_under_construction%2C_Tasmania_1987_%282%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 98,
     "bright": 91,
@@ -10070,7 +9230,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Global_Dream_under_construction_at_MV_Werften_Warnem%C3%BCnde_I.jpg/1920px-Global_Dream_under_construction_at_MV_Werften_Warnem%C3%BCnde_I.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 20,
     "bright": 134,
@@ -10078,46 +9238,6 @@
     "sharp": 1806
    },
    "hash": "1111111111111111111111111111111111111111111111111111111000011111111111001111001111111111111110111111111011111011111111000000001100000000000000110000000000000000000000000000000000000000000000000000000000000011000010000000000000001100000000000000000000000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/shipyard/neptun-werft-ships-under-construction-i-jpg-176574.jpg",
-   "category": "shipyard",
-   "title": "Neptun Werft ships under construction I.jpg",
-   "credit": "HenSti / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Neptun_Werft_ships_under_construction_I.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Neptun_Werft_ships_under_construction_I.jpg/1920px-Neptun_Werft_ships_under_construction_I.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 32,
-    "bright": 125,
-    "contrast": 50,
-    "sharp": 953
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111011111111111111101111111111111110111011111111011011000111111101100000000000000110000000000000000000000000000000000000000000000000000000000111000000000011100000000011000000000000011001101000000",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/shipyard/neptun-werft-ships-under-construction-ii-jpg-b37f90.jpg",
-   "category": "shipyard",
-   "title": "Neptun Werft ships under construction II.jpg",
-   "credit": "HenSti / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Neptun_Werft_ships_under_construction_II.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Neptun_Werft_ships_under_construction_II.jpg/1920px-Neptun_Werft_ships_under_construction_II.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 33,
-    "bright": 126,
-    "contrast": 47,
-    "sharp": 951
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111100111111111111110011111100000000001111110000000000111001000000000000000000001000000000000000000000000000000000011110000000011111100100000111111100000000011111100000000001111110000000000",
    "w": 1280,
    "h": 960
   },
@@ -10130,7 +9250,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ship_under_construction_-_geograph.org.uk_-_6943224.jpg/1920px-Ship_under_construction_-_geograph.org.uk_-_6943224.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 26,
     "bright": 143,
@@ -10150,7 +9270,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Ships_under_construction_at_Chantiers_de_l%27Atlantique_shipyard%2C_2025_%283%29.jpg/1920px-Ships_under_construction_at_Chantiers_de_l%27Atlantique_shipyard%2C_2025_%283%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 35,
     "bright": 133,
@@ -10170,7 +9290,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ships_under_construction_at_Chantiers_de_l%27Atlantique_shipyard%2C_2025_%284%29.jpg/1920px-Ships_under_construction_at_Chantiers_de_l%27Atlantique_shipyard%2C_2025_%284%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 53,
     "bright": 137,
@@ -10190,7 +9310,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Ships_under_construction_at_Chantiers_de_l%27Atlantique_shipyard%2C_2025_%285%29.jpg/1920px-Ships_under_construction_at_Chantiers_de_l%27Atlantique_shipyard%2C_2025_%285%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 31,
     "bright": 140,
@@ -10210,7 +9330,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Dry_Dock_-_geograph.org.uk_-_2143543.jpg/1920px-Dry_Dock_-_geograph.org.uk_-_2143543.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 61,
     "bright": 162,
@@ -10222,66 +9342,6 @@
    "h": 1248
   },
   {
-   "file": "photos/shipyard/kaskelot-ship-1948-in-dry-dock-having-in-glou-1f3925.jpg",
-   "category": "shipyard",
-   "title": "Kaskelot (ship, 1948) in dry dock having in Gloucester.JPG",
-   "credit": "Rodw / Wikimedia Commons (CC BY-SA 3.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Kaskelot_(ship,_1948)_in_dry_dock_having_in_Gloucester.JPG",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kaskelot_%28ship%2C_1948%29_in_dry_dock_having_in_Gloucester.JPG/1920px-Kaskelot_%28ship%2C_1948%29_in_dry_dock_having_in_Gloucester.JPG",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 38,
-    "bright": 131,
-    "contrast": 80,
-    "sharp": 2755
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000001111111111100011000000000000000100000010000000010000010000000000000000000000000000000000000000010000000000000001000000000000000100000000000000010000000000000001",
-   "w": 1280,
-   "h": 853
-  },
-  {
-   "file": "photos/shipyard/mms-ship-repairs-at-alexandra-dry-dock-hull-g-1fd370.jpg",
-   "category": "shipyard",
-   "title": "MMS Ship Repairs at Alexandra Dry Dock, Hull - geograph.org.uk - 4510538.jpg",
-   "credit": "Ian S / Wikimedia Commons (CC BY-SA 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:MMS_Ship_Repairs_at_Alexandra_Dry_Dock,_Hull_-_geograph.org.uk_-_4510538.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/MMS_Ship_Repairs_at_Alexandra_Dry_Dock%2C_Hull_-_geograph.org.uk_-_4510538.jpg/1920px-MMS_Ship_Repairs_at_Alexandra_Dry_Dock%2C_Hull_-_geograph.org.uk_-_4510538.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 81,
-    "bright": 108,
-    "contrast": 69,
-    "sharp": 5944
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111001111011111111110111100110010001111110000001000100111000000000011110000000000001111000011100000110000001111100011010000000000111001010000000000000000000000000000000000000000000000000000000000000000",
-   "w": 1280,
-   "h": 849
-  },
-  {
-   "file": "photos/shipyard/seattle-construction-and-dry-dock-company-ste-4d2fee.jpg",
-   "category": "shipyard",
-   "title": "Seattle Construction and Dry Dock Company, Steel Dry Dock, ca. 1910 - DPLA - 4287bd95fbb13ece8aa5626ce2f11e06 (page 1).jpg",
-   "credit": "Unknown / Wikimedia Commons (Public domain)",
-   "page": "https://commons.wikimedia.org/wiki/File:Seattle_Construction_and_Dry_Dock_Company,_Steel_Dry_Dock,_ca._1910_-_DPLA_-_4287bd95fbb13ece8aa5626ce2f11e06_(page_1).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Seattle_Construction_and_Dry_Dock_Company%2C_Steel_Dry_Dock%2C_ca._1910_-_DPLA_-_4287bd95fbb13ece8aa5626ce2f11e06_%28page_1%29.jpg/1920px-Seattle_Construction_and_Dry_Dock_Company%2C_Steel_Dry_Dock%2C_ca._1910_-_DPLA_-_4287bd95fbb13ece8aa5626ce2f11e06_%28page_1%29.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 41,
-    "bright": 136,
-    "contrast": 65,
-    "sharp": 3495
-   },
-   "hash": "1111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111110111111111111111001111110011101100111111000000000000001000000000000000100000000000000000000000000000000000000000000000010000000000000001001010000000001",
-   "w": 1280,
-   "h": 814
-  },
-  {
    "file": "photos/car-carrier/2023-05-20-01-roro-cargo-misana-imo-9348936-j-6139e7.jpg",
    "category": "car-carrier",
    "title": "2023-05-20 01 RORO Cargo MISANA - IMO 9348936.jpg",
@@ -10290,7 +9350,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/2023-05-20_01_RORO_Cargo_MISANA_-_IMO_9348936.jpg/1920px-2023-05-20_01_RORO_Cargo_MISANA_-_IMO_9348936.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 95,
     "bright": 130,
@@ -10310,7 +9370,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Zeebrugge_Belgium_Car-Carrier-HONOR-leaving-Pierre-Vandamme-Lock-01.jpg/1920px-Zeebrugge_Belgium_Car-Carrier-HONOR-leaving-Pierre-Vandamme-Lock-01.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 131,
     "bright": 108,
@@ -10330,7 +9390,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Zeebrugge_Belgium_Tugboat-Smit-Tiger-and_-car-carrier-Honor-01.jpg/1920px-Zeebrugge_Belgium_Tugboat-Smit-Tiger-and_-car-carrier-Honor-01.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 80,
     "bright": 108,
@@ -10350,7 +9410,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Car_carrier_GLOVIS_SIGMA_%C3%A0_quai.jpg/1920px-Car_carrier_GLOVIS_SIGMA_%C3%A0_quai.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 146,
     "bright": 99,
@@ -10358,26 +9418,6 @@
     "sharp": 2227
    },
    "hash": "0000000000000111000000000000111100000000000011110000000000011111000000000011111100000000011111111111111111111111111001111111111111000111111111111100001111111111110000000111111111100000000111110000000000000000000000000011111100000000011111110000000000001001",
-   "w": 1280,
-   "h": 960
-  },
-  {
-   "file": "photos/car-carrier/car-carrier-in-veracruz-jpg-ddc73e.jpg",
-   "category": "car-carrier",
-   "title": "Car carrier in Veracruz.jpg",
-   "credit": "Koffermejia / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_in_Veracruz.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Car_carrier_in_Veracruz.jpg/1920px-Car_carrier_in_Veracruz.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 61,
-    "bright": 54,
-    "contrast": 45,
-    "sharp": 2683
-   },
-   "hash": "0000000000000000100000000000000011000000000000001110000000000000111000000000000011111000000000001111100111111100111110001111110011111000111111001111100011111100111110001111110011110000110111000011000011011100001100000100010100000000000011110000000001111110",
    "w": 1280,
    "h": 960
   },
@@ -10390,7 +9430,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Car_carrier_loading_Maybach_in_Tokyo.jpg/1920px-Car_carrier_loading_Maybach_in_Tokyo.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 51,
     "bright": 107,
@@ -10398,26 +9438,6 @@
     "sharp": 7043
    },
    "hash": "1101010001111001111100000111100111100000011111101111000001111000111110000111000011111000001100001111100000010000111000000001000011110000000000101111101000000010111000000110111010111111100000010001000000000000000000000000110000000001111111110011111111111111",
-   "w": 1280,
-   "h": 964
-  },
-  {
-   "file": "photos/car-carrier/car-carrier-loading-maybach-in-tokyo-2-jpg-a1dc12.jpg",
-   "category": "car-carrier",
-   "title": "Car carrier loading Maybach in Tokyo 2.jpg",
-   "credit": "Syced / Wikimedia Commons (CC0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_loading_Maybach_in_Tokyo_2.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Car_carrier_loading_Maybach_in_Tokyo_2.jpg/1920px-Car_carrier_loading_Maybach_in_Tokyo_2.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 21,
-    "bright": 96,
-    "contrast": 65,
-    "sharp": 4153
-   },
-   "hash": "1111111111111111111111111000000011111000000000001111100000000000010011100000000010001111000000001000110110000000100001101000000010000110100000001000011000010000110001110001000011100011000000001110000110000000110000011000000011110001101100001111111111000000",
    "w": 1280,
    "h": 964
   },
@@ -10430,7 +9450,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Car_carrier_loading_Maybach_in_Tokyo_4.jpg/1920px-Car_carrier_loading_Maybach_in_Tokyo_4.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 59,
     "bright": 95,
@@ -10450,7 +9470,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Car_carrier_trailer_1.webp/1920px-Car_carrier_trailer_1.webp",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 65,
     "bright": 119,
@@ -10470,7 +9490,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Car_carrier_trailer_2.webp/1920px-Car_carrier_trailer_2.webp",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 83,
     "bright": 121,
@@ -10490,7 +9510,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Car_carrier_vessel_LIBERTY_PEACE%2C_sailing_in_the_Puget_Sound_%2820240219%29.jpg/1920px-Car_carrier_vessel_LIBERTY_PEACE%2C_sailing_in_the_Puget_Sound_%2820240219%29.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 87,
     "bright": 129,
@@ -10510,7 +9530,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Scania_S-series_car_carrier_in_Tokyo.jpg/1920px-Scania_S-series_car_carrier_in_Tokyo.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 30,
     "bright": 112,
@@ -10522,86 +9542,6 @@
    "h": 964
   },
   {
-   "file": "photos/car-carrier/large-roro-ship-for-the-lower-mississippi-web-994a05.jpg",
-   "category": "car-carrier",
-   "title": "Large RoRo ship for the Lower Mississippi.webp",
-   "credit": "Wikideas1 / Wikimedia Commons (CC0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Large_RoRo_ship_for_the_Lower_Mississippi.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Large_RoRo_ship_for_the_Lower_Mississippi.webp/1920px-Large_RoRo_ship_for_the_Lower_Mississippi.webp",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 89,
-    "bright": 144,
-    "contrast": 49,
-    "sharp": 829
-   },
-   "hash": "0000000000000000000000000000000000000000000000000000000000000000000000000001110000000000011111110000001111111111000011111111111101101111111111111110111111111111111101111111111111110111111111111111111111111111011111111111111111011111111111111111111111111111",
-   "w": 1280,
-   "h": 574
-  },
-  {
-   "file": "photos/car-carrier/mississippi-roro-car-carrier-webp-ef1e2d.jpg",
-   "category": "car-carrier",
-   "title": "Mississippi RoRo car carrier.webp",
-   "credit": "Wikideas1 / Wikimedia Commons (CC0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Mississippi_RoRo_car_carrier.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mississippi_RoRo_car_carrier.webp",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 131,
-    "bright": 96,
-    "contrast": 53,
-    "sharp": 1150
-   },
-   "hash": "1111111111111111001111111111111110001111111111111100000111111111110000000011111011110000000011001111100000001100000011000000110000000111000011000000000110001100000000001100110000000000011110000000000000111000000000000001100000000000000000000000000000000000",
-   "w": 1280,
-   "h": 519
-  },
-  {
-   "file": "photos/car-carrier/mississippi-roro-car-carrier-side-dock-webp-1c9b77.jpg",
-   "category": "car-carrier",
-   "title": "Mississippi RoRo car carrier side dock.webp",
-   "credit": "Wikideas1 / Wikimedia Commons (CC0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Mississippi_RoRo_car_carrier_side_dock.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mississippi_RoRo_car_carrier_side_dock.webp",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 47,
-    "bright": 158,
-    "contrast": 51,
-    "sharp": 1424
-   },
-   "hash": "0000000000000000000000000000000000011111000000000000111111000000100001111111000011000011111111001110000011111111111000000111111111101100000111111111111000001111111111110000011011111111100000001111111111000000111111111110000011111111111100001111111111111000",
-   "w": 1280,
-   "h": 602
-  },
-  {
-   "file": "photos/car-carrier/mississippi-roro-ship-webp-dc9ca0.jpg",
-   "category": "car-carrier",
-   "title": "Mississippi RoRo ship.webp",
-   "credit": "Wikideas1 / Wikimedia Commons (CC0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Mississippi_RoRo_ship.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Mississippi_RoRo_ship.webp/1920px-Mississippi_RoRo_ship.webp",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 108,
-    "bright": 98,
-    "contrast": 53,
-    "sharp": 1230
-   },
-   "hash": "1111000000000000111100000000000011111000000000001111100000000000111110000000000011111100000000001111110000000000111111100010000011111110000000001111111100000000111111100000000011111111000000001111111100000000111111110000000011101111000000001110111110000000",
-   "w": 1280,
-   "h": 714
-  },
-  {
    "file": "photos/offshore/offshore-tug-supply-ship-skandi-handler-imo-9-848e3c.jpg",
    "category": "offshore",
    "title": "Offshore Tug-Supply Ship SKANDI HANDLER. IMO 9246724. 12-06-2025 (d.j.b.). 02.jpg",
@@ -10610,7 +9550,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Offshore_Tug-Supply_Ship_SKANDI_HANDLER._IMO_9246724._12-06-2025_%28d.j.b.%29._02.jpg/1920px-Offshore_Tug-Supply_Ship_SKANDI_HANDLER._IMO_9246724._12-06-2025_%28d.j.b.%29._02.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 78,
     "bright": 145,
@@ -10630,7 +9570,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Oil_Platform_Crew_Transfer.jpg/1920px-Oil_Platform_Crew_Transfer.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 95,
     "bright": 124,
@@ -10650,7 +9590,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Supply_vessel_%22Island_Chieftain%22_in_Sandnessj%C3%B8en.jpg/1920px-Supply_vessel_%22Island_Chieftain%22_in_Sandnessj%C3%B8en.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 62,
     "bright": 139,
@@ -10662,26 +9602,6 @@
    "h": 853
   },
   {
-   "file": "photos/offshore/drilling-rig-and-a-digger-at-a-construction-s-41b348.jpg",
-   "category": "offshore",
-   "title": "Drilling rig and a digger at a construction site in Tuntorp.jpg",
-   "credit": "W.carter / Wikimedia Commons (CC BY 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Drilling_rig_and_a_digger_at_a_construction_site_in_Tuntorp.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Drilling_rig_and_a_digger_at_a_construction_site_in_Tuntorp.jpg/1920px-Drilling_rig_and_a_digger_at_a_construction_site_in_Tuntorp.jpg",
-   "origin": "commons",
-   "vetted": true,
-   "score": null,
-   "checks": {
-    "sat": 104,
-    "bright": 105,
-    "contrast": 48,
-    "sharp": 6301
-   },
-   "hash": "1111111111111110111111111111110011111111111111001111111111111100111111111111100011111000100100000011000000000000000000000000000000000000000000000000000000000000001100100010000001110111001000000110011100000000110001011000000011111111111000001111111111111101",
-   "w": 1280,
-   "h": 854
-  },
-  {
    "file": "photos/offshore/refurbishment-platform-for-drilling-rigs-corp-82b50b.jpg",
    "category": "offshore",
    "title": "Refurbishment Platform for Drilling Rigs -- Corpus Christi.jpg",
@@ -10690,7 +9610,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Refurbishment_Platform_for_Drilling_Rigs_--_Corpus_Christi.jpg/1920px-Refurbishment_Platform_for_Drilling_Rigs_--_Corpus_Christi.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 9,
    "checks": {
     "sat": 142,
     "bright": 127,
@@ -10710,7 +9630,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Oil_platform_P-51_%28Brazil%29.jpg/1920px-Oil_platform_P-51_%28Brazil%29.jpg",
    "origin": "commons",
    "vetted": true,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 135,
     "bright": 113,
@@ -10722,46 +9642,6 @@
    "h": 854
   },
   {
-   "file": "photos/offshore/ancona-marche-italy-vos-prudence-offshore-sup-99a9fc.jpg",
-   "category": "offshore",
-   "title": "Ancona, Marche, Italy -VOS PRUDENCE -Offshore Supply Vessel - by Gianni Del Bufalo CC BY 4.0 (26259130455).jpg",
-   "credit": "gianni del bufalo / Wikimedia Commons (CC BY 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Ancona,_Marche,_Italy_-VOS_PRUDENCE_-Offshore_Supply_Vessel_-_by_Gianni_Del_Bufalo_CC_BY_4.0_(26259130455).jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Ancona%2C_Marche%2C_Italy_-VOS_PRUDENCE_-Offshore_Supply_Vessel_-_by_Gianni_Del_Bufalo_CC_BY_4.0_%2826259130455%29.jpg/1920px-Ancona%2C_Marche%2C_Italy_-VOS_PRUDENCE_-Offshore_Supply_Vessel_-_by_Gianni_Del_Bufalo_CC_BY_4.0_%2826259130455%29.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 45,
-    "bright": 137,
-    "contrast": 51,
-    "sharp": 1520
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111100111111111111110011111111111110001111111111111100111111111111100011111111111000000111111111000000000000000100000000000000001000000000000001100000000000000110000000001111111100000111111111",
-   "w": 1280,
-   "h": 543
-  },
-  {
-   "file": "photos/offshore/offshore-supply-vessels-montrose-geograph-org-b73e6f.jpg",
-   "category": "offshore",
-   "title": "Offshore supply vessels, Montrose - geograph.org.uk - 7830537.jpg",
-   "credit": "Richard Webb / Wikimedia Commons (CC BY-SA 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:Offshore_supply_vessels,_Montrose_-_geograph.org.uk_-_7830537.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Offshore_supply_vessels%2C_Montrose_-_geograph.org.uk_-_7830537.jpg/1920px-Offshore_supply_vessels%2C_Montrose_-_geograph.org.uk_-_7830537.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 24,
-    "bright": 159,
-    "contrast": 57,
-    "sharp": 2537
-   },
-   "hash": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111100110011111111110000000001111000000000000000000000000000000000000000000000000000000000000000011100000000000001111111111111110111111111111111111111111111111111110111011111111",
-   "w": 1280,
-   "h": 960
-  },
-  {
    "file": "photos/offshore/offshore-supply-vessels-in-stavanger-norway-j-4f47e5.jpg",
    "category": "offshore",
    "title": "Offshore supply vessels in Stavanger Norway.jpg",
@@ -10770,7 +9650,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Offshore_supply_vessels_in_Stavanger_Norway.jpg/1920px-Offshore_supply_vessels_in_Stavanger_Norway.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 34,
     "bright": 131,
@@ -10790,7 +9670,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Anchor_Handling_Tug_Supply_Vessel_%28172383033%29.jpeg/1920px-Anchor_Handling_Tug_Supply_Vessel_%28172383033%29.jpeg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 6,
    "checks": {
     "sat": 29,
     "bright": 170,
@@ -10810,7 +9690,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/20070616-EN-FPSO_Firenze-016.JPG/1920px-20070616-EN-FPSO_Firenze-016.JPG",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 75,
     "bright": 154,
@@ -10822,46 +9702,6 @@
    "h": 960
   },
   {
-   "file": "photos/offshore/fpso-trinity-pan10m-20210619-108-94-band432-a-347445.jpg",
-   "category": "offshore",
-   "title": "FPSO Trinity PAN10M 20210619 108 94 BAND432 AWFI 20220205 109 093 BAND151413.jpg",
-   "credit": "INPE/OBT/DPI: Divisão de Processamento d / Wikimedia Commons (CC BY-SA 4.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:FPSO_Trinity_PAN10M_20210619_108_94_BAND432_AWFI_20220205_109_093_BAND151413.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FPSO_Trinity_PAN10M_20210619_108_94_BAND432_AWFI_20220205_109_093_BAND151413.jpg/1920px-FPSO_Trinity_PAN10M_20210619_108_94_BAND432_AWFI_20220205_109_093_BAND151413.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 53,
-    "bright": 168,
-    "contrast": 78,
-    "sharp": 3081
-   },
-   "hash": "0011111111111111011111110111111111101111111111111000000011111111100000001111111110000000011111111000000001111111100000000010111100010000000011110100000000000111011000000000000101000100000000010011011000000011000111111001001101111111110000010111100111000000",
-   "w": 1280,
-   "h": 898
-  },
-  {
-   "file": "photos/offshore/searose-fpso-and-offshore-support-vessels-jpg-8633e7.jpg",
-   "category": "offshore",
-   "title": "SeaRose FPSO and offshore support vessels.jpg",
-   "credit": "Berardo62 / Wikimedia Commons (CC BY-SA 2.0)",
-   "page": "https://commons.wikimedia.org/wiki/File:SeaRose_FPSO_and_offshore_support_vessels.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/SeaRose_FPSO_and_offshore_support_vessels.jpg/1920px-SeaRose_FPSO_and_offshore_support_vessels.jpg",
-   "origin": "commons",
-   "vetted": false,
-   "score": null,
-   "checks": {
-    "sat": 69,
-    "bright": 69,
-    "contrast": 24,
-    "sharp": 916
-   },
-   "hash": "0000000011111111000000001111111000001011111100000000100111110010000000011111001000000000111100000000000000000000000000000011100000000000011111000000001101111100000000111000000000000011100000000000001110000000000011111111110000000111111111000000000001111100",
-   "w": 1280,
-   "h": 851
-  },
-  {
    "file": "photos/offshore/terra-nova-fpso-08july2006-jpg-9ee83b.jpg",
    "category": "offshore",
    "title": "Terra Nova FPSO 08July2006.jpg",
@@ -10870,7 +9710,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Terra_Nova_FPSO_08July2006.jpg/1920px-Terra_Nova_FPSO_08July2006.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 97,
     "bright": 156,
@@ -10890,7 +9730,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Terra_Nova_FPSO_CranePowerGenerator.JPG/1920px-Terra_Nova_FPSO_CranePowerGenerator.JPG",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 7,
    "checks": {
     "sat": 123,
     "bright": 127,
@@ -10910,7 +9750,7 @@
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Terra_Nova_FPSO_Helideck_15July2006.jpg/1920px-Terra_Nova_FPSO_Helideck_15July2006.jpg",
    "origin": "commons",
    "vetted": false,
-   "score": null,
+   "score": 8,
    "checks": {
     "sat": 140,
     "bright": 114,
