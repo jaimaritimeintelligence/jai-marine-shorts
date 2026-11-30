@@ -1,0 +1,181 @@
+{
+ "day": "2026-11-30",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (30 Nov 2026) 🚢\n\n1. Brent edges up to $96 as OPEC+ delays quotas\n2. Iran claims two more tankers hit Hormuz mines\n3. Icelandic trawler sinks in 19 minutes - three crew die\n4. Tug hits fishing boat off Incheon - captain missing\n5. Russian convoy goes dark in the Mediterranean\n6. Cyberattack erases data at Brazil's Port of Santos\n7. China cuts LNG imports as spot prices double\n8. Capital Tankers adds 14 newbuilds in $1.6bn move\n9. 17 tankers lead week of 53 newbuild orders\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #marineengineer #tanker #LNG #crudeoil #oilprice #Hormuz #maritimesafety #cybersecurity #VLCC #shipbuilding #shippingnews #seafarerlife #OPEC #jaimarineshorts",
+ "stories": [
+  {
+   "slot": 2,
+   "headline": "Brent edges up to [$96] as OPEC+ delays quotas",
+   "summary": "January Brent rose 76 cents to $96.20 a barrel early on Monday 30 November, about 0.8% up on Friday's $95.44 close. WTI traded near $83.70. On Sunday OPEC+ kept current output targets unchanged and pushed 2027 quota decisions to its 6 June 2027 meeting. Brent is still heading for a monthly fall of about 20%.",
+   "sources": "Reuters, CNBC, FinanceFeeds",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker underway open ocean",
+     "VLCC tanker sailing"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC0)",
+   "library_file": "photos/vlcc/crude-oil-tanker-in-port-arthur-texas-jpg-16d80e.jpg"
+  },
+  {
+   "slot": 3,
+   "headline": "Iran claims [two more tankers] hit Hormuz mines",
+   "summary": "On Sunday 29 November the IRGC Navy claimed two more oil tankers hit mines in the Strait of Hormuz, one north of Khasab, with explosions and fires - not confirmed, no ships named. CENTCOM said it struck an Iranian drone boat trying to lay mines. UKMTO warns further tanker attacks are highly likely, with 17 tankers struck since 1 November.",
+   "sources": "ABC News, Iran International, UKMTO",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Khasab"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker Strait of Hormuz",
+     "tanker Persian Gulf",
+     "crude oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sti-guard-at-bp-oil-refinery-cb4bf5.jpg"
+  },
+  {
+   "slot": 4,
+   "headline": "Icelandic trawler sinks in 19 minutes - [three crew die]",
+   "summary": "The fishing vessel Jokull TH 299 sank in heavy seas about 60 nm off east Iceland on 25 November after an aft hatch broke. All 17 crew abandoned ship, but one life raft would not release and the other was lost. A Coast Guard helicopter winched everyone out after up to five and a half hours in the water. Three died, 14 survived.",
+   "sources": "Bytes Europe",
+   "photo": {
+    "exact_subjects": [
+     "Jokull TH 299",
+     "Iceland"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Icelandic fishing trawler at sea",
+     "fishing trawler rough sea",
+     "Iceland fishing vessel harbour"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 5,
+   "headline": "Tug hits fishing boat off Incheon - [captain missing]",
+   "summary": "The 300-ton tug Seongjin 21 collided with the 9.77-ton fishing boat Minseong 2 near Daechoji Island, Incheon, at about 8:30 am on Sunday 29 November. All seven tug crew were rescued. The fishing boat's captain, alone on board, is missing. Korea Coast Guard sent five patrol vessels, rescue boats, divers and a helicopter.",
+   "sources": "Korea JoongAng Daily",
+   "photo": {
+    "exact_subjects": [
+     "Seongjin 21",
+     "Incheon"
+    ],
+    "ship_type": "tug",
+    "queries": [
+     "harbour tug boat at sea",
+     "tugboat Korea",
+     "small fishing boat Korea coast"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/tug/2018-09-23-01-tug-charles-h-cates-i-imo-87032-6caa8f.jpg"
+  },
+  {
+   "slot": 6,
+   "headline": "Russian convoy [goes dark] in the Mediterranean",
+   "summary": "A Russian convoy led by frigate Admiral Golovko with sanctioned cargo ships Lady R, Lady D and Maia-1 has not shown on AIS since 12 November. This follows the sinking of Russian warship Merkury at Benghazi on 21 November. Reports link the convoy to GPS jamming of about 120 aircraft over the Netherlands and UK - not confirmed.",
+   "sources": "Maritime Executive, Reuters",
+   "photo": {
+    "exact_subjects": [
+     "Admiral Golovko",
+     "Mediterranean Sea"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "Russian navy frigate at sea",
+     "cargo ship Mediterranean",
+     "naval convoy at sea"
+    ]
+   },
+   "photo_credit": "Representative · 海上自衛隊 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/navy-escort/jmsdf-destroyer-js-shiranui-in-ocean-jpg-de4236.jpg"
+  },
+  {
+   "slot": 7,
+   "headline": "Cyberattack [erases data] at Brazil's Port of Santos",
+   "summary": "A cyber intrusion found after a 6 November power failure erased data at the Santos Port Authority in Brazil. The port raised its security level and used manual gate checks and access records for nearly two weeks. The authority says cargo handling continued and ships kept berthing. Who carried out the attack is not known.",
+   "sources": "Safety4Sea",
+   "photo": {
+    "exact_subjects": [
+     "Port of Santos"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Port of Santos Brazil",
+     "container terminal Santos",
+     "container port cranes"
+    ]
+   },
+   "photo_credit": "Photograph by Mike Peel (www.mikepeel.ne / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "slot": 8,
+   "headline": "China cuts LNG imports as [spot prices double]",
+   "summary": "China is set to import about 5.9 million tons of LNG in November, 15% less than a year ago, Kpler data shows. Spot Asian LNG is near $28 per MMBtu, about double last year. Analysts expect Japan to overtake China as top LNG importer this year. Europe faces winter with decade-low gas stocks and a Russian LNG ban from 1 January.",
+   "sources": "Bloomberg, OilPrice",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG tanker moss type",
+     "LNG carrier terminal"
+    ]
+   },
+   "photo_credit": "Representative · 青空白帆 / Wikimedia Commons (CC BY 2.1 jp)",
+   "library_file": "photos/lng-carrier/shahamah-lng-carrier-jpg-1941f2.jpg"
+  },
+  {
+   "slot": 9,
+   "headline": "Capital Tankers adds [14 newbuilds] in $1.6bn move",
+   "summary": "Marinakis-controlled Capital Tankers exercised options for 13 newbuildings and bought one Suezmax newbuilding resale, a deal Splash247 values at $1.6bn. It also signed a $150m unsecured standby credit facility. Third-quarter net revenues were $188.8m and EBITDA $122.2m. The company will pay a dividend of NOK 3.50 per share.",
+   "sources": "Splash247, Euro2day",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Suezmax tanker at sea",
+     "crude oil tanker underway",
+     "tanker newbuilding shipyard"
+    ]
+   },
+   "photo_credit": "Representative · Paul Harrison / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/oil-tanker-stride-in-colon-panama-2016-0698-j-2ce7fb.jpg"
+  },
+  {
+   "slot": 10,
+   "headline": "[17 tankers] lead week of 53 newbuild orders",
+   "summary": "New-Ships recorded 53 newbuilding orders totalling 3.78m dwt in week 48 (23-29 November). Tankers led with 17 orders of 2.82m dwt. Highlights include a 319,000 dwt VLCC at Wuhu for Navios, due January 2029, and four 303,000 dwt VLCCs at New Times for Thenamaris and Neda Maritime, due January 2030.",
+   "sources": "New-Ships",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "VLCC",
+    "queries": [
+     "VLCC tanker at sea",
+     "very large crude carrier",
+     "tanker shipyard construction"
+    ]
+   },
+   "photo_credit": "Representative · Michael Martin from Cypress, Texas / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/crude-tanker/nordic-fighter-flickr-pinemikey-jpg-d1c4a2.jpg"
+  }
+ ],
+ "song": {
+  "title": "Housewife",
+  "artist": "Tate McRae",
+  "language": "English",
+  "start": "0:45",
+  "why": "No.1 on Instagram Reels audio charts this week (about 386K reels); upbeat hustle-behind-the-dream format suits a working-at-sea feed (start time approximate - align to the chorus in the app)"
+ },
+ "created": "2026-11-30T18:56:34.863543+05:30",
+ "preview_unix": 1796045732,
+ "posted": null
+}
