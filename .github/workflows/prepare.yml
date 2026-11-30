@@ -25,7 +25,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          AUTO_POST: ${{ vars.AUTO_POST }}
+          AUTO_POST: "true"   # Chief: no Telegram preview/approval
         run: python -u prepare.py
       - name: Save slides to the repository (public image links for Instagram)
         if: always()
