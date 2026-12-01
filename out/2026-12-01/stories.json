@@ -1,0 +1,171 @@
+{
+ "stories": [
+  {
+   "slot": 2,
+   "headline": "Brent jumps [1.7%] to near $92 on Hormuz risk",
+   "summary": "Brent crude rose $1.52, or 1.7%, to $91.96 a barrel on Tuesday morning, 1 December. WTI gained $1.40 to $83.80. Traders added a risk premium after new mine claims in Hormuz and Houthi attacks on Saudi Arabia. Near-record US output and expected Saudi price cuts for Asia limited gains. Brent fell about 20% in November.",
+   "sources": "Trading and Investment News, Discovery Alert, Gulf News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "VLCC tanker underway",
+     "oil tanker loading terminal"
+    ]
+   }
+  },
+  {
+   "slot": 3,
+   "headline": "Iran claims [two tankers exploded] off Musandam",
+   "summary": "On Tuesday 1 December the IRGC Navy claimed two tankers exploded after hitting mines off Oman's Musandam Peninsula and north of Khasab - not confirmed. No ship names, flags or casualties were given. UKMTO, Oman and the US had not confirmed it by midday. JMIC keeps the threat level at severe, with 17 tankers attacked since early November.",
+   "sources": "Daily News Egypt, Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Musandam",
+     "Khasab"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker Strait of Hormuz",
+     "Musandam peninsula coast",
+     "tanker Persian Gulf"
+    ]
+   }
+  },
+  {
+   "slot": 4,
+   "headline": "Gas cylinder ship explodes in Colombia - [six missing]",
+   "summary": "A vessel carrying gas cylinders exploded in south-western Colombia on Monday 30 November. It was passing the remote town of Bocas de Satinga in Narino department. Local authorities say six people are missing and at least 15 are injured. The Colombian military is helping the rescue. The ship has not been named.",
+   "sources": "Euronews",
+   "photo": {
+    "exact_subjects": [
+     "Narino",
+     "Colombia Pacific coast"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "small cargo boat Colombia Pacific coast",
+     "river boat Narino Colombia",
+     "coastal cargo boat South America"
+    ]
+   }
+  },
+  {
+   "slot": 5,
+   "headline": "Tanker DORRA hit by projectile - [crew unhurt]",
+   "summary": "The tanker DORRA was struck by an unknown projectile at 21:00 UTC on 28 November, about 13 nautical miles north-east of Limah in the Strait of Hormuz. No injuries or pollution were reported and damage is not confirmed. The tanker was reportedly transiting with its AIS switched off.",
+   "sources": "Vesseltracker",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Limah"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at sea",
+     "oil tanker Gulf of Oman",
+     "tanker ship underway"
+    ]
+   }
+  },
+  {
+   "slot": 6,
+   "headline": "Storm drives tanker Kairos aground - [crew safe]",
+   "summary": "The 150,000-dwt tanker Kairos dragged anchor in a storm on 28 November and grounded south-east of Sozopol, Bulgaria, about 100-150 m from shore. The two Chinese crew aboard say they are safe and refused evacuation. About 1,000 litres of fuel is aboard. Bulgaria gave the owner until 30 December to remove the ship.",
+   "sources": "Maritime Executive, Vesseltracker",
+   "photo": {
+    "exact_subjects": [
+     "Kairos",
+     "Sozopol",
+     "Burgas Bay"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "tanker aground Black Sea coast",
+     "Sozopol coast Bulgaria",
+     "suezmax tanker anchored"
+    ]
+   }
+  },
+  {
+   "slot": 7,
+   "headline": "Boxship Halima sinks off Cuba - [three seafarers missing]",
+   "summary": "The 505 TEU containership Halima sank about 3 miles north of Cabanas Bay near Mariel, Cuba, on 26 November with 208 containers. It had 16 Egyptian and Indonesian crew. Thirteen were rescued, one of whom later died, and three are missing. The Panama-flagged ship was detained in Turkey in May with 41 deficiencies.",
+   "sources": "Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Mariel",
+     "Cuba"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "small container ship at sea",
+     "feeder container ship",
+     "Mariel port Cuba"
+    ]
+   }
+  },
+  {
+   "slot": 8,
+   "headline": "Nakilat takes delivery of [new LNG carrier]",
+   "summary": "Qatari owner Nakilat took delivery of another 174,000-cbm LNG carrier in South Korea, LNG Prime reported on 30 November. New LNG carrier deliveries keep coming: Knutsen took delivery of its tenth QatarEnergy LNG carrier, also 174,000 cbm, on 16 November, and Hanwha Ocean started work on two 174,000-cbm carriers for Greece's GasLog.",
+   "sources": "LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "Nakilat",
+     "Hanwha Ocean"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG tanker membrane ship",
+     "LNG carrier shipyard Korea"
+    ]
+   }
+  },
+  {
+   "slot": 9,
+   "headline": "Argentina LNG gets [FID] with two floating plants",
+   "summary": "A joint venture of YPF, Eni and XRG took the final investment decision on the 12 mtpa Argentina LNG project on 30 November. The project uses two floating LNG production units. It follows Petronas' FID on a Suriname FLNG project on 27 November, tied to the $1.6 billion Sloanea gas field in Block 52.",
+   "sources": "LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "Argentina"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "floating LNG production vessel",
+     "FLNG facility at sea",
+     "LNG carrier loading"
+    ]
+   }
+  },
+  {
+   "slot": 10,
+   "headline": "Trigon opens [second berth] at Prince Rupert",
+   "summary": "Trigon Terminals has completed a second berth at its terminal in Prince Rupert, British Columbia, on Canada's Pacific coast. The project cost C$163 million, about US$114.5 million. The Maritime Executive reported the opening on 29 November. The second berth gives the terminal room to handle two ships at once.",
+   "sources": "Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Prince Rupert"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Prince Rupert port terminal",
+     "bulk carrier loading terminal",
+     "coal export terminal ship"
+    ]
+   }
+  }
+ ],
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (1 Dec 2026) 🚢\n\n1. Brent jumps 1.7% to near $92 on Hormuz risk\n2. Iran claims two tankers exploded off Musandam\n3. Gas cylinder ship explodes in Colombia - six missing\n4. Tanker DORRA hit by projectile - crew unhurt\n5. Storm drives tanker Kairos aground - crew safe\n6. Boxship Halima sinks off Cuba - three seafarers missing\n7. Nakilat takes delivery of new LNG carrier\n8. Argentina LNG gets FID with two floating plants\n9. Trigon opens second berth at Prince Rupert\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #marineengineer #tanker #LNG #crudeoil #oilprice #StraitOfHormuz #shipsafety #maritimesafety #containership #LNGcarrier #shippingnews #sailorslife #marinenews #jaimarineshorts",
+ "song": {
+  "title": "Dilruba Dilnasheen",
+  "artist": "Rito Riba, Siddhant Kaushal",
+  "language": "Hindi",
+  "start": "0:45",
+  "why": "No.2 on Instagram Reels new-uses chart this week (Virlo, 30 Nov) and the top Indian track; upbeat romantic hook (start time approximate - align to the chorus in the app)"
+ }
+}
