@@ -1,0 +1,234 @@
+{
+ "day": "2026-12-04",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (4 Dec 2026) 🚢\n\n1. Brent crude slips below $93 despite Hormuz tensions\n2. Three tankers hit sea mines in Hormuz explosions\n3. Capsized tanker Med Emre towed to Cartagena port\n4. Indian ship captain addresses UN on seafarer safety\n5. Abandoned offshore crew left to freeze in Turkey\n6. Helicopter evacuates crew from grounded tanker\n7. MOL unveils wind-powered sails on new LNG carrier\n8. Asyad orders three LNG carriers in Korean deal\n9. Panama Canal cuts ship draught after record drought\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #tanker #LNG #oilandgas #StraitofHormuz #offshore #PanamaCanal #ships #shipbuilding #maritimesafety #marineengineer #nautical #ports #globaltrade",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    43,
+    54
+   ],
+   "headline": "Brent crude slips below $93 despite [Hormuz tensions]",
+   "summary": "Brent crude futures fell 0.5% to $92.43 a barrel on Friday as rising US crude inventories weighed on prices. Despite the slight dip, oil remained on track for its strongest weekly gain since October. Supply concerns persist across global markets due to escalating attacks on commercial vessels near the Strait of Hormuz and tensions between Washington and Tehran.",
+   "sources": "Hellenic Shipping News, Kotak Neo",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker underway",
+     "VLCC tanker",
+     "tanker at oil terminal"
+    ]
+   },
+   "photo_credit": "Representative · Alfvanbeem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/almi-atlas-crude-oil-tanker-imo-9816323-port-of-ro-c2b326.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    71,
+    0
+   ],
+   "headline": "Three tankers hit sea mines in [Hormuz explosions]",
+   "summary": "Iran’s Revolutionary Guards navy stated that three oil tankers struck naval mines in the Strait of Hormuz since Thursday night. The naval mine strikes triggered onboard explosions and fires that halted all three vessels from continuing their voyages. Separately, the UK Maritime Trade Operations issued an alert after a tanker caught fire off Fujairah, leaving several crew members injured.",
+   "sources": "gCaptain, Business Upturn",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Fujairah"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Strait of Hormuz tanker",
+     "oil tanker Strait of Hormuz",
+     "tanker fire at sea",
+     "crude oil tanker"
+    ]
+   },
+   "photo_credit": "Representative · Paul Harrison / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/oil-tanker-sunlight-express-approaching-panam-e68dc6.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    1,
+    70
+   ],
+   "headline": "Capsized tanker Med Emre towed to [Cartagena port]",
+   "summary": "Spain’s maritime rescue service is towing the capsized tanker Med Emre into Cartagena port to remove its cargo. The Malta-flagged vessel overturned on November 25 off Ibiza with 7,000 tonnes of diesel aboard, killing the chief engineer while 16 crew were rescued. Rescue ship Clara Campoamor towed the upside-down hull at up to 1.5 knots before harbour tugs take over.",
+   "sources": "Marine Insight, Sur in English",
+   "photo": {
+    "exact_subjects": [
+     "Med Emre",
+     "Clara Campoamor",
+     "Port of Cartagena"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "Clara Campoamor ship",
+     "capsized tanker tow",
+     "product tanker hull",
+     "Cartagena port tugs"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/oil-products-tanker-absolute-arriving-in-frem-c20f67.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    8,
+    139
+   ],
+   "headline": "Indian ship captain addresses UN on [seafarer safety]",
+   "summary": "Captain Avhilash Rawat has become the first Indian seafarer to address the United Nations Security Council during a debate in New York. Speaking on behalf of 2.5 million merchant seafarers, Rawat insisted that commercial vessels must never become theatres of war. He urged international leaders to upgrade security advisories and highlighted his experience commanding the tanker Marlin Luanda during a 2024 attack.",
+   "sources": "Marine Insight, The Hindu",
+   "photo": {
+    "exact_subjects": [
+     "Avhilash Rawat",
+     "Marlin Luanda",
+     "United Nations Security Council"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "United Nations Security Council chamber",
+     "Marlin Luanda tanker",
+     "merchant navy captain ship",
+     "oil tanker bridge"
+    ]
+   },
+   "photo_credit": "Representative · kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/crude-tanker/the-seavigour-oil-tanker-2017-jpg-52e04d.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    73,
+    87
+   ],
+   "headline": "Abandoned offshore crew left to [freeze in Turkey]",
+   "summary": "Stranded seafarers aboard the offshore vessel GSP Falcon have sent an urgent appeal for help after being abandoned in Turkey. Crew members have spent more than six months without electricity, heating, or hot water on board. Temperatures inside the ship's living quarters have dropped to 7 degrees Celsius as the crew battles severe cold and unpaid wages.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "GSP Falcon",
+     "Turkey"
+    ],
+    "ship_type": "offshore vessel",
+    "queries": [
+     "GSP Falcon vessel",
+     "offshore supply vessel cold",
+     "offshore support vessel port",
+     "abandoned ship crew"
+    ]
+   },
+   "photo_credit": "Alf van Beem / Wikimedia Commons (CC0)"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    10
+   ],
+   "headline": "Helicopter evacuates crew from [grounded tanker]",
+   "summary": "A Bulgarian Air Force helicopter has evacuated the final two Chinese seafarers from the grounded tanker Kairos off Sozopol. The unmanned vessel was left stranded after dragging its anchor in strong winds about 150 metres from the shoreline. Authorities confirmed the sanctioned, unflagged tanker carries no cargo, though approximately 1,000 litres of operational fuel remain on board the hull.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Kairos",
+     "Sozopol",
+     "Burgas Bay"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "tanker aground coast",
+     "helicopter ship evacuation",
+     "oil tanker aground",
+     "grounded tanker rescue"
+    ]
+   },
+   "photo_credit": "Representative · CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/vlcc/sandakan-sabah-tanker-glafkos-anchoring-in-sa-adbaec.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    18,
+    65,
+    100
+   ],
+   "headline": "MOL unveils wind-powered sails on [new LNG carrier]",
+   "summary": "Mitsui O.S.K. Lines has officially named a new liquefied natural gas carrier fitted with its Wind Challenger wind-assisted propulsion system. The vessel features twin rigid sails and will operate under charter to serve Japanese utility Tokyo Gas. The delivery marks the first deployment of the wind propulsion system on an LNG vessel serving Japan’s energy supply chain.",
+   "sources": "American Journal of Transportation, Marine News Magazine, LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "Mitsui O.S.K. Lines",
+     "Tokyo Gas",
+     "Wind Challenger"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "MOL LNG carrier",
+     "Wind Challenger ship",
+     "LNG carrier with sails",
+     "LNG carrier at sea"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-01-lng-tanker-gulf-energy-imo-7390143-j-3d5bc2.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    134,
+    78,
+    138
+   ],
+   "headline": "Asyad orders three LNG carriers in [Korean deal]",
+   "summary": "Oman’s Asyad Shipping has ordered three 174,000-cubic-metre LNG carriers from South Korean shipbuilder HD Hyundai Samho. The shipbuilding contract is valued at up to $750 million as the state-owned operator expands its gas fleet. The newbuildings are slated to bolster Asyad’s long-term liquefied natural gas shipping presence across key global export routes.",
+   "sources": "Data Portuaria, iMarine, Riviera Maritime Media",
+   "photo": {
+    "exact_subjects": [
+     "Asyad Shipping",
+     "HD Hyundai Samho"
+    ],
+    "ship_type": "shipyard",
+    "queries": [
+     "HD Hyundai Samho shipyard",
+     "LNG carrier construction shipyard",
+     "Hyundai Samho Heavy Industries",
+     "LNG carrier shipyard"
+    ]
+   },
+   "photo_credit": "Representative · Ibex73 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/shipyard/ships-under-construction-at-chantiers-de-l-at-a416d8.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    103
+   ],
+   "headline": "Panama Canal cuts ship draught [after record drought]",
+   "summary": "The Panama Canal Authority has announced fresh draught restrictions for transiting vessels following the driest November in the waterway's recorded history. Officials notified shipowners that maximum allowable vessel draught will be curtailed starting December 27. Canal authorities cautioned that meteorological forecasts indicate the harshest dry impacts from El Niño conditions may still lie ahead.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Panama Canal",
+     "Panama Canal Authority"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Panama Canal locks container ship",
+     "Panama Canal transit",
+     "Panama Canal Miraflores locks",
+     "Panama Canal ship"
+    ]
+   },
+   "photo_credit": "User:Stan Shebs / Wikimedia Commons (CC BY-SA 3.0)"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-04T18:58:00.560115+05:30",
+ "preview_unix": 1796391173,
+ "posted": null
+}
