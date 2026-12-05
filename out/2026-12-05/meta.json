@@ -1,0 +1,222 @@
+{
+ "day": "2026-12-05",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (5 Dec 2026) 🚢\n\n1. Crude oil falls as US inventories surge\n2. Indian VLCC hit off Fujairah - all crew safe\n3. Ukraine strikes Russian port oil terminal\n4. Spain safely secures capsized diesel tanker\n5. US LNG exports jump as Qatar shipments collapse\n6. India urges UNSC to protect seafarers\n7. US judge dismisses forfeiture of tanker Skipper\n8. China delivers world's first six-rotor ship\n9. VLCC tanker sales surge 71 percent in 2026\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #marineengineering #crudeoil #StraitofHormuz #VLCC #shipbuilding #salvage #navalnews #IMO #deckofficer #enginecadet #nautical",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    31,
+    65
+   ],
+   "headline": "Crude oil falls as [US inventories surge]",
+   "summary": "Brent crude fell to $91.39 a barrel while WTI traded near $84.36, surrendering earlier gains. Prices dropped after US crude inventories climbed by 3.3 million barrels alongside recovering Middle Eastern exports. The expanding crude surplus offset supply worries stemming from recent naval mine strikes and attacks on tankers near the Strait of Hormuz.",
+   "sources": "HDFC Sky, Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker terminal",
+     "VLCC tanker"
+    ]
+   },
+   "photo_credit": "Representative · Alf van Beem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/bering-sea-imo-9085429-docked-at-port-of-antwerp-b-fd6b22.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    17,
+    19,
+    21
+   ],
+   "headline": "Indian VLCC hit off Fujairah - [all crew safe]",
+   "summary": "An Indian-flagged, state-controlled crude oil tanker was struck in a projectile attack off the coast of Fujairah. The strike near the Strait of Hormuz ignited a fire in the vessel’s engine room. Indian authorities confirmed that all 33 Indian crew members aboard the targeted tanker are safe. Maritime security agencies reported that multiple tankers faced attacks in the area.",
+   "sources": "TradeWinds News, The Times of India, Gulf News",
+   "photo": {
+    "exact_subjects": [
+     "Fujairah",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "VLCC tanker at sea",
+     "oil tanker Fujairah",
+     "crude oil tanker"
+    ]
+   },
+   "photo_credit": "Representative · Alfvanbeem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/almi-atlas-crude-oil-tanker-imo-9816323-port-of-ro-2607c4.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    2
+   ],
+   "headline": "Ukraine strikes Russian port [oil terminal]",
+   "summary": "Ukraine conducted long-range strikes against Russia’s port of Temryuk in Krasnodar Krai on December 4. Military intelligence reported that explosions and fires damaged an oil terminal, fuel storage tanks, and a Project 14310 Mirage patrol boat. A cargo vessel anchored at the port was also reportedly damaged. Local residents heard multiple explosions following a regional drone attack alert.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Port of Temryuk",
+     "Project 14310 Mirage"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "Project 14310 Mirage",
+     "Mirage class patrol boat",
+     "Temryuk port",
+     "Russian patrol boat"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    53
+   ],
+   "headline": "Spain safely secures [capsized diesel tanker]",
+   "summary": "Spanish pollution control vessel Clara Campoamor completed a 165-nautical-mile tow of the capsized product tanker Med Emre into the port of Escombreras near Cartagena. The vessel overturned on November 26 off Ibiza, leaving one crew member dead. Underwater inspections confirmed the hull remains stable and structurally intact. No diesel or bunker fuel has leaked from its 7,000-tonne cargo.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Med Emre",
+     "Clara Campoamor",
+     "Port of Cartagena",
+     "Escombreras"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "Clara Campoamor ship",
+     "capsized ship tow",
+     "product tanker at sea",
+     "Port of Cartagena"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/2022-09-04-02-acadian-imo-9298715-tanker-st-john-s-6aa416.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    60
+   ],
+   "headline": "US LNG exports jump as [Qatar shipments collapse]",
+   "summary": "US liquefied natural gas exports surged 19.3% year-on-year to 106.2 million tonnes between January and October 2026, according to Banchero Costa. The US now represents 30.8% of global shipments. Meanwhile, Qatar’s export volumes plunged 67% to 22.5 million tonnes as shipments through the Strait of Hormuz faced severe disruptions, dropping the Gulf nation to fifth among world exporters.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Q-Max LNG carrier",
+     "LNG carrier at sea",
+     "liquefied natural gas tanker"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-01-lng-tanker-gulf-energy-imo-7390-cd9423.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    28,
+    47,
+    101
+   ],
+   "headline": "India urges UNSC [to protect seafarers]",
+   "summary": "India told the UN Security Council that it has paid a heavy price after 20 seafarers were killed in maritime conflict zones. Indian officials urged the international community to establish a global network to protect merchant crews. Meanwhile, the International Maritime Organization addressed the UN, tallying the escalating human cost of attacks on commercial ships across the Middle East and Black Sea.",
+   "sources": "Nagaland Post, Riviera Maritime Media, Pragativadi",
+   "photo": {
+    "exact_subjects": [
+     "United Nations Headquarters"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "merchant seafarers bridge",
+     "ship crew navigation bridge",
+     "commercial ship crew",
+     "United Nations Security Council chamber"
+    ]
+   },
+   "photo_credit": "Jakub Hałun / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    45
+   ],
+   "headline": "US judge dismisses [forfeiture of tanker] Skipper",
+   "summary": "A US District Court judge dismissed the government's forfeiture claim for the crude oil tanker Skipper on jurisdictional grounds. The 310,300-deadweight-tonne tanker was seized in the Caribbean in November 2025 carrying 1.8 million barrels of crude loaded in Venezuela. US authorities allege the vessel transported Iranian oil for the Revolutionary Guard. The ruling could jeopardize federal plans to auction seized ships.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Skipper",
+     "Adisa"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker Skipper",
+     "VLCC at anchor",
+     "crude oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-golden-shiner-at-bp-oil-refi-cf4994.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    5
+   ],
+   "headline": "China delivers world's [first six-rotor ship]",
+   "summary": "China State Shipbuilding Corporation delivered the 5,300-deadweight-tonne Spirit of Toulouse in Shanghai on Friday. Built by Wuchang Shipbuilding to transport Airbus aircraft parts, the vessel is the world’s first Ro-Ro equipped with six rotor sails. The aerodynamic sails combine with dual-fuel methanol engines to cut fuel consumption by 15% to 20% under ideal conditions while eliminating sulfur emissions.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Spirit of Toulouse",
+     "Chongming Island",
+     "Shanghai"
+    ],
+    "ship_type": "car carrier",
+    "queries": [
+     "rotor sail ship",
+     "wind assisted propulsion ship",
+     "ro-ro cargo ship",
+     "Wuchang Shipbuilding"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/car-carrier/2023-05-20-01-roro-cargo-misana-imo-9348936-j-6139e7.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    61
+   ],
+   "headline": "VLCC tanker sales surge [71 percent] in 2026",
+   "summary": "Global VLCC sale and purchase activity reached 157 transactions between January and November 2026, marking a 71% increase year-on-year. South Korean buyers led the market with 100 purchases, including 89 acquisitions by Sinokor Merchant Marine. Middle Eastern operators also expanded rapidly, with the UAE and Saudi Arabia purchasing 56 tankers, led by ADNOC with 16 and Bahri with 15.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "VLCC",
+    "queries": [
+     "VLCC crude oil tanker",
+     "Sinokor tanker",
+     "supertanker at sea",
+     "VLCC at sea"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sfl-lion-at-bp-oil-refinery-74d39b.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-05T18:39:49.055812+05:30",
+ "preview_unix": 1796476792,
+ "posted": null
+}
