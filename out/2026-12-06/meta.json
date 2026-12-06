@@ -1,0 +1,209 @@
+{
+ "day": "2026-12-06",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (6 Dec 2026) 🚢\n\n1. Global crude prices fall as Brent hits $91.63\n2. Iran claims five tankers exploded in Hormuz\n3. Seafarer killed as tanker is struck off Fujairah\n4. Rescuers search for 129 after passenger ship capsizes\n5. Containership Halima wrecks off Cuba killing two crew\n6. Drone boat rescues US pilot after jet crash\n7. MOL names wind-assisted LNG carrier Energy Bloom\n8. China delivers world's first rotor-sail Ro-Ro ship\n9. Copenhagen opens new Nordhavn container terminal\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #crudeoil #shippingnews #naval #containership #maritimeindustry #port #seafarerlife #offshore #navigation #maritimesafety #shipbuilding",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    5
+   ],
+   "headline": "Global crude prices fall as [Brent hits $91.63]",
+   "summary": "Global oil prices dropped today as supply outlooks weighed on energy markets. Brent crude fell to 91.63 US dollars per barrel. West Texas Intermediate crude dropped to 83.15 US dollars per barrel. Analysts note that an abundant supply buffer is helping lower prices despite ongoing Middle East tensions.",
+   "sources": "Aktualita.co",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker at sea",
+     "supertanker ocean"
+    ]
+   },
+   "photo_credit": "Representative · Jon Olav Eikenes / Wikimedia Commons (CC BY 2.0)",
+   "library_file": "photos/crude-tanker/oil-tanker-approaching-fpso-jpg-81e423.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    11,
+    23,
+    50
+   ],
+   "headline": "Iran claims [five tankers exploded] in Hormuz",
+   "summary": "Iran's Islamic Revolutionary Guard Corps claimed five oil tankers exploded and caught fire in the Strait of Hormuz. Iranian sources alleged the ships were conducting unauthorized crude oil transfers along illegal routes. Tensions remain high across the Persian Gulf following the alleged explosions. Shipping companies have been warned against route violations.",
+   "sources": "DW.com, The Business Standard",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Strait of Hormuz tanker",
+     "oil tanker Strait of Hormuz",
+     "crude oil tanker Persian Gulf"
+    ]
+   },
+   "photo_credit": "Representative · kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/vlcc/vlcc-pertamina-prime-jpg-001e71.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    53,
+    108
+   ],
+   "headline": "Seafarer killed as [tanker is struck] off Fujairah",
+   "summary": "A seafarer died and others were injured after a tanker was hit off Fujairah in the United Arab Emirates. The vessel caught fire in its engine room following an attack by an unknown projectile. Emergency teams and local authorities assisted the ship. UKMTO confirmed the fire was extinguished and no spill occurred.",
+   "sources": "TradeWinds News, Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Fujairah port"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "tanker off Fujairah",
+     "oil tanker Fujairah",
+     "product tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/2022-09-04-01-acadian-imo-9298715-tanker-st-john-s-e2653c.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    35
+   ],
+   "headline": "Rescuers search for 129 after [passenger ship capsizes]",
+   "summary": "Indonesian search and rescue teams are battling turbulent seas to locate 129 people after a passenger ship capsized. Rescue operations are underway despite harsh maritime conditions. Authorities are attempting to locate survivors in the water. Further details on the cause of the capsize remain under investigation.",
+   "sources": "DD News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "other",
+    "queries": [
+     "Indonesian passenger ferry",
+     "passenger ship sea rescue",
+     "ferry rescue operation"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    70
+   ],
+   "headline": "Containership Halima wrecks off Cuba [killing two crew]",
+   "summary": "Containership Halima wrecked in a storm three miles off Mariel port in Cuba with 16 crew members aboard. Two crew members were killed and one remains missing. Thousands of local residents gathered on nearby beaches to collect washed-up goods from washed-ashore containers. An investigation into the cause of the wreck is currently underway.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Halima",
+     "Mariel port"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Halima container ship",
+     "container ship storm wreck",
+     "container ship at sea"
+    ]
+   },
+   "photo_credit": "Representative · Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/maersk-hanoi-container-ship-port-koper-sikop-7f80c3.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    106
+   ],
+   "headline": "Drone boat rescues US pilot [after jet crash]",
+   "summary": "A US Air Force F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot ejected into rough waters off the coast of Oman. An autonomous 24-foot Saronic Corsair drone boat reached the pilot in under an hour and safely rescued him. US Central Command confirmed the pilot is in good condition.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Oman coast"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "Saronic Corsair drone boat",
+     "US Navy autonomous vessel",
+     "unmanned surface vessel rescue"
+    ]
+   },
+   "photo_credit": "Representative · Official Navy Page from United States of / Wikimedia Commons (Public domain)",
+   "library_file": "photos/navy-escort/flickr-official-u-s-navy-imagery-u-s-navy-shi-389bd0.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    61,
+    37
+   ],
+   "headline": "MOL names wind-assisted [LNG carrier] Energy Bloom",
+   "summary": "Mitsui O.S.K. Lines named its new 174,000-cubic-metre LNG carrier Energy Bloom in South Korea. The vessel is equipped with two rigid wind-propulsion sails to cut fuel consumption and carbon emissions. The ship is designed to transport liquefied natural gas on international trade routes. It represents the latest dual-fuel gas carrier innovation.",
+   "sources": "Data Portuaria, CPG Click Oil and Gas",
+   "photo": {
+    "exact_subjects": [
+     "Energy Bloom"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Energy Bloom LNG carrier",
+     "MOL LNG carrier rigid sails",
+     "LNG carrier with rotor sails"
+    ]
+   },
+   "photo_credit": "Representative · kremlin.ru website team / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/lng-tanker-christophe-de-margerie-jpg-8af832.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    113
+   ],
+   "headline": "China delivers world's first [rotor-sail Ro-Ro ship]",
+   "summary": "China State Shipbuilding Corporation delivered the 5,300-deadweight-tonne Ro-Ro ship Spirit of Toulouse in Shanghai. The vessel features six aerodynamic rotor sails and a methanol dual-fuel hybrid engine. It was built specifically to transport large Airbus aircraft parts and wings. The sails are expected to cut main engine power consumption by up to 20 percent.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Spirit of Toulouse",
+     "Shanghai"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Spirit of Toulouse Ro-Ro ship",
+     "rotor sail Ro-Ro vessel",
+     "CSSC rotor sail ship"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    89
+   ],
+   "headline": "Copenhagen opens new [Nordhavn container terminal]",
+   "summary": "Copenhagen Malmö Port has officially brought its new container terminal in Ydre Nordhavn into operation. The modern facility handles 85 percent of the container market in eastern Denmark. Relocating operations from Levantkaj secures vital port infrastructure and supports Copenhagen's ongoing urban development. The terminal expands regional supply chain capacity.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Copenhagen Malmö Port",
+     "Ydre Nordhavn"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Copenhagen Malmo Port container terminal",
+     "Ydre Nordhavn container terminal",
+     "Copenhagen container port"
+    ]
+   },
+   "photo_credit": "Johan Wessman / News Oresund / Wikimedia Commons (CC BY 2.0)"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-06T18:34:09.566792+05:30",
+ "preview_unix": 1796562554,
+ "posted": null
+}
