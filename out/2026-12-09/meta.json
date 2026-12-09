@@ -1,0 +1,218 @@
+{
+ "day": "2026-12-09",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (9 Dec 2026) 🚢\n\n1. Oil prices dip as supply glut concerns outweigh attacks\n2. Qatar blames Iran for LNG carrier strike in Hormuz\n3. Six Filipino seafarers refuse Red Sea transit over danger\n4. Cargo ship partly sinks in German lock after collision\n5. Maritime ransomware attacks surge 224% in 2026 report\n6. China mandates AI crew monitoring on domestic seagoing ships\n7. Hanwha Ocean wins record $2.45B order for LNG carriers\n8. SAIC Anji orders supersized car carriers at Jinling yard\n9. India allows refiners to charter Chinese tankers for imports\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #oilandgas #tanker #LNG #shipbuilding #containership #crudeoil #shippingnews #naval #offshore #marineengineering #deckofficer #maritimeindustry #vessellife #redsea #ports",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    55,
+    56
+   ],
+   "headline": "Oil prices dip as [supply glut concerns] outweigh attacks",
+   "summary": "Brent crude futures expiring in February fell 0.7% to $90.15 per barrel on Wednesday. West Texas Intermediate dropped 0.4% to $81.91 per barrel. Oil prices edged lower as investors weighed escalating attacks on Middle East commercial vessels against expectations of a global supply surplus. Rising crude stockpiles also added downward pressure.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker loading terminal",
+     "VLCC tanker"
+    ]
+   },
+   "photo_credit": "Representative · Paul Harrison / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/oil-tanker-in-new-york-harbour-jpg-dfc5d9.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    12
+   ],
+   "headline": "Qatar blames Iran for [LNG carrier strike] in Hormuz",
+   "summary": "The 345-metre LNG carrier Umm Slal caught fire on December 7 after an unknown projectile struck it near Khasab, Oman. Qatar’s foreign ministry blamed Iran, calling the attack a hostile act and dangerous escalation. The Marshall Islands-flagged Q-Max tanker belongs to Nakilat. UKMTO confirmed the crew are safe and no environmental impact was reported.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Umm Slal",
+     "Strait of Hormuz",
+     "Khasab"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Q-Max LNG carrier",
+     "Nakilat LNG carrier",
+     "LNG carrier Umm Slal"
+    ]
+   },
+   "photo_credit": "Representative · CBP Photography / Wikimedia Commons (Public domain)",
+   "library_file": "photos/lng-carrier/caribbean-air-and-marine-branch-monitors-seas-arou-41d630.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    14
+   ],
+   "headline": "Six Filipino seafarers [refuse Red Sea] transit over danger",
+   "summary": "Six Filipino crew members on the cargo ship MV Asian Prosperity have refused to sail through the Red Sea due to armed conflict. The vessel was berthed at Yanbu Commercial Port in Saudi Arabia en route to Singapore. Philippine officials boarded the ship to provide daily financial assistance. Officials are now arranging transit visas for their disembarkation.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "MV Asian Prosperity",
+     "Yanbu Commercial Port",
+     "Red Sea"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "general cargo ship",
+     "cargo ship Red Sea",
+     "Yanbu port"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/general-cargo/general-cargo-ship-berge-hallasan-in-cockburn-00b1e8.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    10
+   ],
+   "headline": "Cargo ship [partly sinks] in German lock after collision",
+   "summary": "The 83-metre inland cargo ship Marino collided in dense fog with the British-flagged cargo ship Velox on the River Ems. Marino suffered a two-metre tear in its hull and was towed into the Papenburg sea lock. Water flooded the bow, causing it to sink partly inside the lock. Lock operations were halted while police investigated the two crews.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Papenburg sea lock",
+     "River Ems",
+     "Marino"
+    ],
+    "ship_type": "riverboat",
+    "queries": [
+     "Papenburg sea lock",
+     "inland cargo ship Germany",
+     "River Ems shipping"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    11
+   ],
+   "headline": "Maritime ransomware attacks [surge 224%] in 2026 report",
+   "summary": "Ransomware attacks targeting shipping lines, ports, and shipyards jumped 224% in the first 11 months of 2026, according to cybersecurity firm CYTUR. The company tracked 68 ransomware incidents, up from 21 in 2025. Ransomware accounted for 56% of all maritime cyber incidents. The attacks increasingly threaten operational technology systems that control shipboard equipment and machinery.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "CYTUR"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "container terminal automation",
+     "container ship bridge console",
+     "port operations control"
+    ]
+   },
+   "photo_credit": "Representative · H. Zell / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/port-terminal/container-terminal-bremerhaven-02-jpg-2160a9.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    15
+   ],
+   "headline": "China mandates [AI crew monitoring] on domestic seagoing ships",
+   "summary": "China’s Maritime Safety Administration has made AI crew monitoring mandatory on domestic seagoing vessels under newly amended survey rules. The automated camera systems detect watchkeeper fatigue, unpermitted departures from stations, restricted-area smoking, and mobile phone usage. Ships failing inspection will not receive statutory survey certificates. Coastal cargo ship Chang Xin 67 passed the first certification in Ningbo on December 4.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Ningbo port",
+     "Chang Xin 67"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "ship bridge navigation",
+     "ship wheelhouse",
+     "ship bridge console"
+    ]
+   },
+   "photo_credit": "Nbfreeh / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    67,
+    83,
+    101
+   ],
+   "headline": "Hanwha Ocean wins [record $2.45B order] for LNG carriers",
+   "summary": "South Korean shipbuilder Hanwha Ocean has secured a record contract worth approximately $2.45 billion to build ten liquefied natural gas carriers. An unnamed Americas-based owner placed the order, with industry sources linking US exporter Venture Global to the deal. Deliveries from the Geoje shipyard will run through the first half of 2031, averaging $245 million per ship.",
+   "sources": "LNG Prime, Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Hanwha Ocean Geoje shipyard"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Hanwha Ocean shipyard",
+     "LNG carrier under construction",
+     "LNG carrier Geoje"
+    ]
+   },
+   "photo_credit": "Representative · EgorovaSvetlana / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/catalunya-spirit-lng-tanker-in-boston-inner-h-51f67b.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    6
+   ],
+   "headline": "SAIC Anji orders [supersized car carriers] at Jinling yard",
+   "summary": "China’s SAIC Anji Logistics has chosen China Merchants Jinling Shipyard to construct two 11,000 CEU LNG dual-fuel car carriers. The vessels will be built at the Yizheng shipyard, with the first delivery due before September 2029. The order marks SAIC Anji’s largest car carriers to date, supporting automaker SAIC Motor’s rapid expansion into overseas export markets.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "China Merchants Jinling Shipyard",
+     "Yizheng"
+    ],
+    "ship_type": "car carrier",
+    "queries": [
+     "car carrier ship",
+     "pure car truck carrier",
+     "Jinling shipyard"
+    ]
+   },
+   "photo_credit": "Representative · Farid mernissi / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/car-carrier/car-carrier-glovis-safety-2-jpg-eaa672.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    21
+   ],
+   "headline": "India allows refiners to [charter Chinese tankers] for imports",
+   "summary": "India has cleared state-run refiners to charter Chinese-owned and operated ships to import crude oil, LPG, and LNG from the Middle East. The six-month waiver applies to Indian Oil Corp, BPCL, and HPCL. The move temporarily lifts a 2020 border-conflict restriction after mainstream international tanker owners began avoiding the escalating Middle East conflict zone.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Indian Oil Corp",
+     "Bharat Petroleum Corp"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker Gulf",
+     "tanker discharging port",
+     "VLCC loading"
+    ]
+   },
+   "photo_credit": "Representative · Alfvanbeem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/almi-atlas-crude-oil-tanker-imo-9816323-port-of-ro-c22d6f.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-09T19:14:44.891446+05:30",
+ "preview_unix": 1796824386,
+ "posted": null
+}
