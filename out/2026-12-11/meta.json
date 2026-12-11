@@ -1,0 +1,219 @@
+{
+ "day": "2026-12-11",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (11 Dec 2026) 🚢\n\n1. Crude oil plunges 5% as Brent tests $85\n2. Greek tanker targeted by gunfire off Yemen\n3. Philippines extends seafarer ID validity to 10 years\n4. UN agencies demand urgent protection for seafarers\n5. NTSB investigates steering failure in riverboat crash\n6. Iran threatens two-year Hormuz ban on ships\n7. Sanctioned Russian LNG carrier conducts Arctic crew change\n8. OOCL orders 27 container ships in $4.2bn expansion\n9. Japanese consortium buys gas carrier giant BW Epic\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #containership #oilprice #crudeoil #Hormuz #GulfofAden #shipmanagement #instashipping #navalarchitecture #marineengineering",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    1,
+    10,
+    27
+   ],
+   "headline": "Crude oil plunges 5% as [Brent tests $85]",
+   "summary": "Crude oil prices tumbled by more than 5% as Brent dropped below $85 per barrel for the first time since August. WTI futures also broke below the key $80 mark. The sharp selloff followed political shifts in Israel and a US House vote to curb Iran war action, sparking hopes of Middle East de-escalation.",
+   "sources": "Reuters, FXEmpire, The Economic Times",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker loading terminal",
+     "supramax tanker"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-emerald-shiner-at-bp-oil-ref-20beeb.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    2,
+    16
+   ],
+   "headline": "Greek tanker [targeted by gunfire] off Yemen",
+   "summary": "A commercial tanker came under direct fire from a small boat off the coast of Yemen, according to maritime security agencies. The incident marks the third reported piracy or armed attack attempt against a Greek tanker in the Gulf of Aden in two weeks. Commercial traffic through the corridor remains on high alert.",
+   "sources": "TradeWinds News, Latest news from Azerbaijan",
+   "photo": {
+    "exact_subjects": [
+     "Gulf of Aden",
+     "Yemen coast"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker Gulf of Aden",
+     "tanker escort Bab-el-Mandeb",
+     "commercial tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Rangan Datta Wiki / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/a-tourist-boaat-sials-fast-a-oil-tanker-cochin-oil-38be84.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    13
+   ],
+   "headline": "Philippines extends seafarer [ID validity to 10 years]",
+   "summary": "Philippine President Ferdinand Marcos Jr. has officially extended the validity of the Seafarer's Identity Document from five years to ten years. The policy change aims to reduce administrative burdens and streamline document renewals for thousands of Filipino crew members deployed worldwide. Seafarer groups welcomed the long-awaited bureaucratic relief.",
+   "sources": "ABS-CBN",
+   "photo": {
+    "exact_subjects": [
+     "Manila Port",
+     "Philippines"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "seafarers on deck",
+     "merchant navy crew bridge",
+     "Filipino seafarer ship"
+    ]
+   },
+   "photo_credit": "Matikas 0805 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    9,
+    68
+   ],
+   "headline": "UN agencies demand [urgent protection for seafarers]",
+   "summary": "Thousands of commercial seafarers remain stranded at sea for months as geopolitical conflicts escalate across vital trade corridors. United Nations agencies have issued a joint call demanding immediate international protections for merchant crews caught in hostile waters. Meanwhile, abandoned seafarers aboard sanctioned vessels continue appealing for urgent rescue and repatriation.",
+   "sources": "Marine Insight, Splash247",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "seafarers working on deck",
+     "ship crew on container ship",
+     "merchant seaman bridge"
+    ]
+   },
+   "photo_credit": "Representative · ImagePerson / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/bulk-carrier/bulk-carrier-tesoro-imo-93461608789-jpg-57424a.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    82
+   ],
+   "headline": "NTSB investigates [steering failure] in riverboat crash",
+   "summary": "Federal investigators from the NTSB have released preliminary findings into a collision between a commercial tanker and a riverboat on the Mississippi River. The investigation is focusing closely on steering controls, detailing extensive electrical circuit troubleshooting and hydraulic oil testing. Both vessels sustained structural damage, but no serious injuries were reported.",
+   "sources": "Seatrade Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Mississippi River",
+     "New Orleans"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "tanker on Mississippi River",
+     "riverboat Mississippi",
+     "inland chemical tanker"
+    ]
+   },
+   "photo_credit": "Bernard Spragg. NZ / Wikimedia Commons (CC0)"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    15,
+    97
+   ],
+   "headline": "Iran threatens [two-year Hormuz ban] on ships",
+   "summary": "Tehran's newly formed Persian Gulf Strait Authority announced that any commercial vessel calling at Israeli ports will face a two-year transit ban through the Strait of Hormuz starting January 1. The measure introduces severe legal and security risks for international shipowners operating in the Persian Gulf, raising concerns over freight delays.",
+   "sources": "Seatrade Maritime, Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "tanker Strait of Hormuz",
+     "VLCC Persian Gulf",
+     "ship transit Hormuz"
+    ]
+   },
+   "photo_credit": "Representative · Rangan Datta Wiki / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/an-oil-tanker-cochin-oil-terminal-jpg-31cf0e.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    0,
+    33
+   ],
+   "headline": "Sanctioned Russian LNG carrier [conducts Arctic crew change]",
+   "summary": "UK-sanctioned LNG carrier Melicertes carried out a crew change in Norwegian Arctic waters off Vardo before heading to Belgium's Zeebrugge terminal with Yamal LNG. The crew transfer was reportedly cleared in advance by local authorities. The operation highlights ongoing regulatory inconsistencies across Europe ahead of an upcoming EU services ban on Russian gas shipments.",
+   "sources": "Hellenic Shipping News, Euromaidan Press",
+   "photo": {
+    "exact_subjects": [
+     "Melicertes",
+     "Vardø",
+     "Zeebrugge"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier Arctic ice",
+     "Yamal LNG carrier",
+     "LNG tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/lng-carrier/shell-lng-tanker-cardissa-37640300821-jpg-cef2a6.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    69,
+    110
+   ],
+   "headline": "OOCL orders 27 container ships [in $4.2bn expansion]",
+   "summary": "Hong Kong ocean carrier OOCL has launched a massive $4.2 billion fleet expansion programme comprising 27 containerships. The deal includes 12 firm newbuild orders placed directly at Chinese shipyards and long-term charter agreements for an additional 15 vessels with Seaspan and COSCO. Fourteen of the new vessels will be equipped with exhaust gas scrubbers.",
+   "sources": "Splash247, Seatrade Maritime",
+   "photo": {
+    "exact_subjects": [
+     "OOCL",
+     "COSCO"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "OOCL container ship",
+     "large modern container ship",
+     "container ship at terminal"
+    ]
+   },
+   "photo_credit": "Representative · own work by me, Grand-Duc. Die volle Nen / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "library_file": "photos/container-ship/imo-9516416-containership-cosco-france-cuxhaf-4e7abe.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    60,
+    85,
+    87
+   ],
+   "headline": "Japanese consortium buys [gas carrier giant BW Epic]",
+   "summary": "A four-company Japanese consortium led by trading giant Itochu has agreed to acquire Singapore-based specialist gas carrier owner BW Epic Kosan. Partners Iino Lines, Tokyo Century, and Shoei Kisen Kaisha joined Itochu to purchase the entire share capital from existing backers, including BW Group and J. Lauritzen, securing control of the small LPG tanker fleet.",
+   "sources": "Splash247, Seatrade Maritime, Ship & Bunker",
+   "photo": {
+    "exact_subjects": [
+     "BW Epic Kosan",
+     "Tokyo Century",
+     "Itochu"
+    ],
+    "ship_type": "LPG carrier",
+    "queries": [
+     "LPG carrier ship",
+     "small gas carrier vessel",
+     "pressurized LPG carrier"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lpg-carrier/mooring-of-the-lpg-tanker-bw-cedar-at-the-kwi-c1dd13.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-11T19:15:19.668181+05:30",
+ "preview_unix": 1796997043,
+ "posted": null
+}
