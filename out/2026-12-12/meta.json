@@ -1,0 +1,228 @@
+{
+ "day": "2026-12-12",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (12 Dec 2026) 🚢\n\n1. Crude prices drop as Brent touches $85 amid diplomacy\n2. Tanker repels pirate attack in Gulf of Aden shootout\n3. Ro-Ro grounds in Philippines; 345 passengers evacuated safely\n4. Iran slaps two-year Hormuz ban on Israel-calling ships\n5. Iranian container ship lists, dropping 15 boxes overboard\n6. Gulf producers keep LNG tankers moving through Hormuz\n7. New study exposes port inspection shakedowns targeting seafarers\n8. OOCL orders 27 new containerships in massive expansion\n9. Indian Alang yards win EU approval for ship recycling\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #containership #StraitOfHormuz #mariners #sailorlife #shipbuilding #shiprecycling #ports #oceanfreight #marineengineering #shippingnews #naval",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    61,
+    105,
+    112
+   ],
+   "headline": "Crude prices drop as [Brent touches $85] amid diplomacy",
+   "summary": "Crude oil extended its retreat on Friday, with Brent falling around 85 dollars per barrel and WTI dropping near 78 dollars. Oil prices dropped to their lowest levels since August. The market fell on renewed hopes of easing Middle Eastern tensions, recovering inventories, and expectations of expanding global oil supply.",
+   "sources": "Hellenic Shipping News, The Guardian, NDTV Profit",
+   "photo": {
+    "exact_subjects": [
+     "Crude oil terminal",
+     "Ras Tanura"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker loading terminal",
+     "tanker ship ocean"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC0)",
+   "library_file": "photos/vlcc/crude-oil-tanker-in-port-arthur-texas-jpg-a63ea3.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    43
+   ],
+   "headline": "Tanker [repels pirate attack] in Gulf of Aden shootout",
+   "summary": "A commercial tanker repelled an attack roughly 60 nautical miles west of Aden in the Gulf of Aden. Five individuals in a skiff approached within 200 yards and opened fire on the vessel. Armed security guards aboard the tanker returned fire with warning shots, forcing the boat to turn away with no reported casualties.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Gulf of Aden",
+     "Bab-el-Mandeb"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "armed security on merchant ship",
+     "tanker in Gulf of Aden",
+     "merchant ship security"
+    ]
+   },
+   "photo_credit": "Representative · Sarvesh Lutchmun / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/petroleum-tanker-leaving-dar-es-salaam-jpg-7d8d00.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    14
+   ],
+   "headline": "Ro-Ro grounds in Philippines; [345 passengers evacuated] safely",
+   "summary": "Philippine Ro-Ro ferry Filipinas Jagna ran aground near Dawahon Reef off Leyte carrying 345 passengers and 60 crew members. The Coast Guard reported strong currents and a possible navigational miscalculation caused the incident. Responders transferred all 345 passengers safely to sister ship Filipinas Butuan, and no oil spill or sheen was detected.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Filipinas Jagna",
+     "Cokaliong Shipping Lines",
+     "Leyte"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Philippine ferry",
+     "Ro-Ro ferry Philippines",
+     "passenger ferry aground"
+    ]
+   },
+   "photo_credit": "Kingprince2424 / Wikimedia Commons (CC0)"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    10,
+    100,
+    139
+   ],
+   "headline": "Iran slaps [two-year Hormuz ban] on Israel-calling ships",
+   "summary": "Iran’s Persian Gulf Strait Authority announced a 24-month ban through the Strait of Hormuz starting January 1, 2027. The restriction targets commercial vessels of all nationalities that make port calls in Israel. Officials said existing bans on Israel-linked ships remain in force, with transits monitored via satellite imagery, port databases, and AIS transponders.",
+   "sources": "Marine Insight, The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Persian Gulf"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "Strait of Hormuz shipping",
+     "Iranian patrol boat Hormuz",
+     "tanker Strait of Hormuz"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    6,
+    15,
+    90
+   ],
+   "headline": "Iranian container ship lists, [dropping 15 boxes] overboard",
+   "summary": "Iranian-flagged container ship MV Daisy developed a severe list while anchored off Lamu Port in Kenya. At least 15 containers tumbled into the Indian Ocean, with none yet recovered. Marine response teams assisted the crew with corrective ballasting to stabilize the 2,200 TEU vessel before escorting it safely to Berth Number 2.",
+   "sources": "Marine Insight, The Standard",
+   "photo": {
+    "exact_subjects": [
+     "MV Daisy",
+     "Lamu Port",
+     "Kenya Ports Authority"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "listing container ship",
+     "containers lost at sea",
+     "IRISL container ship"
+    ]
+   },
+   "photo_credit": "Representative · Matti Blume / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/cma-cgm-kerguelen-container-terminal-burchard-f390ab.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    51,
+    54,
+    84
+   ],
+   "headline": "Gulf producers keep [LNG tankers moving] through Hormuz",
+   "summary": "Major Middle Eastern gas exporters are keeping LNG carriers moving despite persistent tensions and a shipping slowdown in the Strait of Hormuz. Qatar continues bringing LNG tankers through the strategic waterway, while Abu Dhabi’s Adnoc maintains tanker loadings. Some LNG vessels also appeared to conduct fuel transfers in the region amid the ongoing disruptions.",
+   "sources": "EnergyNow",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "QatarEnergy",
+     "ADNOC"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Q-Flex LNG carrier",
+     "LNG carrier Strait of Hormuz",
+     "LNG tanker underway"
+    ]
+   },
+   "photo_credit": "Representative · Jan Arrhénborg / AGA / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/lng-terminal/agas-lng-terminal-jpg-fa741e.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    13,
+    17
+   ],
+   "headline": "New study exposes [port inspection shakedowns] targeting seafarers",
+   "summary": "A joint report by the World Maritime University and the Maritime Anti-Corruption Network highlights rising corruption during port ship inspections. Seafarers routinely face demands for unofficial payments, monetary penalties, or fabricated deficiencies to secure clean inspection reports. The report warns that inconsistent national enforcement of international rules directly harms crew welfare and maritime safety.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "World Maritime University",
+     "Malmo"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "port state control inspection",
+     "ship inspection harbor",
+     "seafarers ship deck"
+    ]
+   },
+   "photo_credit": "Jorchr / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    0,
+    1,
+    131
+   ],
+   "headline": "OOCL orders [27 new containerships] in massive expansion",
+   "summary": "Orient Overseas Container Line has announced plans to add 27 containerships through newbuilding orders and long-term charter agreements. The massive fleet expansion represents a combined capacity of approximately 240,600 TEU and is valued at over 4 billion dollars. Deliveries for the newly contracted vessels are scheduled to take place between 2028 and 2030.",
+   "sources": "Container News, gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Orient Overseas Container Line",
+     "OOCL"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "OOCL container ship",
+     "ultra large container vessel",
+     "OOCL vessel at sea"
+    ]
+   },
+   "photo_credit": "Representative · Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/container-ship-from-hamburg-passing-the-golde-339ba2.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    8
+   ],
+   "headline": "Indian Alang yards [win EU approval] for ship recycling",
+   "summary": "European Union Member States have approved adding two ship recycling yards in Alang, India, to the official European List. Facilities operated by YSI Recyclers and Shree Ram mark the first South Asian yards approved under EU Ship Recycling Regulations since 2016. The decision allows EU-flagged vessels to be legally dismantled at the Gujarat facilities.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Alang",
+     "Alang-Sosiya ship breaking yard",
+     "Gujarat"
+    ],
+    "ship_type": "shipyard",
+    "queries": [
+     "Alang ship breaking yard",
+     "ship recycling Alang Gujarat",
+     "shipbreaking yard"
+    ]
+   },
+   "photo_credit": ""
+  }
+ ],
+ "song": null,
+ "created": "2026-12-12T18:55:44.223485+05:30",
+ "preview_unix": 1797082169,
+ "posted": null
+}
