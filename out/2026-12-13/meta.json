@@ -1,0 +1,220 @@
+{
+ "day": "2026-12-13",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (13 Dec 2026) 🚢\n\n1. Oil prices tumble 6% as supply surplus weighs\n2. Tanker carrying 19 Indian crew targeted in Hormuz\n3. Ro-Ro runs aground, 345 passengers rescued safely\n4. LNG Canada exports hit record one million tons\n5. Coast Guard to dismantle capsized paddlewheeler American Heritage\n6. Boxship MV Daisy loses 15 containers overboard\n7. Philippines extends seafarers ID validity to ten years\n8. EU approves two Alang yards for ship recycling\n9. MV Harmony Winds pairs rotor and hard sails\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #shiprecycling #containership #bulkcarrier #offshore #marineengineering #maritimenews #deckofficer #shiplife #instashipping #navalarchitecture #ports",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    36,
+    45,
+    4
+   ],
+   "headline": "Oil prices tumble 6% as [supply surplus] weighs",
+   "summary": "Global crude oil prices fell sharply by six percent to their lowest levels since August. Brent crude hovered above ninety dollars while West Texas Intermediate traded near eighty-two dollars a barrel. Analysts said rising supply surpluses and easing geopolitical tensions outweighed market concerns. Commercial shipping markets continue monitoring volatile price movements across global energy routes.",
+   "sources": "Business Standard, UkrMedia News, Moneycontrol.com",
+   "photo": {
+    "exact_subjects": [
+     "Crude oil tanker at sea",
+     "Oil terminal"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker at sea",
+     "crude oil tanker loading",
+     "tanker oil terminal"
+    ]
+   },
+   "photo_credit": "Representative · Jordanroderick / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-eagle-san-diego-jpg-cceb11.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    25,
+    65,
+    72
+   ],
+   "headline": "Tanker carrying 19 Indian crew [targeted in Hormuz]",
+   "summary": "An oil tanker carrying nineteen Indian seafarers was struck by an unknown projectile in the Strait of Hormuz. India's Shipping Minister confirmed that all crew members on board are safe. The vessel was reportedly hit for the second time in twenty-one days. Authorities are monitoring maritime safety as geopolitical tensions persist in the strategic waterway.",
+   "sources": "The New Indian Express, Hindustan Times, Moneycontrol.com",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker Strait of Hormuz",
+     "crude oil tanker Persian Gulf",
+     "tanker underway Hormuz"
+    ]
+   },
+   "photo_credit": "Representative · Wilfredor / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/cap-lara-ship-among-ice-floes-in-quebec-city-jpg-aa0fd8.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    93
+   ],
+   "headline": "Ro-Ro runs aground, [345 passengers rescued] safely",
+   "summary": "Philippine Ro-Ro vessel Filipinas Jagna ran aground near Dawahon Reef off Leyte while carrying 345 passengers and 60 crew. The Philippine Coast Guard safely transferred all passengers onto sister ship Filipinas Butuan. Strong currents and navigational errors are suspected as causes. No oil spill was detected, and authorities launched an official marine casualty investigation.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Filipinas Jagna",
+     "Dawahon Reef",
+     "Filipinas Butuan"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Cokaliong Shipping Lines",
+     "Ro-Ro passenger ferry Philippines",
+     "Philippine Coast Guard rescue"
+    ]
+   },
+   "photo_credit": "Kingprince2424 / Wikimedia Commons (CC0)"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    55
+   ],
+   "headline": "LNG Canada exports hit [record one million] tons",
+   "summary": "LNG Canada has exported more than one million metric tons of liquefied natural gas in a single month for the first time. The terminal achieved this commercial milestone as demand grew across Pacific and global trade routes. The facility continues loading specialized gas carriers for international delivery. Industry analysts view the achievement as a key development for North American LNG shipments.",
+   "sources": "EnergyNow",
+   "photo": {
+    "exact_subjects": [
+     "LNG Canada",
+     "Kitimat"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier terminal",
+     "LNG tanker loading",
+     "liquefied natural gas carrier"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    90
+   ],
+   "headline": "Coast Guard to dismantle [capsized paddlewheeler] American Heritage",
+   "summary": "The US Coast Guard will cut the capsized paddlewheeler American Heritage into fourteen sections along the Mississippi River. The 270-foot cruise ship partially submerged in New Orleans after a collision with a tanker. Salvors previously removed fuel, wastewater, smokestacks, and the paddle wheel. Cutting work will use hydraulic shears and chopping beams, with completion scheduled by February 2027.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "American Heritage",
+     "Mississippi River",
+     "New Orleans"
+    ],
+    "ship_type": "riverboat",
+    "queries": [
+     "American Heritage paddlewheeler",
+     "paddle steamer Mississippi River New Orleans",
+     "river cruise ship New Orleans"
+    ]
+   },
+   "photo_credit": "Representative · Jesse James / Wikimedia Commons (CC BY 2.0)",
+   "library_file": "photos/riverboat/city-of-new-orleans-riverboat-at-woldenberg-p-a24e2d.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    94
+   ],
+   "headline": "Boxship MV Daisy loses [15 containers overboard]",
+   "summary": "Iranian-flagged container ship MV Daisy developed a severe list while anchored off Lamu Port in Kenya. At least fifteen shipping containers tumbled into the Indian Ocean during the incident. Port emergency teams performed corrective ballast operations, stabilising the vessel before moving it to berth. The 2,200 TEU vessel is operated by Islamic Republic of Iran Shipping Lines.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "MV Daisy",
+     "Lamu Port"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "IRISL container ship",
+     "container ship heavy list",
+     "container ship Lamu"
+    ]
+   },
+   "photo_credit": "Representative · Llez / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/container-ship/imo-9406611-cma-cgm-musset-01-jpg-9e70bb.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    86
+   ],
+   "headline": "Philippines extends seafarers ID [validity to ten] years",
+   "summary": "President Ferdinand Marcos Jr has extended the validity of Philippine seafarer identification documents to ten years with immediate effect. The reform aims to streamline documentation and reduce bureaucratic burdens for maritime crew. Filipino seafarers constitute a major share of the global maritime workforce. Maritime industry groups welcomed the policy shift for easing license renewals.",
+   "sources": "astig.ph",
+   "photo": {
+    "exact_subjects": [
+     "Philippines"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Filipino seafarers ship bridge",
+     "merchant navy seafarer working",
+     "ship crew onboard"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    87,
+    81
+   ],
+   "headline": "EU approves two Alang yards [for ship recycling]",
+   "summary": "European Union member states have approved two Indian ship recycling facilities in Alang for inclusion on the official European List. YSI Recyclers and Shree Ram Vessel Scrap won member backing following a committee vote. This decision marks the first time South Asian yards have gained EU accreditation since 2016. European-flagged vessels can now be legally dismantled at these approved yards.",
+   "sources": "Marine Insight, ET Infra",
+   "photo": {
+    "exact_subjects": [
+     "Alang",
+     "Bhavnagar",
+     "Gujarat"
+    ],
+    "ship_type": "shipyard",
+    "queries": [
+     "Alang ship breaking yard",
+     "ship recycling Alang Gujarat",
+     "shipbreaking yard"
+    ]
+   },
+   "photo_credit": "Representative · Ibex73 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/shipyard/ships-under-construction-at-chantiers-de-l-at-2976ea.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    91
+   ],
+   "headline": "MV Harmony Winds pairs [rotor and hard] sails",
+   "summary": "Mitsui O.S.K. Lines bulk carrier MV Harmony Winds has become the world's first vessel combining rotor sails and a rigid hard sail. Anemoi Marine Technologies completed the installation of two rotor sails alongside a telescoping Wind Challenger sail. The 42,000 DWT vessel recently departed on its maiden voyage from Japan. Combining both systems harnesses wind energy more effectively across varied sea conditions.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "MV Harmony Winds",
+     "Oshima Shipbuilding"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "Wind Challenger bulk carrier",
+     "rotor sail bulk carrier",
+     "wind assisted propulsion ship"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/2023-05-26-bulk-destiny-imo-9781994-jpg-5c2fef.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-13T18:59:56.952068+05:30",
+ "preview_unix": 1797168791,
+ "posted": null
+}
