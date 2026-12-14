@@ -1,0 +1,223 @@
+{
+ "day": "2026-12-14",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (14 Dec 2026) 🚢\n\n1. Oil rises as Middle East tensions offset surplus\n2. Tanker abandoned after burning cargo leak in Hormuz\n3. Drones strike two merchant ships in Black Sea\n4. Grounded container ship refloated by seventeen tugs\n5. Nuclear icebreaker frees trapped cargo ships in Arctic\n6. GPS spoofing hits over half of monitored ships\n7. QatarEnergy cuts 2027 LNG supply to Petronet\n8. Hapag-Lloyd sweetens ZIM takeover with German state backing\n9. Grimaldi orders five car carriers in $1.2bn spree\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #containership #cargoship #marineengineering #salvage #StraitOfHormuz #BlackSea #oilandgas #navigation #shipowner #maritimenews",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    48
+   ],
+   "headline": "Oil rises as [Middle East tensions] offset surplus",
+   "summary": "Brent crude oil futures expiring in February rose 1.1% to $85.72 per barrel on Monday. The price edged higher in Asian trading after dropping to four-month lows in the previous session. Investors weighed escalating tensions in the Middle East against expectations of an expanding global crude supply surplus.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Crude oil tanker at sea",
+     "Oil tanker loading terminal",
+     "VLCC tanker"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/vlcc/yasa-vega-at-imperial-oil-dartmouth-terminal-jpg-e0370f.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    2,
+    22
+   ],
+   "headline": "Tanker abandoned after [burning cargo leak] in Hormuz",
+   "summary": "The Greek-managed tanker Acers has been abandoned following a second attack in the Strait of Hormuz. The vessel caught fire and began leaking burning cargo after being struck. The incident follows a wave of fresh strikes against commercial shipping traffic navigating through the strategic Persian Gulf waterway.",
+   "sources": "TradeWinds News, Greek City Times",
+   "photo": {
+    "exact_subjects": [
+     "Acers",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Strait of Hormuz shipping",
+     "Tanker fire sea",
+     "Oil tanker burning"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sti-guard-at-bp-oil-refinery-2bbb7b.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    36
+   ],
+   "headline": "Drones strike [two merchant ships] in Black Sea",
+   "summary": "Two merchant vessels sailing dark toward Russian ports were struck by drones in attacks attributed to Ukraine. The handysize bulk carrier Agora was hit 50 nautical miles south of Novorossiysk, reporting no injuries. Off Tuapse, the ro-ro ship Lider Ilyas was abandoned after three strikes. All 15 crew members were successfully rescued.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Agora",
+     "Lider Ilyas",
+     "Black Sea",
+     "Novorossiysk",
+     "Tuapse"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "Bulk carrier Black Sea",
+     "Cargo ship Novorossiysk",
+     "Ro-ro cargo vessel"
+    ]
+   },
+   "photo_credit": "Representative · Joe Mabel / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/achilles-bulker-in-elliott-bay-02-jpg-9f3d7c.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    59,
+    98,
+    121
+   ],
+   "headline": "Grounded container ship refloated by [seventeen tugs]",
+   "summary": "The Danaos container ship Ambition has been successfully refloated in the Western Scheldt following a major salvage operation. Salvage teams mobilised seventeen tugs to free the stranded boxship from the waterway. The successful refloating operation cleared navigation without any reported injuries among the crew members on board.",
+   "sources": "safety4sea, TradeWinds News, Data Portuaria",
+   "photo": {
+    "exact_subjects": [
+     "Ambition",
+     "Western Scheldt"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Container ship Western Scheldt",
+     "Container ship grounded salvage",
+     "Tugboats towing container ship"
+    ]
+   },
+   "photo_credit": "Representative · Quistnix / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/container-ship/rotterdam-europoort-estelle-maersk-cc-by-sa-j-078cdf.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    78
+   ],
+   "headline": "Nuclear icebreaker frees [trapped cargo ships] in Arctic",
+   "summary": "Russia's nuclear-powered icebreaker Sibir has reached four cargo vessels trapped in East Siberian Sea ice. The merchant ships had waited nearly two weeks for assistance along the Northern Sea Route. Sibir is now leading the vessels in a westbound convoy through one of the Arctic route's most challenging frozen sections.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Sibir",
+     "East Siberian Sea",
+     "Northern Sea Route"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Sibir icebreaker",
+     "Nuclear icebreaker Arctic",
+     "Icebreaker convoy Northern Sea Route"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    72
+   ],
+   "headline": "GPS spoofing hits [over half] of monitored ships",
+   "summary": "Maritime AI specialist Orca AI reported that GPS spoofing affected 53% of monitored vessels during 2026. The widespread electronic interference creates severe navigation and safety hazards for seafarers across critical global trade choke points. Ship operators face mounting navigation challenges as false location signals increasingly disrupt electronic bridge equipment.",
+   "sources": "Riviera Maritime Media",
+   "photo": {
+    "exact_subjects": [
+     "Orca AI"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Ship bridge navigation console",
+     "Ship ECDIS radar screen",
+     "Vessel navigation bridge"
+    ]
+   },
+   "photo_credit": "Representative · Isjc99 / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/general-cargo/heavy-lift-ship-sal-lone-giglio-jpg-fbb891.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    20,
+    30
+   ],
+   "headline": "QatarEnergy cuts [2027 LNG supply] to Petronet",
+   "summary": "State-owned giant QatarEnergy has reduced its 2027 liquefied natural gas delivery plan to India's Petronet LNG by one-third. Petronet confirmed the cut was caused by damaged liquefaction units at Qatar's Ras Laffan facility. The Indian importer previously issued a force majeure notice to offtakers, including shareholder GAIL, following the disruption.",
+   "sources": "LNG Prime, Bloomberg",
+   "photo": {
+    "exact_subjects": [
+     "Petronet LNG",
+     "QatarEnergy",
+     "Ras Laffan"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Ras Laffan LNG terminal",
+     "LNG carrier loading",
+     "Q-Max LNG carrier"
+    ]
+   },
+   "photo_credit": "Drajay1976 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    3
+   ],
+   "headline": "Hapag-Lloyd sweetens ZIM takeover with [German state backing]",
+   "summary": "Hapag-Lloyd has revised its $4.2 billion takeover offer for Israeli carrier ZIM with backing from the German government. Germany and Hamburg offered a state guarantee supporting commercial commitments for the new spin-off carrier. The reworked proposal expands the new fleet to 25 vessels, raises equity to $1 billion, and boosts carrying capacity.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Hapag-Lloyd",
+     "ZIM",
+     "Hamburg",
+     "Haifa"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Hapag-Lloyd container ship",
+     "ZIM container ship",
+     "Container ship port Hamburg"
+    ]
+   },
+   "photo_credit": "Representative · Niels Johannes / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/sea-baltica-imo-9136228-kiel-canal-2005-jpg-6b7da1.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    81
+   ],
+   "headline": "Grimaldi orders [five car carriers] in $1.2bn spree",
+   "summary": "Italy's Grimaldi Group has committed another $600 million for five 9,800 ceu pure car and truck carriers. The vessels will be built at China Merchants Jinling Shipyard in Weihai. This latest contract takes the Naples-based shipowner's car carrier newbuilding investments to more than $1.2 billion in little over a week.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Grimaldi Group",
+     "China Merchants Jinling Shipyard",
+     "Weihai"
+    ],
+    "ship_type": "car carrier",
+    "queries": [
+     "Grimaldi car carrier",
+     "Pure car and truck carrier PCTC",
+     "Car carrier ship at sea"
+    ]
+   },
+   "photo_credit": "Representative · Farid mernissi / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/car-carrier/car-carrier-glovis-safety-en-mer-jpg-581d52.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-14T19:28:48.691744+05:30",
+ "preview_unix": 1797257396,
+ "posted": null
+}
