@@ -1,0 +1,217 @@
+{
+ "day": "2026-12-15",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (15 Dec 2026) 🚢\n\n1. Oil hovers near four-month lows as glut looms\n2. Two Indian sailors missing after missile strikes dhow\n3. Nakilat LNG carrier damaged in Strait of Hormuz strike\n4. Giant container ship refloated after grounding in Netherlands\n5. Russian nuclear icebreaker escorts cargo ships trapped in ice\n6. UN launches new group to protect seafarers in war\n7. Maritime cyberattacks surge as tankers targeted by hackers\n8. US bars Chinese-built tankers from sealift security fleet\n9. Britoil to acquire Seacor Marine in $502 million takeover\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #containership #offshore #marineengineering #oilprice #maritimesafety #StraitOfHormuz #shipspotting #navalarchitecture #portoperations",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    33
+   ],
+   "headline": "Oil hovers near four-month lows [as glut looms]",
+   "summary": "Brent crude fell 1.6 percent to 83.40 dollars per barrel while WTI dropped 1.1 percent on Tuesday. Crude prices held near four-month lows as persistent fears of a global supply surplus outweighed rising tensions in the Middle East. Continued attacks on energy infrastructure and oil tankers failed to lift market sentiment.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "VLCC tanker",
+     "oil tanker aerial"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-njord-df-at-bp-oil-refinery-156853.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    2,
+    77,
+    100
+   ],
+   "headline": "Two Indian sailors missing after [missile strikes dhow]",
+   "summary": "Two Indian crew members are missing and three others were injured after the livestock carrier MSV Emirates 5 was struck near Khasab, Oman. The vessel caught fire and was destroyed during the missile attack. Six crew members were rescued safely, and the three injured sailors are receiving medical treatment in Oman.",
+   "sources": "Marine Insight, The Maritime Executive, Seatrade Maritime",
+   "photo": {
+    "exact_subjects": [
+     "MSV Emirates 5",
+     "Khasab"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "traditional dhow cargo vessel",
+     "cargo dhow",
+     "dhow at sea"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    62,
+    63
+   ],
+   "headline": "Nakilat LNG carrier damaged in [Strait of Hormuz strike]",
+   "summary": "Qatari shipping company Nakilat confirmed its jointly owned Q-Flex LNG carrier Al Kharsaah was struck by an unidentified object while transiting the Strait of Hormuz. The 217,000-cubic-metre vessel sustained damage, but none of the crew members were injured. Environmental teams are currently assessing the ship for potential pollution or environmental damage.",
+   "sources": "LNG Prime, Seatrade Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Al Kharsaah",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Q-Flex LNG carrier",
+     "Nakilat LNG carrier",
+     "LNG carrier at sea"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-02-lng-tanker-gulf-energy-imo-7390-c775c9.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    6
+   ],
+   "headline": "Giant container ship refloated after [grounding in Netherlands]",
+   "summary": "The 13,100 TEU container ship Ambition was refloated in the Western Scheldt waterway outside Antwerp after running aground on a mudflat. A major salvage operation involving 17 vessels freed the 366-metre vessel during high tide roughly 12 hours later. The Liberian-flagged ship was fully loaded, and shipping traffic was able to continue past the site.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Ambition",
+     "Western Scheldt"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "ultra large container ship",
+     "container ship aground",
+     "container ship tugs"
+    ]
+   },
+   "photo_credit": "Representative · Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/port-terminal/vancouver-bc-canada-vancouver-centerm-termina-8033fb.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    4
+   ],
+   "headline": "Russian nuclear icebreaker escorts [cargo ships trapped in ice]",
+   "summary": "Nuclear icebreaker Sibir sailed from Pevek to reach four cargo ships trapped in East Siberian Sea ice at 73.5 degrees north. The vessels Mys Dezhnev, Georgy Sedov, Arctica-2, and Taymyr had been drifting since December 1. The icebreaker will escort a six-ship convoy westward to the Kara Sea in the final westbound transit this year.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Sibir",
+     "Mys Dezhnev",
+     "Georgy Sedov",
+     "Pevek"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "nuclear icebreaker Sibir",
+     "Russian nuclear icebreaker",
+     "icebreaker escort convoy"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    17,
+    97
+   ],
+   "headline": "UN launches new group to [protect seafarers in war]",
+   "summary": "The IMO, ILO, and UN Human Rights Office have jointly established the UN Seafarers Coordination Group to protect maritime crews caught in armed conflicts. The initiative coordinates governments and humanitarian groups when seafarers face attacks, detention, or abandonment. The platform aims to ensure rapid joint action to safeguard mariners stranded or injured amid escalating geopolitical tensions.",
+   "sources": "Marine Insight, gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "International Maritime Organization"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "International Maritime Organization headquarters",
+     "merchant navy seafarers deck",
+     "ship crew bridge"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    19
+   ],
+   "headline": "Maritime cyberattacks surge as [tankers targeted by hackers]",
+   "summary": "Maritime cybersecurity threats are escalating rapidly, with US ports and commercial vessels facing thousands of digital probes daily. The US Coast Guard reported a 17 percent increase in maritime cyber incidents and boarded compromised tankers. US officials are also investigating whether Iran targeted up to 50 energy tankers carrying oil, chemicals, and gas.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Port of Corpus Christi"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "ship bridge navigation electronic",
+     "tanker bridge consoles",
+     "container terminal crane control"
+    ]
+   },
+   "photo_credit": "Jay Phagan from Taft, Texas / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    12,
+    82,
+    93
+   ],
+   "headline": "US bars Chinese-built tankers from [sealift security fleet]",
+   "summary": "The US Maritime Administration has barred Chinese-built product tankers from enrolling in its Tanker Security Program and Voluntary Tanker Agreements. The policy took effect on December 14 and blocks vessels constructed in countries under US arms embargoes. MARAD stated that American flags and US crews do not eliminate security risks tied to rival shipyards.",
+   "sources": "Marine Insight, The Maritime Executive, gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Maritime Administration"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at sea",
+     "tanker ship US flag",
+     "oil product tanker"
+    ]
+   },
+   "photo_credit": "Representative · Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/tanker-sten-suomi-at-a-fuel-depot-in-stockhol-f2f40d.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    41,
+    75,
+    79
+   ],
+   "headline": "Britoil to acquire Seacor Marine in [$502 million takeover]",
+   "summary": "Singapore-based Britoil Offshore Services has agreed to acquire American offshore support vessel operator Seacor Marine in an all-cash transaction valued at 502 million dollars. The deal brings 38 vessels into Britoil's fleet and significantly expands its operations across South America and West Africa. The transaction will take the publicly listed American company private.",
+   "sources": "Baird Maritime, The Maritime Executive, gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Seacor Marine",
+     "Britoil Offshore Services"
+    ],
+    "ship_type": "offshore vessel",
+    "queries": [
+     "platform supply vessel offshore",
+     "anchor handling tug supply vessel",
+     "offshore support vessel at sea"
+    ]
+   },
+   "photo_credit": "Representative · GuavaTrain / Wikimedia Commons (CC0)",
+   "library_file": "photos/offshore/osv-avery-island-jpg-38ef3e.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-15T19:16:58.458031+05:30",
+ "preview_unix": 1797342798,
+ "posted": null
+}
