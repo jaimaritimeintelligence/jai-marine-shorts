@@ -1,0 +1,223 @@
+{
+ "day": "2026-12-16",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (16 Dec 2026) 🚢\n\n1. Brent rises to $83 on surprise inventory draw\n2. Qatari LNG carrier Al Kharsaah hit in Hormuz\n3. Three crew missing after Basrah tanker attack\n4. Burning tanker crew robbed at sea after surviving\n5. Filipino seafarers retain Hormuz refusal rights for 2027\n6. Bulker crew takes refuge in citadel during attack\n7. US Army begins autonomous cargo ship supply mission\n8. NAT sells Suezmax Nordic Vega for over $100M\n9. TotalEnergies and Sembcorp form Singapore LNG venture\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #tanker #LNG #marineengineering #crudeoil #StraitOfHormuz #offshore #naval #portnews #maritimenews #nautical #shipowner",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    36,
+    37
+   ],
+   "headline": "Brent rises to $83 on [surprise inventory draw]",
+   "summary": "Brent crude futures rose 0.6% to $83.63 per barrel in Asian trading Wednesday, steadying near four-month lows. Prices were supported after the American Petroleum Institute reported a surprise 1.432-million-barrel drop in US crude inventories. The draw defied expectations of a 500,000-barrel build, temporarily easing market concerns over a looming 2027 global oil supply surplus.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Ras Tanura terminal",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "VLCC oil tanker",
+     "tanker oil terminal"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC0)",
+   "library_file": "photos/vlcc/crude-oil-tanker-in-port-arthur-texas-jpg-16d80e.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    15,
+    127
+   ],
+   "headline": "Qatari LNG carrier Al Kharsaah [hit in Hormuz]",
+   "summary": "Qatar’s LNG carrier Al Kharsaah sustained damage after being struck by an unidentified object in the Strait of Hormuz. The incident comes amid escalating tensions and repeated strikes on commercial shipping across the Persian Gulf waterway. Vessel traffic through the narrow chokepoint has slowed dramatically as shipowners evaluate heightened security risks.",
+   "sources": "Marine Insight, NewsCord",
+   "photo": {
+    "exact_subjects": [
+     "Al Kharsaah",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Al Kharsaah LNG carrier",
+     "Q-Flex LNG carrier",
+     "LNG carrier Strait of Hormuz",
+     "LNG tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · 青空白帆 / Wikimedia Commons (CC BY 2.1 jp)",
+   "library_file": "photos/lng-carrier/shahamah-lng-carrier-jpg-1941f2.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    48,
+    79
+   ],
+   "headline": "Three crew missing after [Basrah tanker attack]",
+   "summary": "Three seafarers are missing following a fresh drone strike on a commercial tanker near the Iraqi port of Basrah. The strike occurred inside the Arabian Gulf, marking a wider geographical spread of attacks targeting shipping. Regional maritime security monitors have warned merchant vessels to exercise maximum caution and report all suspicious activity.",
+   "sources": "Seatrade Maritime, TradeWinds News",
+   "photo": {
+    "exact_subjects": [
+     "Basrah Oil Terminal",
+     "Persian Gulf"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "VLCC tanker Persian Gulf",
+     "crude oil tanker Arabian Gulf",
+     "crude oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Joost J. Bakker IJmuiden / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/vlcc/kmarin-restraint-imo-9683075-ijmuiden-2022-a-jpg-47ef4a.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    74
+   ],
+   "headline": "Burning tanker crew [robbed at sea] after surviving",
+   "summary": "Seafarers who escaped the burning LPG carrier Tara Gas in the Strait of Hormuz were subsequently robbed of their belongings at sea. The vessel was attacked twice last month, forcing the crew to abandon ship. Survivors revealed that their personal items, cash, and identity papers were stolen before they could reach safety.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Tara Gas",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "LPG carrier",
+    "queries": [
+     "LPG carrier at sea",
+     "gas carrier ship",
+     "lifeboat evacuation tanker"
+    ]
+   },
+   "photo_credit": "Representative · Ilkka Simomaa / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/lpg-carrier/lpg-tanker-run-far-in-waters-off-peng-chau-ho-febfcb.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    92
+   ],
+   "headline": "Filipino seafarers retain [Hormuz refusal rights] for 2027",
+   "summary": "Filipino seafarers will continue to hold the legal right to refuse sailing through the Strait of Hormuz into 2027. The protection ensures crew members can decline transit through the high-risk conflict zone without fear of contractual penalties. The decision follows persistent drone and missile attacks on commercial vessels across Middle Eastern waters.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Filipino seafarer bridge",
+     "ship crew merchant navy",
+     "seafarers on ship bridge"
+    ]
+   },
+   "photo_credit": "Representative · kaʁstn Disk/Cat / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "library_file": "photos/general-cargo/cargo-e-ship-1-emder-hafen-cn-01-jpg-dac333.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    102
+   ],
+   "headline": "Bulker crew takes refuge in [citadel during attack]",
+   "summary": "The crew of a bulk carrier retreated into their onboard citadel after coming under a pirate attack in the Gulf of Aden. The mariners secured themselves inside the fortified safe room while contacting regional security coordinators. Locking down inside the citadel remains the standard defensive measure to prevent armed assailants from seizing control.",
+   "sources": "TradeWinds News",
+   "photo": {
+    "exact_subjects": [
+     "Gulf of Aden"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "bulk carrier at sea",
+     "bulk carrier Gulf of Aden",
+     "cargo ship bridge"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/bulk-carrier/view-from-the-bridge-of-a-dry-bulk-carrier-ve-52ef94.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    6,
+    16,
+    87
+   ],
+   "headline": "US Army begins [autonomous cargo ship] supply mission",
+   "summary": "The US Army has started a 90-day operational cargo trial deploying Saronic’s autonomous vessel Marauder from Charleston, South Carolina. The unmanned ship will complete six voyages delivering rations, construction materials, and parts to Caribbean ports including Panama and Guantanamo Bay. Four personnel remain on board while shore-based operators monitor and steer remotely.",
+   "sources": "Baird Maritime, Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Port of Charleston",
+     "Saronic Marauder"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "autonomous cargo ship",
+     "unmanned surface vessel USV",
+     "Port of Charleston cargo ship"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    44,
+    45,
+    55,
+    60
+   ],
+   "headline": "NAT sells Suezmax Nordic Vega [for over $100M]",
+   "summary": "Nordic American Tankers has sold and delivered its 2010-built suezmax tanker Nordic Vega for more than $100 million net. The New York-listed shipowner confirmed the transaction as secondhand tanker valuations remain elevated. NAT stated that the substantial net proceeds from the deal will be used to reinforce its balance sheet.",
+   "sources": "Quantisnow, StockTitan",
+   "photo": {
+    "exact_subjects": [
+     "Nordic Vega"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Nordic American Tankers",
+     "Suezmax crude tanker",
+     "crude oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sti-guard-at-bp-oil-refinery-cb4bf5.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    5,
+    85
+   ],
+   "headline": "TotalEnergies and Sembcorp form [Singapore LNG venture]",
+   "summary": "TotalEnergies and Singapore’s Sembcorp Fuels have established a 50:50 joint venture to supply liquefied natural gas marine fuel in Singapore. The partnership will deploy an 18,600-cubic-metre LNG bunkering vessel starting in January 2027. The venture builds on Singapore’s expanding alternative marine fuel demand, which saw LNG bunker sales rise 24% year-on-year in 2026.",
+   "sources": "Splash247, LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "Singapore LNG Terminal",
+     "Port of Singapore"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG bunkering vessel",
+     "Singapore bunker tanker",
+     "LNG bunker barge"
+    ]
+   },
+   "photo_credit": "Representative · CBP Photography / Wikimedia Commons (Public domain)",
+   "library_file": "photos/lng-carrier/catalunya-spirit-imo-9236420-puerto-rico-2019-crop-3a6485.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-16T18:28:54.537626+05:30",
+ "preview_unix": 1797426313,
+ "posted": null
+}
