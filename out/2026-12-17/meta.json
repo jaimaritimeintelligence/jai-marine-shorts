@@ -1,0 +1,218 @@
+{
+ "day": "2026-12-17",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (17 Dec 2026) 🚢\n\n1. Oil prices climb as tanker strikes escalate\n2. Tanker sinks off Djibouti leaving four seafarers missing\n3. Drones strike Basra tankers as crews evacuate safely\n4. Indian Navy and EU sign anti-piracy agreement\n5. Uncrewed surface vessel conquers rough Atlantic trials\n6. Ammonia dual-fuel carrier completes commercial Pacific crossing\n7. NextDecade and TotalEnergies advance global LNG projects\n8. First wind-assisted methanol ore carrier delivered in China\n9. Wallenius Wilhelmsen seals $300m car carrier deal\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #oilprice #naval #propulsion #shipbuilding #offshore #carcarrier #maritimesafety #instashipping #bulkcarrier #marineengineering",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    43
+   ],
+   "headline": "Oil prices climb as [tanker strikes] escalate",
+   "summary": "Brent crude futures rose 2.2 percent to reach $88.11 per barrel during Asian trading on Thursday. Prices extended sharp gains due to escalating Iranian attacks against commercial shipping in the Middle East. Growing concerns over potential supply disruptions drove the market higher. An unexpected draw in United States crude inventories provided further support for oil prices.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "VLCC loading oil terminal",
+     "oil tanker navigating"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-golden-shiner-at-bp-oil-refi-9f78c1.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    14,
+    92
+   ],
+   "headline": "Tanker sinks off Djibouti leaving [four seafarers missing]",
+   "summary": "The Dominica-flagged tanker Lilac sank in the Gulf of Aden after an unknown projectile struck the vessel off Djibouti. A passing sailing yacht rescued 19 of the 23 crew members after its master witnessed the attack. Four seafarers remain missing following the strike near the Bab al-Mandeb Strait. The 2009-built vessel was operated by Dubai-based Red Sea Marine Services.",
+   "sources": "Marine Insight, Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Lilac",
+     "Gulf of Aden",
+     "Djibouti"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "chemical tanker at sea",
+     "small product tanker",
+     "oil tanker Gulf of Aden"
+    ]
+   },
+   "photo_credit": "Representative · Niels Johannes / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/anikitos-imo-9953444-rotterdam-2023-jpg-00c7a5.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    4
+   ],
+   "headline": "Drones strike Basra tankers as [crews evacuate safely]",
+   "summary": "Unidentified drones struck two oil tankers west of Iraq's Basra port, causing one vessel to catch fire at the stern. Iraqi port and security officials confirmed that crews from both ships were evacuated safely without casualties. The tankers were loading crude in a ship-to-ship transfer area when targeted. Baghdad described the attacks as an effort to disrupt national oil exports.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Basra Port",
+     "Basra oil terminal"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Basra oil terminal",
+     "tanker ship to ship transfer",
+     "crude oil tanker loading"
+    ]
+   },
+   "photo_credit": "Representative · Niels Johannes / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/alpine-melina-imo-9387944-north-sea-2016-jpg-d708d7.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    5
+   ],
+   "headline": "Indian Navy and EU sign [anti-piracy agreement]",
+   "summary": "The Indian Navy and the European Union’s Operation Atalanta have signed a Common Operational Framework Document to strengthen maritime security. The pact establishes standard operating procedures allowing warships and patrol aircraft to coordinate directly at sea. It aims to deter piracy, exchange intelligence, and disrupt illicit maritime activities. India's Information Fusion Centre will support shared surveillance across the region.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Operation Atalanta",
+     "Indian Navy"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "Indian Navy frigate",
+     "EU NAVFOR Atalanta warship",
+     "naval patrol vessel Indian Ocean"
+    ]
+   },
+   "photo_credit": "Representative · 海上自衛隊 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/navy-escort/jmsdf-destroyer-js-shiranui-in-ocean-jpg-de4236.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    6
+   ],
+   "headline": "Uncrewed surface vessel conquers [rough Atlantic trials]",
+   "summary": "The 14.2-metre PIONEER uncrewed surface vessel has completed winter Atlantic sea trials off south-west England in 7.4-metre waves. Built by ACUA Ocean, the twin-hull craft carried 6.5 tonnes of cargo during the multi-day tests. In sea state five trials alongside a crewed monohull, the uncrewed vessel demonstrated significantly lower rolling motion. It maintained a usable surveillance picture for 92 percent of the evaluation period.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "PIONEER",
+     "ACUA Ocean"
+    ],
+    "ship_type": "offshore vessel",
+    "queries": [
+     "uncrewed surface vessel",
+     "SWATH vessel at sea",
+     "autonomous surface vehicle"
+    ]
+   },
+   "photo_credit": "Representative · JoachimKohler-HB / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/offshore/supply-vessel-island-chieftain-in-sandnessj-e-9c15af.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    30
+   ],
+   "headline": "Ammonia dual-fuel carrier completes [commercial Pacific crossing]",
+   "summary": "Eastern Pacific Shipping’s 93,000-cubic-metre gas carrier Terra Clove has completed a commercial Pacific crossing operating on ammonia. The vessel is fitted with an Everllence B&W ME-LGIA dual-fuel engine that operated on ammonia throughout the voyage. The project validates ammonia propulsion under real-world seagoing conditions following successful gas trials. Industry partners worked alongside the shipowner to provide specialised crew training for safe ammonia handling.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Terra Clove",
+     "Eastern Pacific Shipping"
+    ],
+    "ship_type": "LPG carrier",
+    "queries": [
+     "VLGC gas carrier at sea",
+     "LPG carrier underway",
+     "very large gas carrier"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lpg-carrier/lpg-tanker-quebec-moving-towards-the-kwinana-1bda0f.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    15
+   ],
+   "headline": "NextDecade and TotalEnergies advance [global LNG projects]",
+   "summary": "US developer NextDecade has requested Department of Energy approval to receive cooldown cargoes and re-export LNG at its Rio Grande terminal in Texas. The terminal is preparing for commissioning and seeking clearance for two additional trains. Separately, TotalEnergies and Sembcorp Fuels agreed to form a joint venture for LNG bunkering in Singapore. TotalEnergies also delivered an LNG cargo to Vietnam's Cai Mep import terminal.",
+   "sources": "LNG Prime",
+   "photo": {
+    "exact_subjects": [
+     "Rio Grande LNG",
+     "Port of Brownsville",
+     "Cai Mep LNG"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG bunkering vessel",
+     "LNG tanker terminal"
+    ]
+   },
+   "photo_credit": "Representative · JoachimKohlerBremen / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/lng-tanker-arctic-princess-vor-hammerfest-n-juni-2-09b7b0.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    10,
+    90
+   ],
+   "headline": "First wind-assisted methanol ore carrier [delivered in China]",
+   "summary": "Qingdao Beihai Shipbuilding has delivered the 325,000 dwt ore carrier Shandong Zhihai to Shandong Shipping Corporation in Qingdao, China. Handed over three months ahead of contract schedule, it is the world's first vessel pairing rotor sails with a methanol dual-fuel engine. The GuaibaMax bulk carrier features five tiltable rotor sails to reduce fuel consumption. It will transport iron ore for miner Vale between Brazil and China.",
+   "sources": "Marine Insight, Seatrade Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Shandong Zhihai",
+     "Qingdao Beihai Shipbuilding"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "VLOC ore carrier",
+     "bulk carrier rotor sails",
+     "Valemax ore carrier at sea"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/bulk-carrier-darya-ganga-at-alcoa-jetty-novem-55ab58.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    16
+   ],
+   "headline": "Wallenius Wilhelmsen seals $300m [car carrier deal]",
+   "summary": "Eastern Pacific Shipping has been linked as the counterparty in Wallenius Wilhelmsen's $300 million fleet expansion involving six car carrier newbuildings. The Norwegian operator acquired three 7,050 CEU resale vessels scheduled for delivery in 2030. Wallenius Wilhelmsen also agreed to charter three sisterships for 10 years starting in 2029 with purchase options. The dual-fuel vessels are currently under construction at China Merchants' Weihai shipyard.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Wallenius Wilhelmsen",
+     "Eastern Pacific Shipping"
+    ],
+    "ship_type": "car carrier",
+    "queries": [
+     "Wallenius Wilhelmsen car carrier",
+     "PCTC pure car truck carrier",
+     "car carrier vessel at sea"
+    ]
+   },
+   "photo_credit": "Representative · Garitzko / Wikimedia Commons (Public domain)",
+   "library_file": "photos/car-carrier/car-carrier-topeka-jpg-000459.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-17T18:26:43.952465+05:30",
+ "preview_unix": 1797512696,
+ "posted": null
+}
