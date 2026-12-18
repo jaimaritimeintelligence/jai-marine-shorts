@@ -1,0 +1,219 @@
+{
+ "day": "2026-12-18",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (18 Dec 2026) 🚢\n\n1. Brent crude nears $89 with 5% weekly gain\n2. Tankers hit in Hormuz surge; Indian crew safe\n3. EU naval forces board suspect stateless tanker in Aden\n4. Hydrofoil grounds off Italy leaving four crew injured\n5. Bulk carrier V Uno runs aground in California\n6. South Korea introduces first marine cyber insurance\n7. Europe bans Russian LNG as winter crunch looms\n8. Hanwha Ocean returns to gas carrier market\n9. Wan Hai orders six containerships in $285m deal\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #shipbuilding #naval #crudeoil #shippingindustry #maritimenews #freight #containership #seamanlife #marineengineering",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    73,
+    115
+   ],
+   "headline": "Brent crude nears $89 with [5% weekly gain]",
+   "summary": "February Brent crude futures fell 0.6% to $89.16 a barrel in Asian trading but remained on track for a weekly gain above 5%. Fresh Iranian attacks on commercial tankers across the Persian Gulf reignited global supply disruption fears. Prices held firm despite resilient regional export volumes, with traders watching rising risks to Gulf transit corridors.",
+   "sources": "Hellenic Shipping News, OilPrice.com",
+   "photo": {
+    "exact_subjects": [
+     "Persian Gulf"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker aerial",
+     "tanker terminal loading"
+    ]
+   },
+   "photo_credit": "Representative · Michael Martin from Cypress, Texas / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/crude-tanker/nordic-fighter-flickr-pinemikey-jpg-d1c4a2.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    2,
+    100
+   ],
+   "headline": "Tankers hit in Hormuz surge; [Indian crew safe]",
+   "summary": "Iranian forces have intensified attacks in the Persian Gulf, striking at least 15 merchant vessels between December 12 and 18. Among the targets was the Singapore-flagged tanker Navig8 Prestige JKB, which suffered a projectile hit in the Strait of Hormuz. India’s shipping minister confirmed that all 15 Indian seafarers and the remaining crew members escaped safely without injuries.",
+   "sources": "gCaptain, Republic World",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Navig8 Prestige JKB"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "product tanker underway",
+     "chemical tanker at sea",
+     "tanker Strait of Hormuz"
+    ]
+   },
+   "photo_credit": "Representative · Alfvanbeem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/almi-atlas-crude-oil-tanker-imo-9816323-port-of-ro-c2b326.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    16
+   ],
+   "headline": "EU naval forces board suspect [stateless tanker] in Aden",
+   "summary": "The EU naval mission EUNAVFOR Atalanta boarded the product tanker MD Miranda in the Gulf of Aden for flag verification under UNCLOS. The Spanish frigate ESPS Santa Maria intercepted the 46,408-dwt vessel, which has been under EU and UK sanctions since May 2025. Inspectors suspected the ship was sailing without a legitimate nationality after falsely flying flags of Togo and Gambia.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "ESPS Santa Maria",
+     "MD Miranda",
+     "Gulf of Aden"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "ESPS Santa Maria frigate",
+     "EUNAVFOR Atalanta boarding",
+     "naval boarding operation"
+    ]
+   },
+   "photo_credit": "Representative · 海上自衛隊 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/navy-escort/jmsdf-destroyer-js-matsuyuki-dd-130-jpg-b954fb.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    36
+   ],
+   "headline": "Hydrofoil grounds off Italy leaving [four crew injured]",
+   "summary": "The Italian hydrofoil Rigel ran aground on a charted rock roughly 200 metres outside Ponza port. All seven crew members were evacuated with help from local fishermen, though four sustained injuries. Two crewmen were airlifted to a hospital in Latina. The vessel listed overnight and settled onto the seabed with only its bow above water.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Ponza Port",
+     "Rigel hydrofoil"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "hydrofoil vessel Italy",
+     "hydrofoil ship",
+     "Ponza harbour"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    44
+   ],
+   "headline": "Bulk carrier V Uno [runs aground] in California",
+   "summary": "The bulk carrier V Uno ran aground on the Sacramento River near California's Rio Vista Bridge after suffering a propulsion failure. Officials reported that the cargo ship struck a navigational aid in low visibility before settling onto soft mud. No injuries or pollution were reported, and two tugboats towed the undamaged vessel back toward San Francisco Bay.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Sacramento River",
+     "Rio Vista Bridge",
+     "V Uno"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "bulk carrier on river",
+     "bulk carrier Sacramento",
+     "bulk carrier underway"
+    ]
+   },
+   "photo_credit": "Representative · Ian Kirk from Broadstone, Dorset, UK / Wikimedia Commons (CC BY 2.0)",
+   "library_file": "photos/bulk-carrier/sea-melody-bulk-carrier-at-poole-quay-9757815381-j-988e8d.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    43,
+    76
+   ],
+   "headline": "South Korea introduces first [marine cyber insurance]",
+   "summary": "Hyundai Marine & Fire Insurance has launched South Korea’s first cyber insurance package designed specifically for commercial ships. Developed alongside the Korean Register and specialist insurer Beazley, the policy covers physical hull damage caused by cyberattacks, alongside ransomware costs and IT restoration. The cover also reimburses shipowners for legal fees and third-party liabilities if seafarer personal data is compromised.",
+   "sources": "Marine Insight, safety4sea",
+   "photo": {
+    "exact_subjects": [
+     "Hyundai Marine & Fire Insurance",
+     "Korean Register"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "ship bridge navigation electronic",
+     "ship computer room",
+     "marine electronic navigation"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    22
+   ],
+   "headline": "Europe bans Russian LNG as [winter crunch looms]",
+   "summary": "The European Union is set to impose a complete ban on all Russian liquefied natural gas imports starting January 1. The measure halts supplies that currently fulfill seven percent of European gas demand, including existing long-term contracts. Industry experts warn the cutoff arrives as winter depletes storage reserves and escalating Middle East conflict threatens tanker transit through the Persian Gulf.",
+   "sources": "gCaptain, Bloomberg",
+   "photo": {
+    "exact_subjects": [
+     "Russian LNG",
+     "Persian Gulf"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier ice",
+     "LNG carrier at sea",
+     "liquefied natural gas tanker"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-01-lng-tanker-gulf-energy-imo-7390143-j-3d5bc2.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    58
+   ],
+   "headline": "Hanwha Ocean returns to [gas carrier market]",
+   "summary": "South Korean shipbuilder Hanwha Ocean has secured an order to build two 45,000-cubic-meter medium gas carriers for an unnamed Asian shipowner. The contract marks the company’s return to the midsize gas segment after an absence of 22 years. The two vessels will be constructed at Hanwha Ocean’s shipyard on Geoje Island.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Hanwha Ocean",
+     "Geoje Island shipyard"
+    ],
+    "ship_type": "LPG carrier",
+    "queries": [
+     "Hanwha Ocean shipyard",
+     "gas carrier ship",
+     "shipyard Geoje Island"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lpg-carrier/lpg-tanker-quebec-leaving-bp-oil-refinery-jet-538ccf.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    109
+   ],
+   "headline": "Wan Hai orders six containerships in [$285m deal]",
+   "summary": "Taiwanese ocean carrier Wan Hai Lines has placed an order for six feeder containerships at China’s CSSC Huangpu Wenchong Shipbuilding. The transaction is valued at up to $285 million and was executed through Wan Hai’s Singapore subsidiary. Each vessel will have a carrying capacity of 2,500 TEU, expanding the liner operator’s regional fleet.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Wan Hai Lines",
+     "Huangpu Wenchong Shipbuilding"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Wan Hai container ship",
+     "feeder containership",
+     "Huangpu Wenchong shipyard"
+    ]
+   },
+   "photo_credit": "Representative · Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/msc-harmony-iii-container-ship-2006-in-port-koper-307574.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-18T23:11:14.758504+05:30",
+ "preview_unix": 1797615982,
+ "posted": null
+}
