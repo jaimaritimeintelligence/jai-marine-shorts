@@ -1,0 +1,218 @@
+{
+ "day": "2026-12-19",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (19 Dec 2026) 🚢\n\n1. Brent crude tops $95 on escalating Hormuz attacks\n2. Black Sea drone hits tanker; captain missing off Romania\n3. Tanker crew rescued from liferaft after Indian Ocean fire\n4. Struck tanker drifts off Djibouti as firefight continues\n5. Ferry master and crew suspended after Philippine grounding\n6. Greek tanker operator fined $2 million over waste discharges\n7. Indian crew safe after LNG tanker attacked in Hormuz\n8. Port of Los Angeles crosses 10 million TEUs milestone\n9. US sanctions tanker shipbrokers over Hormuz blockade charters\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #marineengineer #crudeoil #shippingnews #maritimesafety #oilprice #containership #StraitOfHormuz #BlackSea #seafarerlife #instashipping #navalarchitecture #portofla",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    46,
+    67,
+    125
+   ],
+   "headline": "Brent crude tops $95 on [escalating Hormuz attacks]",
+   "summary": "Brent crude oil rose above $95 per barrel, posting a 5 percent weekly gain. Oil prices climbed as tensions escalated following repeated attacks on merchant tankers in the Strait of Hormuz. The ongoing maritime disruption has added a substantial risk premium across global energy markets.",
+   "sources": "The National, Reuters, Kotak Neo",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker underway",
+     "VLCC tanker at sea",
+     "oil tanker aerial view"
+    ]
+   },
+   "photo_credit": "Representative · Alf van Beem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/bering-sea-imo-9085429-docked-at-port-of-antwerp-b-fd6b22.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    1,
+    20,
+    48
+   ],
+   "headline": "Black Sea drone hits tanker; [captain missing] off Romania",
+   "summary": "Three merchant ships were struck by drones in the Black Sea near Romania's Sulina Canal. The Panama-flagged tanker Oris Sofi caught fire in its accommodation area while carrying no cargo. Its Turkish captain went missing after the strike, while 13 crew members, including two Indians, were safely evacuated to shore.",
+   "sources": "Marine Insight, ABP Live English",
+   "photo": {
+    "exact_subjects": [
+     "Oris Sofi",
+     "Sulina Canal"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at sea",
+     "chemical tanker underway",
+     "oil tanker fire at sea"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/2022-09-04-02-acadian-imo-9298715-tanker-st-john-s-6aa416.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    44
+   ],
+   "headline": "Tanker crew [rescued from liferaft] after Indian Ocean fire",
+   "summary": "All 23 crew members abandoned the South Korea-flagged tanker Raon Teresa after a fire erupted in its main engine room. The vessel was sailing in international waters about 592 nautical miles east of Sri Lanka. Passing cargo vessel Century Zhengzhou rescued the entire crew from a life raft after coordination by Colombo MRCC.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Raon Teresa",
+     "Century Zhengzhou"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "chemical tanker at sea",
+     "merchant ship rescue life raft",
+     "tanker underway"
+    ]
+   },
+   "photo_credit": "Representative · W. Bulach / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/00-0558-oil-tankers-jpg-a88da7.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    73,
+    82
+   ],
+   "headline": "Struck tanker [drifts off Djibouti] as firefight continues",
+   "summary": "The 4,980-dwt product tanker Lilac is drifting off Djibouti following an attack by an unidentified projectile. Nineteen crew members were rescued and brought ashore, while four to seven personnel remain missing. Djibouti port tugs and French forces are battling the blaze, which remains concentrated in the stern and accommodation spaces.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Lilac",
+     "Djibouti port"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker fire",
+     "tugboat firefighting at sea",
+     "tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/chemical-tanker-ramira-imo-9890599-north-sea-a7230e.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    41
+   ],
+   "headline": "Ferry master and crew [suspended] after Philippine grounding",
+   "summary": "The Philippines Maritime Industry Authority suspended the seafarer credentials of the master, duty deck officer, and ratings of passenger ferry Filipinas Jagna for 30 days. The preventive suspension follows the ship running aground off Leyte with 345 passengers aboard. The order prevents the crew from joining any vessel during the investigation.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Filipinas Jagna",
+     "Leyte"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "passenger ferry Philippines",
+     "RoRo ferry at sea",
+     "ferry aground"
+    ]
+   },
+   "photo_credit": "Kingprince2424 / Wikimedia Commons (CC0)"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    135
+   ],
+   "headline": "Greek tanker operator [fined $2 million] over waste discharges",
+   "summary": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years' probation by a US court. The company pleaded guilty to concealing oily waste discharges from the tanker Symi. The penalty concludes an investigation by the US Department of Justice into environmental violations aboard the vessel.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Symi"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker at sea",
+     "tanker engine room oily water separator",
+     "tanker underway"
+    ]
+   },
+   "photo_credit": "Representative · ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/solomon-sea-oil-tanker-in-the-solent-england-jpg-a2af31.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    26,
+    37,
+    49
+   ],
+   "headline": "Indian crew safe after [LNG tanker attacked] in Hormuz",
+   "summary": "Indian crew members are safe after an LNG tanker was attacked while transiting the Strait of Hormuz. The incident occurred as multiple vessels were targeted in the strategic waterway amid escalating regional tensions. Analysts and reporting outlets confirmed that recent merchant ship attacks in the strait involved airborne drones and missiles.",
+   "sources": "INDIA New England News, NewsCord, The New Indian Express",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG tanker underway",
+     "LNG carrier aerial"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-01-lng-tanker-gulf-energy-imo-7390-cd9423.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    42
+   ],
+   "headline": "Port of Los Angeles crosses [10 million TEUs] milestone",
+   "summary": "The Port of Los Angeles handled 974,089 TEUs in November 2026, marking a 25 percent increase year-on-year. The performance brought total volume to 10.08 million TEUs in just 11 months, the fastest pace in its history. Loaded import containers surged 22 percent as cargo operations capped six consecutive record-breaking months.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Port of Los Angeles",
+     "San Pedro Bay"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Port of Los Angeles container terminal",
+     "container port cranes Los Angeles",
+     "San Pedro Bay container terminal"
+    ]
+   },
+   "photo_credit": "Downtowngal / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    99
+   ],
+   "headline": "US sanctions [tanker shipbrokers] over Hormuz blockade charters",
+   "summary": "The US Office of Foreign Assets Control designated Greece-based Allied Chartering and four of its tanker brokers for facilitating sanctions-busting voyages. Authorities stated the firm arranged charters for listed vessels supporting Iranian military networks attempting to bypass maritime restrictions. The rare enforcement action directly targets chartering intermediaries rather than shipowners alone.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Allied Chartering",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at sea",
+     "medium range tanker",
+     "tanker at anchor"
+    ]
+   },
+   "photo_credit": ""
+  }
+ ],
+ "song": null,
+ "created": "2026-12-19T22:27:57.058220+05:30",
+ "preview_unix": 1797699827,
+ "posted": null
+}
