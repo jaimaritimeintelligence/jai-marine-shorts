@@ -1,0 +1,223 @@
+{
+ "day": "2026-12-22",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (22 Dec 2026) 🚢\n\n1. Crude oil holds steady despite escalating tanker attacks\n2. IMO chief warns as fifteen ships attacked\n3. All twenty-three crew rescued after tanker fire\n4. Drone strikes tanker funnel off Iraqi port\n5. NATO deploys anti-drone shield to protect shipping\n6. India completes first LNG ship-to-ship transfer\n7. Rotterdam completes probe into port cyber attack\n8. MSC Cruises seals billion-euro order for ships\n9. Court upholds seventeen-million penalty against carrier\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #marineengineering #IMO #navalnews #cruiseship #offshoreshipping #shipmanagement #cybersecurity #portofrotterdam #maritimesafety #instashipping #shippingindustry #oceanfreight",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    16
+   ],
+   "headline": "Crude oil [holds steady] despite escalating tanker attacks",
+   "summary": "Global crude oil prices were little changed on Monday as investors balanced expectations of next year's supply surplus against escalating Middle East tanker attacks. Saudi Arabia's crude exports surged 16.5 percent in October to 6.27 million barrels per day. The kingdom's crude production also jumped 26.2 percent to 10.56 million barrels per day, according to JODI data.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Saudi Aramco",
+     "Strait of Hormuz",
+     "Jazan Port"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker Persian Gulf",
+     "VLCC loading terminal",
+     "oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Paul Harrison / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/oil-tanker-sunlight-express-approaching-panam-e68dc6.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    21
+   ],
+   "headline": "IMO chief warns as [fifteen ships attacked]",
+   "summary": "International Maritime Organization Secretary-General Arsenio Dominguez has urged governments to take concrete action after 15 merchant vessels were attacked worldwide last week. The strikes left eight seafarers dead or missing amid escalating incidents in the Middle East and Black Sea. Dominguez emphasized that diplomatic words alone will not protect crews facing armed conflicts.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Arsenio Dominguez",
+     "International Maritime Organization"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "International Maritime Organization headquarters",
+     "Arsenio Dominguez IMO",
+     "commercial ship navigation bridge"
+    ]
+   },
+   "photo_credit": "Representative · Disma Ballabio / Wikimedia Commons (CC BY 3.0)",
+   "library_file": "photos/general-cargo/heavy-lift-ship-lone-imo-9458913-isola-del-gi-481eb1.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    59,
+    112
+   ],
+   "headline": "All twenty-three crew rescued after [tanker fire]",
+   "summary": "All 23 crew members aboard the South Korean-flagged tanker Raon Teresa were successfully rescued after abandoning ship in the Indian Ocean. A severe engine room fire broke out on the oil and chemical carrier, forcing the crew to evacuate. A passing merchant vessel responded to the emergency and safely picked up every sailor.",
+   "sources": "gCaptain, Data Portuaria",
+   "photo": {
+    "exact_subjects": [
+     "Raon Teresa"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "chemical tanker at sea",
+     "tanker rescue operation",
+     "oil chemical tanker"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/oil-products-tanker-absolute-arriving-in-frem-c20f67.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    27,
+    109
+   ],
+   "headline": "Drone strikes tanker funnel [off Iraqi port]",
+   "summary": "An unidentified drone struck the funnel of the Marshall Islands-flagged tanker SHT2 in Iraqi waters off Basra on Sunday. Debris from the strike also fell onto the anchored tanker Ophelia 1. Basra Oil Company temporarily halted crude oil pumping operations as a safety precaution. Authorities confirmed that no crew members suffered injuries during the attack.",
+   "sources": "Hellenic Shipping News, energynews.pro",
+   "photo": {
+    "exact_subjects": [
+     "SHT2",
+     "Ophelia 1",
+     "Basra Oil Terminal"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Basra oil terminal",
+     "crude oil tanker at anchor",
+     "oil tanker Persian Gulf"
+    ]
+   },
+   "photo_credit": "Representative · Paul Harrison / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/oil-tanker-stride-in-colon-panama-2016-0698-j-2ce7fb.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    10,
+    91
+   ],
+   "headline": "NATO deploys anti-drone shield to [protect shipping]",
+   "summary": "NATO allies have deployed drone jamming and interception systems to Romania after Russian drone strikes damaged three merchant ships near the Danube. The strikes hit a tanker, a container ship, and a cargo vessel near the Sulina Channel. Romanian President Nicusor Dan stated the drones were launched from Crimea, while Romania shot down incoming drones.",
+   "sources": "Baird Maritime, Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Sulina Channel",
+     "Danube River",
+     "Black Sea"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Sulina Channel Danube",
+     "Black Sea merchant ship",
+     "cargo ship Danube Romania"
+    ]
+   },
+   "photo_credit": "Representative · Niels Johannes / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/cma-cgm-goya-bilbao-jpg-7fcc8e.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    102
+   ],
+   "headline": "India completes first [LNG ship-to-ship transfer]",
+   "summary": "Deendayal Port Authority has commenced India's first ship-to-ship transfer of liquefied natural gas. The operation was carried out at the port's Offshore Oil Terminal in Vadinar, Gujarat. Port authorities also completed a separate ship-to-ship transfer of ammonia on the very same day, marking a significant operational milestone for Indian gas handling infrastructure.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Deendayal Port",
+     "Vadinar terminal"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier ship to ship transfer",
+     "LNG carrier loading",
+     "LNG tanker terminal"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-02-lng-tanker-gulf-energy-imo-7390143-j-e4d09e.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    29
+   ],
+   "headline": "Rotterdam completes probe into [port cyber attack]",
+   "summary": "The Port of Rotterdam Authority has concluded its investigation into a cyber incident that struck late last month. The breach exposed personal data and internal business information belonging to port employees. Officials confirmed that data belonging to clients, external suppliers, and other commercial contacts remained secure and was not compromised during the attack.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Port of Rotterdam",
+     "Port of Rotterdam Authority"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Port of Rotterdam Authority building",
+     "Port of Rotterdam aerial",
+     "Port of Rotterdam operations"
+    ]
+   },
+   "photo_credit": "Olivier Cleynen / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    7,
+    47
+   ],
+   "headline": "MSC Cruises seals [billion-euro order] for ships",
+   "summary": "MSC Cruises has finalized a shipbuilding and financing agreement valued at over one billion euros with Germany's Meyer Werft. The contract covers four 177,000 gross-ton \"New Frontier\" class cruise ships, accommodating 5,400 passengers and 1,800 crew each. Deliveries from the Papenburg yard will begin in 2030, with discussions continuing regarding MSC taking a potential shipyard stake.",
+   "sources": "The Maritime Executive, gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Meyer Werft",
+     "MSC Cruises",
+     "Papenburg shipyard"
+    ],
+    "ship_type": "cruise ship",
+    "queries": [
+     "Meyer Werft Papenburg",
+     "Meyer Werft shipyard hall",
+     "MSC cruise ship Meyer Werft"
+    ]
+   },
+   "photo_credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    3
+   ],
+   "headline": "Court upholds [seventeen-million penalty] against carrier",
+   "summary": "A U.S. federal appeals court has upheld a 17.56 million dollar award against Maersk subsidiary Hamburg Süd for retaliating against shipper OJ Commerce. The court confirmed the Federal Maritime Commission's legal authority to penalize ocean carriers and award shipper damages. Judges noted internal records showed the carrier intentionally refused container space after the customer threatened legal action.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Hamburg Süd",
+     "Maersk",
+     "Federal Maritime Commission"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Hamburg Sud container ship",
+     "Maersk container ship at sea",
+     "container ship loading California"
+    ]
+   },
+   "photo_credit": "Representative · Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/maersk-hanoi-container-ship-port-koper-sikop-7f80c3.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-22T02:32:05.290051+05:30",
+ "preview_unix": 1797887170,
+ "posted": null
+}
