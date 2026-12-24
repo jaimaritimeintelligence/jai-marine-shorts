@@ -1,0 +1,215 @@
+{
+ "day": "2026-12-25",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (25 Dec 2026) 🚢\n\n1. Brent crude falls 3.5% to $90.65\n2. Two Indian seafarers missing after Oman attack\n3. Indian tanker rescues 13 seafarers in Oman Gulf\n4. Salvors drain diesel cargo from capsized tanker\n5. Bulgaria tenders €1.67M to salvage grounded shadow tanker\n6. Australia ships first LNG cargo from Scarborough field\n7. Brazilian court steps in for 600 seafarers\n8. Türkiye bans cargo ship after three detentions\n9. US plans $45 billion LNG sales to European buyers\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #oilandgas #shippingnews #maritimenews #crudeoil #salvage #bulkcarrier #containership #lifeatsea #seamanlife #offshore #shipowner #portnews",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    58,
+    36,
+    112
+   ],
+   "headline": "Brent crude falls 3.5% [to $90.65]",
+   "summary": "Brent crude oil prices dropped 3.5 percent to around $90.65 per barrel on Thursday. The price decline followed statements from US President Trump ruling out an immediate military strike against Iran. Signals of potential de-escalation helped ease immediate market fears regarding energy transport disruptions through key Middle East shipping routes.",
+   "sources": "FinanceFeeds, Reuters",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker at sea",
+     "supertanker",
+     "oil terminal"
+    ]
+   },
+   "photo_credit": "Representative · Paul Harrison / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/oil-tanker-in-new-york-harbour-jpg-dfc5d9.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    10,
+    38,
+    40
+   ],
+   "headline": "Two Indian seafarers missing [after Oman attack]",
+   "summary": "Two Indian seafarers are missing and three others were injured after the tanker Al Tarf was struck off Sohar, Oman. The 33,500 dwt vessel was carrying 13 Indian crew members when it was hit by an unknown projectile. Omani authorities evacuated eight seafarers, while a nearby tugboat was also damaged in the attack.",
+   "sources": "The Maritime Executive, Reuters",
+   "photo": {
+    "exact_subjects": [
+     "Al Tarf"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at sea",
+     "chemical tanker at sea",
+     "oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/2022-09-04-01-acadian-imo-9298715-tanker-st-john-s-e2653c.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    57
+   ],
+   "headline": "Indian tanker rescues 13 seafarers [in Oman Gulf]",
+   "summary": "The Indian crude oil tanker Desh Mahima rescued 13 seafarers from the disabled bulk carrier Ken G in the Gulf of Oman. The Panama-flagged bulker was disabled by US forces on December 22. Ten remaining crew members stayed aboard to fight an ongoing fire, while the rescued crew were brought to safety.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Desh Mahima",
+     "Ken G"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Desh Mahima tanker",
+     "Shipping Corporation of India tanker",
+     "crude oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Alfvanbeem / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/almi-atlas-crude-oil-tanker-imo-9816323-port-of-ro-c22d6f.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    3,
+    11
+   ],
+   "headline": "Salvors drain diesel cargo [from capsized tanker]",
+   "summary": "Salvage teams in Spain have finished removing 7,000 tonnes of diesel fuel from the capsized tanker Med Emre. The 8,300 dwt vessel had arrived at the Port of Cartagena with a 20-degree list. Crews pumped fuel into another tanker, Lilium Theresa, while filling emptied tanks with seawater to maintain ship stability.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Med Emre",
+     "Lilium Theresa",
+     "Port of Cartagena"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "capsized ship salvage",
+     "tanker salvage operation",
+     "Port of Cartagena"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/unmooring-and-departure-of-the-oil-chemical-t-cc7fd6.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    42
+   ],
+   "headline": "Bulgaria tenders €1.67M to salvage [grounded shadow tanker]",
+   "summary": "Bulgaria has opened a €1.67 million tender to free the grounded shadow fleet tanker Kairos from rocks near Sozopol. The 274-metre vessel ran aground at Cape Kolokita after snapping its anchor chain on November 28. The selected salvage contractor will have one month to tow the vessel to safe anchorage in Burgas Bay.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Kairos",
+     "Cape Kolokita",
+     "Sozopol"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "grounded oil tanker",
+     "tanker on rocks",
+     "ship grounding salvage"
+    ]
+   },
+   "photo_credit": "Representative · CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/vlcc/sandakan-sabah-tanker-glafkos-anchoring-in-sa-adbaec.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    51
+   ],
+   "headline": "Australia ships first LNG cargo [from Scarborough field]",
+   "summary": "Australia’s Scarborough gas project has loaded and shipped its inaugural LNG cargo to Japan aboard the 160,000 cubic metre LNG carrier Kool Glacier. The shipment departed Woodside's Pluto LNG plant in Western Australia for Tokyo Gas. Discovered in 1979, the $12.5 billion gas field has finally begun commercial exports after four decades.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Kool Glacier",
+     "Pluto LNG plant"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Kool Glacier LNG",
+     "LNG carrier Kool Glacier",
+     "LNG carrier at sea",
+     "Woodside LNG plant"
+    ]
+   },
+   "photo_credit": "Representative · kremlin.ru website team / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/lng-tanker-christophe-de-margerie-jpg-8af832.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    70
+   ],
+   "headline": "Brazilian court steps in [for 600 seafarers]",
+   "summary": "A Brazilian court has intervened to protect 600 seafarers who were left abandoned on ships. The judicial action aims to ensure basic rights, living support, and assistance for the stranded crew members. Abandonment remains a growing crisis across global maritime transport as shipowners default on their financial and crew welfare obligations.",
+   "sources": "safety4sea",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "other",
+    "queries": [
+     "seafarers on board ship",
+     "merchant navy crew",
+     "ship crew deck"
+    ]
+   },
+   "photo_credit": "Representative · Spielvogel / Wikimedia Commons (CC0)",
+   "library_file": "photos/general-cargo/forte-heavy-lift-ship-in-nieuwe-waterweg-rott-8a39ac.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    46
+   ],
+   "headline": "Türkiye bans cargo ship [after three detentions]",
+   "summary": "Maritime authorities in Türkiye have banned the general cargo ship Veerseborg from all national ports for 12 months. The ban follows three separate port state control detentions at Erdemir, Iskenderun, and Kocaeli. Inspectors discovered numerous safety deficiencies on board, including deck cracks, damaged fire doors, and malfunctioning machinery alarms.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Veerseborg"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "general cargo ship at sea",
+     "cargo vessel at port",
+     "port state control inspection"
+    ]
+   },
+   "photo_credit": "© Ra Boe / Wikipedia / Wikimedia Commons (CC BY-SA 3.0 de)"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    39,
+    60
+   ],
+   "headline": "US plans $45 billion LNG sales [to European buyers]",
+   "summary": "The United States expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years. The planned export expansion comes as the European Union prepares to enforce a ban on Russian LNG imports. American suppliers aim to replace Russian energy cargoes and fill the resulting European supply deficit.",
+   "sources": "gCaptain, Reuters",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "LNG carrier at sea",
+     "LNG terminal",
+     "liquefied natural gas tanker"
+    ]
+   },
+   "photo_credit": "Representative · CBP Photography / Wikimedia Commons (Public domain)",
+   "library_file": "photos/lng-carrier/caribbean-air-and-marine-branch-monitors-seas-arou-41d630.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-25T00:11:44.957412+05:30",
+ "preview_unix": 1798137999,
+ "posted": null
+}
