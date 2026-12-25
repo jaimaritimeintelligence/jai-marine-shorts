@@ -1,0 +1,231 @@
+{
+ "day": "2026-12-26",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (26 Dec 2026) 🚢\n\n1. Brent holds near $90 after tanker strikes\n2. Missile strikes MT Al Tarf, two seafarers missing\n3. India frees captain and engineer after prolonged detention\n4. Overturned tanker Med Emre pumped out in Cartagena\n5. Cargo ships collide off Jindo, triggering bunker spill\n6. Air strike hits Yemen port, killing two people\n7. Woodside ships first LNG cargo from Scarborough\n8. Trump signs override repealing California emissions rules\n9. Wilson ASA orders four vessels from Indian yard\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #marineengineering #shipbuilding #salvage #containership #crudeoil #oilandgas #ports #maritimenews #instashipping #sailorlife",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    53,
+    13,
+    7
+   ],
+   "headline": "Brent holds near $90 after [tanker strikes]",
+   "summary": "Brent crude hovered near $90.80 a barrel following fresh attacks on tankers in the Middle East. Prices briefly surged on heightened regional supply concerns before easing as political developments reduced immediate escalation risks. Crude oil remains on track for an annual gain of roughly 48 percent in 2026.",
+   "sources": "globaloilshock.com, Arise News",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil terminal tanker loading",
+     "tanker Persian Gulf"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-emerald-shiner-at-bp-oil-ref-d4db38.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    21,
+    38,
+    69,
+    91
+   ],
+   "headline": "Missile strikes MT Al Tarf, [two seafarers missing]",
+   "summary": "A projectile attack targeted the oil tanker MT Al Tarf in the Gulf of Oman, leaving two Indian seafarers missing. At least three other crew members sustained injuries during the strike, according to maritime reports. Naval authorities and regional monitoring agencies responded to the incident as tensions continue to imperil commercial vessel crews in the region.",
+   "sources": "TechnoSports Media Group, Pune Mirror, TradeWinds News",
+   "photo": {
+    "exact_subjects": [
+     "MT Al Tarf",
+     "Gulf of Oman"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker Gulf of Oman",
+     "crude oil tanker underway",
+     "tanker damage at sea"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/2022-09-04-01-acadian-imo-9298715-tanker-st-j-6551e8.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    80
+   ],
+   "headline": "India frees captain and engineer after [prolonged detention]",
+   "summary": "An Indian court has released the foreign captain and chief engineer of the container ship MSC Elsa 3, allowing them to return home. The officers had been detained in India for more than 18 months following the vessel's sinking. The seafarers agreed to remain available online for ongoing legal and criminal proceedings.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "MSC Elsa 3",
+     "India"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "MSC container ship",
+     "container ship underway",
+     "merchant ship captain"
+    ]
+   },
+   "photo_credit": "Representative · H. Zell / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/port-terminal/container-terminal-bremerhaven-01-jpg-51cb57.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    101,
+    14
+   ],
+   "headline": "Overturned tanker Med Emre pumped out [in Cartagena]",
+   "summary": "Spanish salvage teams have completed the removal of 7,000 tons of diesel fuel from the capsized tanker Med Emre in Cartagena. Fuel was pumped out from 16 cargo tanks into the receiving tanker Lilium Theresa to stabilize the ship. Salvors refilled emptied tanks with seawater before preparing to right the overturned vessel.",
+   "sources": "The Maritime Executive, Autonocion.com",
+   "photo": {
+    "exact_subjects": [
+     "Med Emre",
+     "Port of Cartagena",
+     "Lilium Theresa"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "capsized ship salvage",
+     "tanker Port of Cartagena",
+     "product tanker salvage"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/arrival-and-mooring-of-the-oil-chemical-tanker-gol-e0bf57.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    15,
+    31,
+    47,
+    68
+   ],
+   "headline": "Cargo ships collide off Jindo, triggering [bunker spill]",
+   "summary": "Two cargo vessels collided in waters off Jindo, South Korea, causing bunker C fuel oil to leak into the sea. The Korea Coast Guard mobilized response vessels to contain the slick and prevent oil from reaching nearby fish farms. One damaged vessel was subsequently moved to Mokpo port for hull breach repairs.",
+   "sources": "Yonhap News Agency, Yahoo, 뉴스1",
+   "photo": {
+    "exact_subjects": [
+     "Jindo",
+     "Mokpo Port"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "Korea Coast Guard oil spill",
+     "cargo ship collision",
+     "oil spill response vessel"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/bulk-carrier/bulk-carrier-at-halifax-grain-elevator-jpg-6f7aa1.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    1,
+    4,
+    16
+   ],
+   "headline": "Air strike hits Yemen port, [killing two people]",
+   "summary": "An air strike struck Yemen's Ras Isa oil port on the Red Sea coast, killing at least two people and damaging a vessel. Military sources and local authorities reported significant damage at the fuel terminal during the attack. The strike comes amid intensified hostilities threatening port operations and shipping along Yemen's western coastline.",
+   "sources": "Al Jazeera, The Jerusalem Post, The Hindu",
+   "photo": {
+    "exact_subjects": [
+     "Ras Isa port",
+     "Yemen",
+     "Red Sea"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Ras Isa Yemen port",
+     "oil terminal Red Sea",
+     "port facility fire smoke"
+    ]
+   },
+   "photo_credit": "Representative · U.S. Navy photo by Photographer's Mate 2 / Wikimedia Commons (Public domain)",
+   "library_file": "photos/oil-terminal/oil-tanker-abqaiq-in-2003-jpg-9c823f.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    32,
+    120
+   ],
+   "headline": "Woodside ships first LNG cargo [from Scarborough]",
+   "summary": "Woodside Energy has exported the first cargo of liquefied natural gas from its 12.5 billion dollar Scarborough development off Western Australia. The shipment departed the Pluto LNG facility bound for Japan aboard the carrier Kool Glacier. The delivery marks a major milestone for the offshore gas field first discovered in 1979.",
+   "sources": "Rigzone, Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Kool Glacier",
+     "Pluto LNG",
+     "Scarborough"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Kool Glacier LNG",
+     "LNG carrier loading terminal",
+     "LNG tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Hannes Grobe / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/lng-terminal/fsru-bhv-jpg-b74bf5.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    54
+   ],
+   "headline": "Trump signs override repealing [California emissions rules]",
+   "summary": "President Donald Trump has signed congressional resolutions rolling back California's strict maritime emissions regulations. The measure overturns the state's Commercial Harbor Craft rule and the At-Berth Regulation requiring shore power for visiting ships. The decision voids California Air Resources Board mandates for harbor tug diesel particulate filters and zero-emission requirements.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Port of Los Angeles",
+     "San Pedro Bay",
+     "California"
+    ],
+    "ship_type": "tug",
+    "queries": [
+     "harbor tug Los Angeles",
+     "container ship cold ironing",
+     "port tugboat California"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/tug/2023-11-27-01-tug-cooper-moran-imo-9812547-sa-10a70d.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    60
+   ],
+   "headline": "Wilson ASA orders four vessels [from Indian yard]",
+   "summary": "Norway's Wilson ASA has contracted Swan Defence and Heavy Industries to build four 9,000 DWT dry cargo vessels. Designed by Conoship International, the dual-fuel ships will run on marine gas oil with capability for future methanol propulsion. The first 125-meter vessel will be built at Pipavav shipyard with delivery expected in 27 months.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Swan Defence and Heavy Industries",
+     "Wilson ASA",
+     "Pipavav"
+    ],
+    "ship_type": "shipyard",
+    "queries": [
+     "Pipavav shipyard",
+     "dry cargo ship newbuilding",
+     "general cargo vessel sea"
+    ]
+   },
+   "photo_credit": "Representative · Ibex73 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/shipyard/ships-under-construction-at-chantiers-de-l-at-a416d8.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-26T00:11:24.144782+05:30",
+ "preview_unix": 1798224426,
+ "posted": null
+}
