@@ -1,0 +1,219 @@
+{
+ "day": "2026-12-27",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (27 Dec 2026) 🚢\n\n1. Oil prices sink as Trump halts Iran strikes\n2. Hormuz crisis toll hits 32 seafarers near Oman\n3. Two tankers collide off South Korea's coast\n4. Arctic shipping port freezes without heat and water\n5. Dominican Republic seizes fuel ship bound for Cuba\n6. Smart Ship Hub expands fleet network to 900 vessels\n7. Russian LNG carriers race toward Europe before ban\n8. India's SDHI lands four-ship export order from Norway\n9. Suez Canal raises crude tanker surcharges by 10%\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #marineengineer #crudeoil #suezcanal #oilandgas #portlife #shipyard #maritimenews #arcticshipping #navalarchitecture #freight #shippingindustry #oceanenergy",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    4
+   ],
+   "headline": "Oil prices sink as [Trump halts] Iran strikes",
+   "summary": "Crude oil prices fell after US President Donald Trump ruled out immediate military action against Iran. The decision temporarily eased market anxieties over potential supply disruptions across the Persian Gulf and the Strait of Hormuz. Energy traders responded to the reduction in immediate conflict risk, though broader regional security tensions remain closely monitored.",
+   "sources": "WSJ",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Persian Gulf"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "VLCC tanker",
+     "oil tanker aerial view"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC0)",
+   "library_file": "photos/vlcc/crude-oil-tanker-in-port-arthur-texas-jpg-a63ea3.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    0
+   ],
+   "headline": "Hormuz crisis toll hits [32 seafarers] near Oman",
+   "summary": "The casualty toll among seafarers in the escalating Strait of Hormuz crisis has reached 32 people, according to ClashReport. Expanding oil spills have simultaneously spread into waters off the coast of Oman following repeated strikes on commercial vessels. The vital Persian Gulf chokepoint continues to face heightened risks for international merchant mariners.",
+   "sources": "ClashReport",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Gulf of Oman"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker fire",
+     "damaged tanker Gulf of Oman",
+     "crude oil tanker Persian Gulf"
+    ]
+   },
+   "photo_credit": "Representative · Alf van Beem / Wikimedia Commons (Public domain)",
+   "library_file": "photos/vlcc/amundsen-spirit-ship-2010-imo-9438858-port-of-rott-e38601.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    76
+   ],
+   "headline": "[Two tankers collide] off South Korea's coast",
+   "summary": "Two South Korean-flagged product tankers collided near Donggeochado Island along the country's southwestern coast early Friday. The product tanker DL Amber suffered a severe hull breach measuring 3.5 by 2.5 meters, spilling roughly 422 kiloliters of Bunker C fuel. The second tanker, New Challenge, was sailing in ballast when the impact occurred.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "DL Amber",
+     "New Challenge",
+     "Donggeochado Island"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker collision",
+     "Korea Coast Guard pollution response",
+     "bunkering tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/arrival-and-mooring-of-the-oil-chemical-tanker-gol-fd64ac.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    3
+   ],
+   "headline": "Arctic shipping port [freezes without heat] and water",
+   "summary": "Russia is struggling to restore municipal heating and water to the Arctic port city of Dudinka following a major power failure on Dec. 21. Dudinka serves as the essential logistics hub and metals export gateway for mining giant Norilsk Nickel on the Taimyr Peninsula. Over 40 buildings remain without heat as temperatures plunge toward minus 32 Celsius.",
+   "sources": "gCaptain, Bloomberg",
+   "photo": {
+    "exact_subjects": [
+     "Dudinka",
+     "Taimyr Peninsula"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Port of Dudinka",
+     "Dudinka port winter",
+     "Russian Arctic port ice"
+    ]
+   },
+   "photo_credit": "Representative · H. Zell / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/port-terminal/container-terminal-bremerhaven-02-jpg-2160a9.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    58
+   ],
+   "headline": "Dominican Republic [seizes fuel ship] bound for Cuba",
+   "summary": "Authorities in the Dominican Republic seized 70,200 gallons of diesel fuel destined for Cuba aboard the Comoros-flagged vessel MV GRACE at the port of Haina. The inspection, conducted with assistance from US government agencies, uncovered ten containers bearing tampered seals that failed to match vessel cargo manifests. The interception comes amid growing diplomatic pressure on Havana.",
+   "sources": "gCaptain, Bloomberg",
+   "photo": {
+    "exact_subjects": [
+     "MV GRACE",
+     "Port of Haina"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "coastal cargo ship docked",
+     "cargo ship container inspection",
+     "small container feeder ship"
+    ]
+   },
+   "photo_credit": "Representative · Agnes Monkelbaan / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/general-cargo/victorie-cargo-ship-eni-02322627-mmsi-2446705-409772.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    80
+   ],
+   "headline": "Smart Ship Hub [expands fleet network] to 900 vessels",
+   "summary": "Maritime digital platform Smart Ship Hub announced its technology is being deployed to 900 commercial vessels worldwide. The system integrates an onboard digital gateway linking main engines, auxiliary generators, boilers, and navigation electronics to eliminate fragmented software. The common data foundation delivers real-time fleet intelligence, condition monitoring, and emissions compliance for shipowners and operators.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Smart Ship Hub"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "ship navigation bridge electronics",
+     "marine engineer engine control room",
+     "ship digital monitoring screen"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/general-cargo/general-cargo-ship-berge-hallasan-in-cockburn-00b1e8.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    63
+   ],
+   "headline": "Russian LNG carriers [race toward Europe] before ban",
+   "summary": "Two specialized icebreaking tankers carrying liquefied natural gas from Russia's Yamal LNG terminal are racing to dock at EU ports before import prohibitions take effect on Jan. 1. The Georgiy Ushakov and Georgiy Brusilov may be the final vessels permitted to deliver cargoes before the deadline. European gas inventories remain unusually low ahead of winter demand.",
+   "sources": "gCaptain, Bloomberg",
+   "photo": {
+    "exact_subjects": [
+     "Georgiy Ushakov",
+     "Georgiy Brusilov",
+     "Yamal LNG"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Yamal icebreaking LNG carrier",
+     "Georgiy Ushakov LNG carrier",
+     "LNG tanker in ice"
+    ]
+   },
+   "photo_credit": "Representative · kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/lng-carrier/shell-lng-tanker-cardissa-37640300821-jpg-cef2a6.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    78
+   ],
+   "headline": "India's SDHI lands [four-ship export order] from Norway",
+   "summary": "Swan Defence and Heavy Industries secured an export contract from Norwegian short-sea operator Wilson ASA to build four 9,000 DWT dry cargo vessels. Designed by Conoship International, the 125-meter ships feature dual-fuel propulsion running on marine gas oil with future methanol readiness. The initial vessel will be delivered from the Pipavav shipyard within 27 months.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Swan Defence and Heavy Industries",
+     "Pipavav",
+     "Wilson ASA"
+    ],
+    "ship_type": "shipyard",
+    "queries": [
+     "Pipavav shipyard drydock",
+     "coastal dry cargo vessel",
+     "modern dry cargo ship"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/shipyard/2019-03-19-sociber-valparaiso-iii-floating-dr-e4e654.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    22,
+    34
+   ],
+   "headline": "Suez Canal raises [crude tanker surcharges] by 10%",
+   "summary": "The Suez Canal Authority confirmed plans to raise transit surcharges on crude oil tankers by 10% starting in March 2027. The revised fee framework will adjust transit tolls across 12 vessel categories transiting the waterway. The canal administration regularly updates fee schedules to reflect global shipping patterns, operational costs, and prevailing trade corridor dynamics.",
+   "sources": "Ahram Online, Egypt Oil & Gas",
+   "photo": {
+    "exact_subjects": [
+     "Suez Canal"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "tanker transiting Suez Canal",
+     "crude oil tanker Suez Canal convoy",
+     "Suez Canal waterway vessel"
+    ]
+   },
+   "photo_credit": "Representative · kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/vlcc/vlcc-pertamina-prime-jpg-001e71.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-27T23:30:38.115526+05:30",
+ "preview_unix": 1798395247,
+ "posted": null
+}
