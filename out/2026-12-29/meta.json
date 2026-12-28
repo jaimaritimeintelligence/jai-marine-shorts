@@ -1,0 +1,223 @@
+{
+ "day": "2026-12-29",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (29 Dec 2026) 🚢\n\n1. Brent holds near $91 as supply risks linger\n2. Tanker struck off Oman, two seafarers killed\n3. Tanker collision spills oil towards Jeju waters\n4. Indonesian freighter sinks off Bali, eight crew rescued\n5. Indonesian ferry runs aground with 718 people safe\n6. Sailor stranded 17 months off UAE sends SOS\n7. Yamal LNG tankers race to beat EU ban\n8. ADNOC L&S buys four VLGCs for $525M\n9. COSCO approves fleet deal for 36 new supertankers\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #marineengineering #nautical #vessel #shipmanager #oilandgas #VLCC #VLGC #offshore #bulkcarrier #containership #maritimenews #shippingnews #naval",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    49,
+    111,
+    136
+   ],
+   "headline": "Brent holds near $91 as [supply risks linger]",
+   "summary": "Brent crude held near $91 a barrel while WTI traded above $81 as the year closed. Prices stabilized as markets weighed strikes on Cuba against potential diplomatic talks with Iran. Persistent security risks around the Strait of Hormuz continue to support crude benchmarks despite slowing global demand.",
+   "sources": "UkrMedia News, Daily Voice Of Asia",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "crude oil tanker at sea",
+     "VLCC oil tanker",
+     "oil terminal tanker"
+    ]
+   },
+   "photo_credit": "Representative · Jordanroderick / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-eagle-san-diego-jpg-cceb11.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    16,
+    91
+   ],
+   "headline": "Tanker struck off Oman, [two seafarers killed]",
+   "summary": "The International Maritime Organization confirmed the deaths of two seafarers aboard the oil tanker Al Tarf after a strike off Oman. Three additional crew members suffered injuries in the attack. The Nicaragua-flagged vessel had thirteen Indian seafarers on board when hit by an unknown projectile north of Sohar.",
+   "sources": "Marine Insight, Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Al Tarf",
+     "Gulf of Oman",
+     "Sohar"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker at sea",
+     "crude oil tanker underway",
+     "tanker Gulf of Oman"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/2022-09-04-02-acadian-imo-9298715-tanker-st-j-d975e3.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    90
+   ],
+   "headline": "Tanker collision spills oil [towards Jeju waters]",
+   "summary": "An oil spill triggered by a collision between the tankers DL Amber and New Challenge off South Korea has reached Jeju waters. Approximately 422,000 litres of fuel oil escaped into the sea during the accident. South Korean maritime authorities launched clean-up operations to contain the spreading fuel slick.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "DL Amber",
+     "New Challenge",
+     "Jeju Island"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker collision",
+     "oil spill response vessel",
+     "crude oil tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Jon Olav Eikenes / Wikimedia Commons (CC BY 2.0)",
+   "library_file": "photos/crude-tanker/oil-tanker-approaching-fpso-jpg-81e423.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    29
+   ],
+   "headline": "Indonesian freighter sinks off Bali, [eight crew rescued]",
+   "summary": "An aging cargo ship sank in heavy seas off the coast of Bali last week, forcing its crew to abandon ship. All eight crew members were safely picked up by a passing vessel. Officials confirmed no fatalities occurred during the emergency evacuation despite severe weather conditions.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Bali"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "general cargo ship rough seas",
+     "cargo ship sinking rescue",
+     "freighter at sea"
+    ]
+   },
+   "photo_credit": "Representative · Letartean / Wikimedia Commons (CC BY 3.0)",
+   "library_file": "photos/rescue/rescue-exercise-rca-2012-jpg-28c904.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    92
+   ],
+   "headline": "Indonesian ferry runs aground with [718 people safe]",
+   "summary": "The Indonesian ferry KMP Tribuana 1 ran aground near Bakauheni Port after battling strong winds and rough seas. The vessel was carrying 718 passengers and crew when the accident took place. Port authorities reported that all persons on board were unharmed while safety teams monitored the grounded ship.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "KMP Tribuana 1",
+     "Bakauheni Port"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "ferry Indonesia",
+     "Ro-Ro passenger ferry",
+     "ferry aground"
+    ]
+   },
+   "photo_credit": "Representative · Alexxx1979 / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/general-cargo/volga-river-general-cargo-vladimir-basmanov-p-c0a5c2.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    131,
+    137
+   ],
+   "headline": "Sailor stranded 17 months off [UAE sends SOS]",
+   "summary": "An Indian seafarer has issued an urgent SOS plea after being stranded on a cargo ship off the United Arab Emirates for seventeen months. The crewman reported severe neglect as conditions onboard the vessel worsened. His family has formally petitioned government authorities to intervene and secure his repatriation.",
+   "sources": "India Today, Deccan Herald",
+   "photo": {
+    "exact_subjects": [
+     "United Arab Emirates"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "cargo ship at anchor",
+     "seafarer on bridge",
+     "abandoned ship at anchor"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/2023-05-26-bulk-destiny-imo-9781994-jpg-5c2fef.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    114,
+    121
+   ],
+   "headline": "Yamal LNG tankers race to [beat EU ban]",
+   "summary": "Russian LNG carriers are racing to deliver final gas shipments from the Yamal LNG project before a European Union import ban starts on January 1. Marine insurers have begun pulling cover, disrupting operations across the specialized ice-class carrier fleet. The deadline closes EU ports to direct Arctic shipments.",
+   "sources": "gCaptain, AzerNews",
+   "photo": {
+    "exact_subjects": [
+     "Yamal LNG",
+     "Arctic"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Yamal LNG carrier",
+     "icebreaking LNG carrier",
+     "LNG carrier Arctic",
+     "LNG tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · Jan Arrhénborg / AGA / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/lng-terminal/agas-lng-terminal-jpg-fa741e.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    130
+   ],
+   "headline": "ADNOC L&S buys four [VLGCs for $525M]",
+   "summary": "Abu Dhabi-listed ADNOC Logistics and Services has bought four very large gas carriers in a 525 million dollar secondhand transaction. The acquisition represents an average investment of roughly 131 million dollars per vessel. The operator stated that all four ships will enter immediate commercial service.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "ADNOC L&S",
+     "Abu Dhabi"
+    ],
+    "ship_type": "LPG carrier",
+    "queries": [
+     "VLGC at sea",
+     "very large gas carrier",
+     "LPG carrier",
+     "gas tanker"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lpg-carrier/lpg-tanker-quebec-leaving-bp-oil-refinery-jet-4aa158.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    63
+   ],
+   "headline": "COSCO approves fleet deal for [36 new supertankers]",
+   "summary": "Shareholders of China's COSCO Shipping Energy Transportation have formally approved an expansion order for thirty-six new very large crude carriers. The massive investment strengthens the company's position among the world's leading tanker operators. The fleet deal comes amid record-high global tanker bookings and rising freight rates.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "COSCO Shipping Energy Transportation"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "COSCO tanker",
+     "VLCC at sea",
+     "crude oil supertanker",
+     "large crude oil tanker"
+    ]
+   },
+   "photo_credit": "Representative · Wilfredor / Wikimedia Commons (CC0)",
+   "library_file": "photos/crude-tanker/cap-lara-ship-among-ice-floes-in-quebec-city-jpg-aa0fd8.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-29T03:51:59.040365+05:30",
+ "preview_unix": 1798496960,
+ "posted": null
+}
