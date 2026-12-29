@@ -1,0 +1,220 @@
+{
+ "day": "2026-12-30",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (30 Dec 2026) 🚢\n\n1. Oil prices fall despite fresh Hormuz attacks\n2. Indian seafarer killed in Hormuz drone strike\n3. Qatari LNG tanker damaged in Strait of Hormuz\n4. Seafarers arrested following South Korea tanker collision spill\n5. Twenty-two seafarers stranded in Kenya without pay\n6. Fire strikes cruise ship at Italian shipyard\n7. Container barge runs aground on Malaysian beach\n8. FPSO P-82 arrives at Brazil oil field\n9. TOP Ships sells Suezmax tanker for 31 million dollars\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #oil #crudeoil #shippingnews #maritimenews #straitofhormuz #shipbuilding #offshore #FPSO #seafarerlife #maritimesafety #shippingindustry #instashipping",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    11
+   ],
+   "headline": "Oil prices fall despite [fresh Hormuz attacks]",
+   "summary": "Brent crude fell 58 cents to $89.57 a barrel, while US West Texas Intermediate dropped 69 cents to $79.20. Prices eased in thin trading ahead of the New Year holiday despite reported attacks on tankers in the Strait of Hormuz. US Central Command also destroyed an Iranian sea drone in the area.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Crude oil tanker Strait of Hormuz",
+     "Oil tanker at sea sunset",
+     "Crude oil tanker navigation"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/vlcc/yasa-vega-at-imperial-oil-dartmouth-terminal-jpg-e0370f.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    124,
+    131,
+    67,
+    116
+   ],
+   "headline": "Indian seafarer killed in [Hormuz drone strike]",
+   "summary": "An Indian seafarer was killed following a drone attack on the Antigua and Barbuda-flagged cargo ship MV Ocean Freedom near the Strait of Hormuz. The government of India strongly condemned the attack on the merchant vessel. Attacks on commercial shipping in the region continue to escalate amid regional conflict.",
+   "sources": "ClashReport, ANI News",
+   "photo": {
+    "exact_subjects": [
+     "MV Ocean Freedom",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "Cargo ship Strait of Hormuz",
+     "General cargo vessel at sea",
+     "Merchant ship navigation"
+    ]
+   },
+   "photo_credit": "Representative · ImagePerson / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/bulk-carrier/bulk-carrier-tesoro-imo-93461608789-jpg-57424a.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    16,
+    41,
+    120
+   ],
+   "headline": "Qatari LNG tanker damaged in [Strait of Hormuz]",
+   "summary": "Qatari gas company Nakilat confirmed its LNG tanker Bu Samra was struck by unidentified objects while transiting the Strait of Hormuz. The vessel sustained damage during the transit on Monday. No crew members were injured in the incident. Assessments are underway to determine damage and environmental impact.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Bu Samra"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Nakilat LNG carrier",
+     "Qatari LNG carrier at sea",
+     "LNG tanker vessel"
+    ]
+   },
+   "photo_credit": "Representative · EgorovaSvetlana / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/catalunya-spirit-lng-tanker-in-boston-inner-h-51f67b.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    8,
+    79
+   ],
+   "headline": "Seafarers arrested following South Korea [tanker collision spill]",
+   "summary": "South Korean authorities arrested the master and third mate of tanker New Challenge and charged the Filipino third mate of DL Amber. The arrests follow a December 25 collision off Donggeochado that breached a cargo tank and spilled 422 kiloliters of fuel. Coast Guard crews are attempting to clean up the spill.",
+   "sources": "The Maritime Executive, Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "DL Amber",
+     "New Challenge",
+     "Donggeochado"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "Oil tanker collision oil spill Coast Guard",
+     "Korea Coast Guard oil spill response",
+     "Product tanker oil spill"
+    ]
+   },
+   "photo_credit": "Representative · ImagePerson / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/product-tanker/oil-tanker-in-north-sea-3928-jpg-c2fcdc.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    75
+   ],
+   "headline": "Twenty-two seafarers stranded in Kenya [without pay]",
+   "summary": "Twenty-two seafarers from India, Sri Lanka, and South Sudan remain stranded aboard MV Kavita in Kenya. The crew has gone unpaid for five months due to an ongoing fuel bill dispute involving Sh112 million. The vessel remains stuck as seafarers await wages and assistance.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "MV Kavita"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Merchant ship anchored at port",
+     "Seafarers on ship deck",
+     "Cargo ship at berth"
+    ]
+   },
+   "photo_credit": "Representative · Isjc99 / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/general-cargo/heavy-lift-ship-sal-lone-giglio-jpg-fbb891.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    73
+   ],
+   "headline": "Fire strikes cruise ship at [Italian shipyard]",
+   "summary": "A fire broke out aboard the 86,000-ton cruise ship Oceania Sonata while under construction at Fincantieri's Marghera yard in Italy. Two security staff members suffered smoke inhalation during the incident. The vessel was undergoing fitting out at the shipyard when the fire started.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Oceania Sonata",
+     "Fincantieri Marghera shipyard"
+    ],
+    "ship_type": "cruise ship",
+    "queries": [
+     "Fincantieri Marghera shipyard",
+     "Cruise ship under construction shipyard",
+     "Cruise ship shipyard fire"
+    ]
+   },
+   "photo_credit": "Representative · Virtual-Pano / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/cruise-ship/cruise-ship-le-lyrial-off-anvers-island-antar-ffc2fb.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    80
+   ],
+   "headline": "Container barge runs aground on [Malaysian beach]",
+   "summary": "A container barge carrying 311 containers ran aground on Air Papan Beach in Johor, Malaysia, on December 27. The incident occurred after the vessel's towline was released during rough weather. Authorities were deployed to assess the situation and monitor the grounded vessel.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Air Papan Beach",
+     "Johor"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "Grounded container barge beach",
+     "Container barge aground shore",
+     "Container barge rough seas"
+    ]
+   },
+   "photo_credit": "Representative · own work by me, Grand-Duc. Die volle Nen / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "library_file": "photos/container-ship/imo-9516416-containership-cosco-france-cuxhaf-4e7abe.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    23
+   ],
+   "headline": "FPSO P-82 arrives at [Brazil oil field]",
+   "summary": "The Seatrium-built FPSO P-82 arrived at Brazil's Búzios oil field after completing a 72-day transit from Singapore. Petrobras expects the floating production vessel to begin oil operations in 2027. She features a gas processing capacity of 12 million cubic meters daily and will connect to sixteen wells.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "FPSO P-82",
+     "Búzios field"
+    ],
+    "ship_type": "offshore vessel",
+    "queries": [
+     "FPSO vessel at sea",
+     "Petrobras FPSO Brazil",
+     "Seatrium FPSO vessel"
+    ]
+   },
+   "photo_credit": "Representative · GuavaTrain / Wikimedia Commons (CC0)",
+   "library_file": "photos/offshore/oil-platform-crew-transfer-jpg-51989a.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    96
+   ],
+   "headline": "TOP Ships sells Suezmax tanker for [31 million dollars]",
+   "summary": "Shipowner TOP Ships announced the sale of its 157,000 dwt Suezmax tanker Eco Oceano CA. Time charterer Central Tankers Chartering exercised its option to purchase the vessel. The sale transaction will generate approximately $31 million in net cash proceeds for the international tanker owner.",
+   "sources": "Hellenic Shipping News",
+   "photo": {
+    "exact_subjects": [
+     "Eco Oceano CA"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "Suezmax tanker at sea",
+     "TOP Ships tanker vessel",
+     "Suezmax crude oil tanker"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sti-guard-at-bp-oil-refinery-2bbb7b.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-30T01:23:57.860323+05:30",
+ "preview_unix": 1798574272,
+ "posted": null
+}
