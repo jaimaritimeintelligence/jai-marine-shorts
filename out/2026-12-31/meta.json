@@ -1,0 +1,228 @@
+{
+ "day": "2026-12-31",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (31 Dec 2026) 🚢\n\n1. Oil prices tumble as crude inventories rise\n2. Car carrier YT Victory ablaze after projectile attack\n3. Indian crew refuses to rejoin attacked tanker\n4. Indian seafarer killed in Hormuz drone strike\n5. Giant Q-Max LNG carrier hit in Strait of Hormuz\n6. Ferry officer charged over fatal yacht collision\n7. Indian court orders auction of abandoned tanker\n8. COSCO shareholders approve order for 36 new VLCCs\n9. Seatrium secures 2.3 billion dollar floating LNG contract\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #tanker #oilandgas #crudeoil #LNG #FLNG #maritimesafety #naval #shipmanagement #instashipping #marineengineering #offshore #straitofhormuz #maritimelaw #ships",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    4
+   ],
+   "headline": "Oil prices tumble as [crude inventories rise]",
+   "summary": "Brent crude fell 2.58 percent to 87.06 dollars a barrel on Wednesday, while US West Texas Intermediate dropped 2.69 percent to 76.81 dollars. The downturn came after US crude stockpiles jumped by five million barrels, defying analyst expectations of a draw. Rising inventories and expectations of a 2027 global surplus outweighed fresh Middle East tensions.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Yanbu crude terminal",
+     "US Strategic Petroleum Reserve"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at terminal",
+     "oil tanker loading port",
+     "crude oil tanker aerial view",
+     "VLCC tanker at sea"
+    ]
+   },
+   "photo_credit": "Representative · kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+   "library_file": "photos/crude-tanker/the-seavigour-oil-tanker-2017-jpg-52e04d.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    30
+   ],
+   "headline": "Car carrier YT Victory ablaze after [projectile attack]",
+   "summary": "A vehicle carrier reported to be the YT Victory caught fire after being struck by an unidentified projectile off the coast of Fujairah, United Arab Emirates. UK Maritime Trade Operations said the vessel was hit five nautical miles east of the bunker hub. Social media footage showed heavy smoke billowing from the ship with vehicles visible on deck.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "YT Victory",
+     "Grande Italia",
+     "Fujairah anchorage"
+    ],
+    "ship_type": "car carrier",
+    "queries": [
+     "car carrier vessel at sea",
+     "pure car and truck carrier",
+     "vehicle carrier ship smoke",
+     "PCTC vessel Fujairah"
+    ]
+   },
+   "photo_credit": "Representative · Farid mernissi / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/car-carrier/car-carrier-glovis-safety-en-mer-jpg-581d52.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    2
+   ],
+   "headline": "Indian crew refuses to rejoin [attacked tanker]",
+   "summary": "The crew of the product tanker Voyager Haven has refused to rejoin the vessel and is demanding immediate repatriation following an air strike at Ras Isa, Yemen. The Forward Seamen’s Union of India said 11 of the 18 crew members are Indian nationals. The crew safely evacuated and is sheltering in Al Hudaydah after the deck was burned.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Voyager Haven",
+     "Ras Isa port",
+     "Al Hudaydah"
+    ],
+    "ship_type": "product tanker",
+    "queries": [
+     "product tanker at anchor",
+     "tanker burnt deck fire",
+     "product tanker vessel sea",
+     "oil tanker Ras Isa"
+    ]
+   },
+   "photo_credit": "Representative · Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/product-tanker/tanker-sten-suomi-at-a-fuel-depot-in-stockhol-f2f40d.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    53
+   ],
+   "headline": "Indian seafarer killed in [Hormuz drone strike]",
+   "summary": "An Indian seafarer was killed following a drone attack on the merchant ship MV Ocean Freedom in the Strait of Hormuz. India confirmed the fatal incident on the commercial vessel. The remaining 16 Indian crew members aboard the vessel survived the strike safely. The incident marks another casualty among seafarers transiting the volatile strategic waterway.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "MV Ocean Freedom",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "merchant ship Strait of Hormuz",
+     "cargo ship under attack",
+     "commercial vessel Persian Gulf",
+     "ship deck drone damage"
+    ]
+   },
+   "photo_credit": "Representative · Agnes Monkelbaan / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/general-cargo/cargo-ship-rudan-d-eni-mmsi-02324191-15-07-20-1caf14.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    69
+   ],
+   "headline": "Giant Q-Max LNG carrier hit in [Strait of Hormuz]",
+   "summary": "The Q-Max LNG carrier Bu Samra was damaged after being hit by multiple unidentified objects while transiting the Strait of Hormuz. Vessel owner Nakilat confirmed that none of the crew members were injured in the encounter. The carrier ranks among the largest liquefied natural gas vessels in the world.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Bu Samra",
+     "Nakilat Q-Max",
+     "Strait of Hormuz"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Q-Max LNG carrier",
+     "Nakilat LNG carrier",
+     "Q-Flex LNG carrier at sea",
+     "large LNG tanker"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/2023-05-20-02-lng-tanker-gulf-energy-imo-7390-c775c9.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    16
+   ],
+   "headline": "Ferry officer charged over [fatal yacht collision]",
+   "summary": "Croatian prosecutors have indicted the first officer of the fast ferry Krilo Eclipse following a collision that killed four Czech nationals. The catamaran collided with a sailing yacht off Split, causing it to sink. Prosecutors allege the officer failed to keep a proper lookout at safe speed, while radar and alarms were allegedly turned off.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Krilo Eclipse",
+     "Port of Split",
+     "Splitska vrata"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "high speed catamaran ferry Split",
+     "fast passenger ferry Croatia",
+     "catamaran passenger ship",
+     "ferry boat Adriatic sea"
+    ]
+   },
+   "photo_credit": ""
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    113
+   ],
+   "headline": "Indian court orders auction of [abandoned tanker]",
+   "summary": "An Indian court has ordered the auction of the abandoned tanker Sea Gull 9 to recover unpaid wages owed to its crew. Legal action was initiated after seafarers aboard the vessel were left abandoned without their rightful salaries. The judicial sale proceeds will go toward settling outstanding compensation for the affected maritime crew.",
+   "sources": "Baird Maritime, safety4sea",
+   "photo": {
+    "exact_subjects": [
+     "Sea Gull 9"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "abandoned tanker at anchor",
+     "oil tanker rusty hull",
+     "arrested tanker port",
+     "chemical tanker anchorage"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sfl-lion-at-bp-oil-refinery-74d39b.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    14
+   ],
+   "headline": "COSCO shareholders approve order for [36 new VLCCs]",
+   "summary": "Shareholders of COSCO Shipping Energy Transportation have approved deals to acquire six new very large crude carriers and charter 30 more. The contracts form part of a 40-vessel fleet investment plan. The 307,000 DWT crude tankers will be dual-fuel ready for methanol and LNG, with shipyard deliveries scheduled between 2029 and 2030.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "COSCO Shipping Heavy Industry Yangzhou",
+     "Dalian Shipbuilding Industry"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "COSCO crude oil tanker",
+     "VLCC supertanker at sea",
+     "VLCC under construction shipyard",
+     "crude carrier newbuild"
+    ]
+   },
+   "photo_credit": "Representative · Ank Kumar / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/vlcc/white-trader-crude-oil-tanker-bosphorus-strait-ist-b24172.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    93
+   ],
+   "headline": "Seatrium secures 2.3 billion dollar [floating LNG contract]",
+   "summary": "Singapore shipyard group Seatrium has signed a contract worth over 2.3 billion dollars to construct two floating LNG processing barges. The deal was awarded by LNG Alliance subsidiary Amigo LNG Holdings for Mexico’s Amigo LNG export project. It marks Seatrium’s first newbuilding contract for floating liquefied natural gas units.",
+   "sources": "Splash247",
+   "photo": {
+    "exact_subjects": [
+     "Seatrium shipyard",
+     "Amigo LNG"
+    ],
+    "ship_type": "offshore vessel",
+    "queries": [
+     "Seatrium shipyard Singapore",
+     "floating LNG FLNG vessel",
+     "offshore gas processing vessel",
+     "FLNG barge construction"
+    ]
+   },
+   "photo_credit": "Representative · Divulgação Petrobras / ABr / Wikimedia Commons (CC BY 3.0 br)",
+   "library_file": "photos/offshore/oil-platform-p-51-brazil-jpg-b1bb18.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2026-12-31T00:57:40.584789+05:30",
+ "preview_unix": 1798659191,
+ "posted": null
+}
