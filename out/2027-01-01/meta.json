@@ -1,0 +1,224 @@
+{
+ "day": "2027-01-01",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (1 Jan 2027) 🚢\n\n1. Brent crude jumps past $88 on Iran strike fears\n2. Saudi coalition clears drifting naval mines in Red Sea\n3. Crew refuses to board fire-damaged tanker in Yemen\n4. Tug capsizes in Uruguay killing vessel skipper\n5. Cargo ship blackouts near French offshore wind farm\n6. Ferry officer charged over fatal Split yacht crash\n7. Russian Arctic LNG tanker heads for unprecedented transfer\n8. COSCO seals $1 billion deal for twelve containerships\n9. World’s first methanol wing-sail car carrier sets sail\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #maritime #seafarers #merchantnavy #tanker #crudeoil #LNG #containership #carcarrier #maritimesafety #redsea #shipbuilding #marineengineering #navigation #offshore #navalnews #ports",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    54,
+    83,
+    90
+   ],
+   "headline": "Brent crude jumps past $88 on [Iran strike fears]",
+   "summary": "Brent crude oil jumped over five percent to eighty-eight dollars and eighty cents a barrel on Thursday. The sudden rally followed reports that US President Donald Trump is considering renewed military strikes against Iran. Iranian leaders warned they are prepared for all-out warfare if attacked. Ongoing attacks in the Strait of Hormuz continue to escalate global oil supply concerns.",
+   "sources": "UkrMedia News, CNBC",
+   "photo": {
+    "exact_subjects": [
+     "Strait of Hormuz",
+     "Persian Gulf"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "crude oil tanker at sea",
+     "oil tanker Persian Gulf",
+     "tanker Strait of Hormuz"
+    ]
+   },
+   "photo_credit": "Representative · Quintin Soloviev / Wikimedia Commons (CC0)",
+   "library_file": "photos/vlcc/crude-oil-tanker-in-port-arthur-texas-jpg-16d80e.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    12
+   ],
+   "headline": "Saudi coalition clears [drifting naval mines] in Red Sea",
+   "summary": "The Saudi-led coalition announced it detected and removed twenty-six drifting naval mines laid by Houthi forces in the southern Red Sea. Officials described the floating explosives as maritime terrorism threatening commercial shipping lanes. Separately, Yemeni government forces discovered four washed-up mines on an island off the port of Midi. Shipping traffic continues to face severe disruption across the region.",
+   "sources": "Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Red Sea",
+     "Port of Midi"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "naval mine Red Sea",
+     "warship Red Sea",
+     "naval patrol boat Red Sea"
+    ]
+   },
+   "photo_credit": "Representative · PH1 CHRIS DESMOND, USN / Wikimedia Commons (Public domain)",
+   "library_file": "photos/navy-escort/ecuadorian-navy-ship-esmeraldas-jpg-b055dc.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    66,
+    79
+   ],
+   "headline": "Crew refuses to board [fire-damaged tanker] in Yemen",
+   "summary": "Eighteen crew members aboard the tanker Voyager Haven have refused to return to their vessel following an air strike at the port of Ras Isa in Yemen. The crew includes eleven Indian nationals who are demanding immediate repatriation. The Forward Seamen's Union of India has urged authorities to intervene and ensure the seafarers are safely brought home.",
+   "sources": "Marine Insight, Baird Maritime",
+   "photo": {
+    "exact_subjects": [
+     "Voyager Haven",
+     "Ras Isa"
+    ],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "oil tanker at anchor",
+     "tanker damage fire",
+     "crude oil tanker"
+    ]
+   },
+   "photo_credit": "Representative · Joost J. Bakker IJmuiden / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/vlcc/kmarin-restraint-imo-9683075-ijmuiden-2022-a-jpg-47ef4a.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    4
+   ],
+   "headline": "Tug capsizes in Uruguay [killing vessel skipper]",
+   "summary": "The assist tug Alcion capsized on Wednesday at the Port of Colonia in Uruguay while assisting the ferry Silvia Ana L behind the breakwater. Onshore winds gusting up to thirty-five knots reportedly pushed the ferry toward the tug, causing it to list and overturn. A deckhand managed to escape, but the skipper tragically lost his life.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Port of Colonia",
+     "Silvia Ana L",
+     "Alcion"
+    ],
+    "ship_type": "tug",
+    "queries": [
+     "tugboat assisting ship",
+     "harbour tugboat",
+     "Port of Colonia Uruguay"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/tug/2025-04-19-01-seaspan-osprey-imo-9623128-ogden-poi-91d6c7.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    6
+   ],
+   "headline": "Cargo ship blackouts near [French offshore wind farm]",
+   "summary": "French maritime authorities successfully rescued the general cargo ship Vega Philippa after it lost power and began drifting toward an offshore wind farm. The vessel came within three nautical miles of the sixty-one turbines at the Yeu-Noirmoutier wind facility. Rescue tug VB Abeille Bretagne and port tugs intervened in rough seas, bringing the ship safely to port.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Vega Philippa",
+     "VB Abeille Bretagne",
+     "Yeu-Noirmoutier wind farm"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "Abeille Bretagne tug",
+     "general cargo ship at sea",
+     "offshore wind farm France"
+    ]
+   },
+   "photo_credit": "Representative · kaʁstn Disk/Cat / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "library_file": "photos/general-cargo/cargo-e-ship-1-emder-hafen-cn-01-jpg-dac333.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    59
+   ],
+   "headline": "Ferry officer charged over [fatal Split yacht crash]",
+   "summary": "Prosecutors in Split, Croatia, have indicted the first officer of the fast ferry Krilo Eclipse following a June collision that killed four people on a sailing yacht. The officer reportedly operated the catamaran at thirty-two knots with its radar surveillance and alarm systems switched off. Investigators also found the vessel was operating with a faulty gyrocompass.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "Krilo Eclipse",
+     "Split"
+    ],
+    "ship_type": "other",
+    "queries": [
+     "fast ferry catamaran",
+     "high speed craft ferry Croatia",
+     "catamaran ferry Split"
+    ]
+   },
+   "photo_credit": "Wolfgang Fricke / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    50
+   ],
+   "headline": "Russian Arctic LNG tanker heads for [unprecedented transfer]",
+   "summary": "The Russian Arc7 icebreaking LNG carrier Georgiy Brusilov is preparing for a ship-to-ship transfer off Morocco with the tanker Clean Horizon. The operation marks the first known African offshore transfer of Yamal LNG by an Arc7 vessel. It takes place just hours before a European Union ban on Russian liquefied natural gas imports takes full effect.",
+   "sources": "gCaptain",
+   "photo": {
+    "exact_subjects": [
+     "Georgiy Brusilov",
+     "Clean Horizon",
+     "Yamal LNG"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Arc7 LNG carrier",
+     "Georgiy Brusilov LNG",
+     "icebreaking LNG carrier",
+     "LNG carrier at sea"
+    ]
+   },
+   "photo_credit": "kees torn / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    82,
+    111,
+    114
+   ],
+   "headline": "COSCO seals $1 billion deal for [twelve containerships]",
+   "summary": "China's COSCO Shipping has closed out 2026 with a one-billion-dollar order for twelve container vessels. The six-thousand-TEU ships will be built by CSSC Huangpu Wenchong Shipbuilding through subsidiary COSCO Asset Management. The massive contract marks another major expansion in container shipping capacity following a record-breaking year of global newbuilding orders across Asian shipyards.",
+   "sources": "Splash247, TradeWinds News",
+   "photo": {
+    "exact_subjects": [
+     "Huangpu Wenchong Shipbuilding",
+     "COSCO Shipping"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "COSCO container ship",
+     "container ship under construction",
+     "Huangpu Wenchong shipyard"
+    ]
+   },
+   "photo_credit": "Representative · Matti Blume / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/cma-cgm-kerguelen-container-terminal-burchard-f390ab.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    60
+   ],
+   "headline": "World’s first methanol [wing-sail car carrier] sets sail",
+   "summary": "The newly delivered car carrier CM Shang Hai has departed on its maiden voyage from Shanghai to Brazil. Operated by China Merchants Energy Shipping, it is the world's first car carrier combining methanol dual-fuel engines with rigid wing sails. The vessel can carry 7,800 vehicles and uses two twenty-five-metre wing sails to harness wind power and cut fuel emissions.",
+   "sources": "Marine Insight",
+   "photo": {
+    "exact_subjects": [
+     "CM Shang Hai",
+     "China Merchants Energy Shipping"
+    ],
+    "ship_type": "car carrier",
+    "queries": [
+     "car carrier wing sails",
+     "PCTC vessel",
+     "China Merchants car carrier"
+    ]
+   },
+   "photo_credit": "Representative · Farid mernissi / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/car-carrier/car-carrier-glovis-cougar-en-mer-jpg-fb5ac6.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2027-01-01T01:17:31.306945+05:30",
+ "preview_unix": 1798746638,
+ "posted": null
+}
