@@ -1,0 +1,220 @@
+{
+ "day": "2027-01-02",
+ "caption": "Everything that happened in the shipping industry in the last 24 hours (2 Jan 2027) 🚢\n\n1. Brent crude hits $90 as Trump weighs strikes\n2. VLCC Al Faya hit off Oman: three crew missing\n3. Saudi forces destroy 26 drifting Houthi mines\n4. Tug capsizes assisting ferry: skipper killed in Uruguay\n5. Blacked-out freighter saved from wind farm collision\n6. Grounded wheat carrier given one year to refloat\n7. EU ban on Russian LNG takes effect\n8. COSCO inks $1B deal for twelve new containerships\n9. Suez Canal raises transit surcharges for 2027\n\nSources are credited on each slide. Follow @jaimarineshorts for daily shipping news.\n\n#shipping #seafarers #maritime #merchantnavy #tanker #LNG #containership #crudeoil #suezcanal #shipbuilding #maritimenews #navalmines #offshore #marineengineering #salvage #maritimesafety",
+ "stories": [
+  {
+   "slot": 2,
+   "candidate_ids": [
+    0,
+    78,
+    101
+   ],
+   "headline": "Brent crude hits $90 as [Trump weighs strikes]",
+   "summary": "Brent crude oil jumped roughly seven percent to reach 90 dollars per barrel as global markets reacted to heightened Middle East conflict risks. Prices surged following reports that Donald Trump is considering renewed military strikes against Iran. Mounting security threats in the Strait of Hormuz and reports of attacks on merchant tankers further fueled fears of major oil supply disruptions.",
+   "sources": "Reuters, The Times of India, Ship & Bunker",
+   "photo": {
+    "exact_subjects": [],
+    "ship_type": "crude oil tanker",
+    "queries": [
+     "VLCC crude oil tanker at sea",
+     "crude oil tanker discharging",
+     "oil terminal tanker"
+    ]
+   },
+   "photo_credit": "Representative · Niels Johannes / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/alpine-melina-imo-9387944-north-sea-2016-jpg-d708d7.jpg"
+  },
+  {
+   "slot": 3,
+   "candidate_ids": [
+    4,
+    60,
+    80
+   ],
+   "headline": "VLCC Al Faya hit off Oman: [three crew missing]",
+   "summary": "The Liberian-flagged crude tanker Al Faya was struck nine nautical miles north of Sohar, Oman. The 319,911-dwt vessel, managed by Abu Dhabi's ADNOC, had 13 Indian crew members aboard. India's shipping minister reported that three crew members are missing, including two Indian nationals. Iranian authorities claimed multiple tankers were struck by mines in the area.",
+   "sources": "The Maritime Executive, Anadolu Ajansı, ET Now",
+   "photo": {
+    "exact_subjects": [
+     "Al Faya",
+     "Port of Sohar"
+    ],
+    "ship_type": "VLCC",
+    "queries": [
+     "VLCC tanker Strait of Hormuz",
+     "crude oil tanker Gulf of Oman",
+     "ADNOC tanker"
+    ]
+   },
+   "photo_credit": "Representative · Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/crude-tanker/crude-oil-tanker-sti-guard-at-bp-oil-refinery-cb4bf5.jpg"
+  },
+  {
+   "slot": 4,
+   "candidate_ids": [
+    43,
+    86
+   ],
+   "headline": "Saudi forces destroy 26 [drifting Houthi mines]",
+   "summary": "Saudi naval forces have detected and destroyed 26 drifting naval mines in the Red Sea shipping lanes. The Saudi-led coalition accused Houthi fighters of deploying the contact mines, which are roughly the size of a soccer ball. Explosive ordnance disposal personnel detonated the devices remotely. Officials described the drifting mines as a visible but manageable threat to large merchant vessels.",
+   "sources": "The Maritime Executive, The Media Line",
+   "photo": {
+    "exact_subjects": [
+     "Red Sea"
+    ],
+    "ship_type": "naval",
+    "queries": [
+     "naval contact mine",
+     "drifting sea mine detonation",
+     "mine countermeasure vessel Red Sea"
+    ]
+   },
+   "photo_credit": "Representative · 海上自衛隊 / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/navy-escort/jmsdf-destroyer-js-shiranui-in-ocean-jpg-de4236.jpg"
+  },
+  {
+   "slot": 5,
+   "candidate_ids": [
+    109
+   ],
+   "headline": "Tug capsizes assisting ferry: [skipper killed] in Uruguay",
+   "summary": "The tugboat Alcion capsized at the Port of Colonia in Uruguay while assisting the passenger ferry Silvia Ana L. Gusting winds of up to 35 knots reportedly pushed the ferry toward the assist tug, causing it to list and overturn. The tug's skipper died in the incident, while one deckhand managed to escape. The Uruguayan Navy has launched an investigation.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Alcion",
+     "Silvia Ana L",
+     "Port of Colonia"
+    ],
+    "ship_type": "tug",
+    "queries": [
+     "Buquebus ferry Colonia",
+     "harbor tug assisting ferry",
+     "harbour tugboat towing"
+    ]
+   },
+   "photo_credit": "Representative · Pjotr Mahhonin / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/tug/arkturus-assisting-msc-musica-in-port-of-tallinn-8-56b42a.jpg"
+  },
+  {
+   "slot": 6,
+   "candidate_ids": [
+    110
+   ],
+   "headline": "Blacked-out freighter saved from [wind farm collision]",
+   "summary": "French maritime authorities coordinated the rescue of the 3,800-dwt general cargo ship Vega Philippa after it suffered a total power blackout. The vessel was drifting directly toward the 61-turbine Yeu-Noirmoutier offshore wind farm in rough seas with three-meter swells. The crew dropped anchor three nautical miles off the turbines before the deep-sea emergency tug VB Abeille Bretagne safely assisted the vessel.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Vega Philippa",
+     "VB Abeille Bretagne",
+     "Yeu-Noirmoutier offshore wind farm"
+    ],
+    "ship_type": "tug",
+    "queries": [
+     "Abeille Bretagne emergency tug",
+     "Abeille Bourbon tug",
+     "offshore wind farm turbine ship"
+    ]
+   },
+   "photo_credit": "Representative · Gordon Leggett / Wikimedia Commons (CC BY 4.0)",
+   "library_file": "photos/tug/2025-05-03-01-seaspan-eagle-imo-9432971-ogden-poin-8a5b31.jpg"
+  },
+  {
+   "slot": 7,
+   "candidate_ids": [
+    98
+   ],
+   "headline": "Grounded wheat carrier given [one year to refloat]",
+   "summary": "Russian authorities have given the owner of the grounded freighter Shelekhov one full year to refloat and retrieve the vessel. The cargo ship, carrying 3,000 tonnes of wheat, dragged anchor in 55-knot winds and grounded 500 feet off Kabardinka beach near Novorossiysk. The hull suffered severe engine room flooding, and the crew was evacuated several days after the incident.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Shelekhov",
+     "Novorossiysk",
+     "Kabardinka"
+    ],
+    "ship_type": "bulk carrier",
+    "queries": [
+     "grounded cargo ship Novorossiysk",
+     "freighter grounded on beach",
+     "general cargo ship storm Black Sea"
+    ]
+   },
+   "photo_credit": "Representative · Joe Mabel / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/bulk-carrier/achilles-bulker-in-elliott-bay-02-jpg-9f3d7c.jpg"
+  },
+  {
+   "slot": 8,
+   "candidate_ids": [
+    34,
+    85
+   ],
+   "headline": "EU ban on Russian [LNG takes effect]",
+   "summary": "The European Union's ban on Russian liquefied natural gas officially took effect on January 1, blocking Arctic gas exports from entering European terminals. As the restrictions began, two loaded Yamal LNG carriers were left at sea without confirmed destinations. The measure marks a major shift in global gas trade flows and European energy policy.",
+   "sources": "Energy News Beat, UNITED24 Media",
+   "photo": {
+    "exact_subjects": [
+     "Yamal LNG"
+    ],
+    "ship_type": "LNG carrier",
+    "queries": [
+     "Yamal icebreaking LNG carrier",
+     "Christophe de Margerie LNG carrier",
+     "Arctic LNG carrier in ice"
+    ]
+   },
+   "photo_credit": "Representative · JoachimKohlerBremen / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/lng-carrier/lng-tanker-arctic-princess-vor-hammerfest-n-juni-2-09b7b0.jpg"
+  },
+  {
+   "slot": 9,
+   "candidate_ids": [
+    91
+   ],
+   "headline": "COSCO inks $1B deal for [twelve new containerships]",
+   "summary": "COSCO Shipping has confirmed a one-billion-dollar order for 12 new 6,000-TEU containerships at CSSC Huangpu Wenchong Shipbuilding Company. Each 240-meter vessel is priced at 83.99 million dollars, with shipyard deliveries scheduled between 2029 and 2030. The company stated the order is part of a cascading fleet replacement strategy aimed at boosting operational efficiency and lowering slot costs.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "CSSC Huangpu Wenchong Shipbuilding Company",
+     "COSCO Shipping"
+    ],
+    "ship_type": "container ship",
+    "queries": [
+     "COSCO container ship underway",
+     "Huangpu Wenchong shipyard",
+     "COSCO Shipping container vessel"
+    ]
+   },
+   "photo_credit": "Representative · Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
+   "library_file": "photos/container-ship/container-ship-from-hamburg-passing-the-golde-339ba2.jpg"
+  },
+  {
+   "slot": 10,
+   "candidate_ids": [
+    95
+   ],
+   "headline": "Suez Canal raises [transit surcharges for 2027]",
+   "summary": "The Suez Canal Authority announced surcharge increases across 12 ship categories as traffic begins to recover toward historical transit levels. Surcharges on dry bulk carriers, container vessels, and vehicle carriers will increase by five percentage points, reaching up to 31 percent. Tankers will see a steeper ten-percentage-point hike, with fees ranging from 29 percent for LNG carriers to 47 percent.",
+   "sources": "The Maritime Executive",
+   "photo": {
+    "exact_subjects": [
+     "Suez Canal"
+    ],
+    "ship_type": "port",
+    "queries": [
+     "Suez Canal convoy",
+     "ships transiting Suez Canal",
+     "Suez Canal container ship convoy"
+    ]
+   },
+   "photo_credit": "Representative · H. Zell / Wikimedia Commons (CC BY-SA 3.0)",
+   "library_file": "photos/port-terminal/container-terminal-bremerhaven-01-jpg-85d2ff.jpg"
+  }
+ ],
+ "song": null,
+ "created": "2027-01-02T01:16:23.144495+05:30",
+ "preview_unix": 1798833066,
+ "posted": null
+}
